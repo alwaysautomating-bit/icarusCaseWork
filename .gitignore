@@ -40,6 +40,9 @@ yarn-error.log*
 # local evidence database and object store
 /.data/
 
+# locally generated portfolio and system documents
+/artifacts/
+
 # local transcript intake queue and legacy working copies
 /transcripts/*
 !/transcripts/inbox/

@@ -34,7 +34,15 @@ describe("case navigation policy", () => {
   });
 
   it("lists the owner-only pages in the settings menu", () => {
-    expect(getCaseSettingsItems(caseId).map((item) => item.label)).toEqual(["Structure", "Review", "Accounts", "Reconcile", "Reconstruct", "Access"]);
+    expect(getCaseSettingsItems(caseId).map((item) => item.label)).toEqual([
+      "Structure",
+      "Review",
+      "Accounts",
+      "Reconcile",
+      "Reconstruct",
+      "Access",
+      "Contributions",
+    ]);
   });
 
   it("does not mark Structure active while Review is open", () => {
