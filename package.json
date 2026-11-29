@@ -31,6 +31,7 @@
     "court-packet:inspect": "tsx scripts/court-packet.ts inspect",
     "lite:publish": "tsx scripts/icarus-lite.ts publish",
     "lite:validate": "tsx scripts/icarus-lite.ts validate",
+    "demo:compare": "tsx scripts/demo-compare.ts",
     "supabase:start": "supabase start",
     "supabase:status": "supabase status",
     "supabase:stop": "supabase stop --project-id IcarusCasework",
