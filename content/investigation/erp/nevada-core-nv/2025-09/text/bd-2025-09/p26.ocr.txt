@@ -1,0 +1,40 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e The team is confident that the remaining work is within its capacity.
+HRDW:
+e Reports: Backlog- 6 (likely to be canceled); In progress - 3; Ready for Agency Validation — 2
+
+e Batch Jobs: In progress - 24; Done — 4
+FDOTDW:
+
+e Reports: Backlog - 6 (some likely to be canceled; In progress - 16; Done — 10
+RISKS/CONCERNS/BLOCKERS:
+
+e HRM interface development is on track, but functional and third-party end-to-end (E2E) testing
+is delayed until the SFTP server is rebuilt, targeted for completion by 9/19/2025. Once
+operational, we expect to begin prioritized E2E demo/validation for agencies and third parties
+within 2 business days. Should the SFTP server work not be completed by 9/19/2025, then the
+team will have to prioritize the remaining work as not all will be completed by the September
+29, 2025, code freeze date. This prioritization is in process.
+
+e Reports team was blocked by connectivity issues between Snowflake and PowerBI; while the
+lead developer authentication issue was resolved; the secondary lead was blocked by
+authentication issues for two days.
+
+e Mock Blocks the report team from testing and validation. At this point in report development
+process, this is a substantive barrier to completing the balance of work before code freeze.
+Thus, we are working with HRM functional to prioritize the validation order for the week
+following Mock
+
+During the third reporting period of September 2025:
+PROJECT MANAGEMENT:
+
+e © HRM and NDOT Readiness and Cut-over Plan review, Mock Fpronitering and support,
+PROD incident management
+INTERFACES:
+
+e Finishing up dev and testing for 4 HRM interfaces and 2 NDOT interfaces. Will set up end to
+end validation after 9/29 payroll loaded.
+
+CORE.NV PROJECT Monthly Status Report — September 2025 24

@@ -1,0 +1,44 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+UPCOMING:
+Updates:
+e Las Vegas Go-Live Groundwork Sessions (6 sessions): 75 registered seats/58 attended
+e Carson City Go-Live Groundwork Sessions (16 sessions): 167 registered seats/110 attended
+
+e NDOT Trainings completed (note: number registered was at the time sign-in sheet was
+printed):
+
+e Accounts Payable: 4 registered/5 attended (also 2 OPM FIN staff)
+
+e Agreement Services: 14 registered/14 attended (also 2 OPM FIN staff)
+e Cost Accounting: 9 registered/15 attended (also 4 OPM FIN staff)
+
+e Procurement: 7 registered/9 attended (also 2 OPM FIN staff)
+
+30-Day Outlook:
+
+e Training Team will continue to work and finalize Phase 1C NDOT course recordings for upload
+to NVeLearn
+
+e Complete wrap-up and distribution of Phase 1C NDOT course resources
+e Complete wrap-up and distribution of Phase 1B HRM course resources
+e State Controller office demo (October) and training for 1099 (November)
+
+TECH
+
+During this first reporting period of September 2025:
+PROJECT MANAGEMENT: Upcoming Activities:
+
+e Continued on-boarding a. interfaces, contract BR eveloper and contract ¢ Support nightly cycle issue
+
+e NDOT Readiness Review resolution .
+e PROD incident management % oo project SFTP PRD
+INTERFACES:
+TT e HRM reports: Obtain documented
+e Continued support for manual handling of PV data during server outage sign off for 13 reports
+
++ Refactoring NOC Ta
+
+CORE.NV PROJECT Monthly Status Report — September 2025 21

@@ -1,0 +1,41 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Greatest risk, lack of SFTP has been resolved. Staff are issuing keys and validating access.
+Expect interface resources to be released from daily file transfers for PROD. No longer
+blocking end-to-end testing.
+
+e All staff have regained laptop access/connectivity.
+e Snowflake continues to have replication issues; CGI reports a fix is planned for 9/19
+UPCOMING ACTIVITIES:
+
+e Begin prioritized E2E demo/validation. Those not needing a full payroll run can begin next
+week, working with functional leads to set-up sessions. HRM end to end testing will begin after
+the 9/29 payroll is loaded.
+
+e  Re-establish and validate SFTP access
+
+Validation/testing/demo:
+
+e HRM reports validation and acceptance
+e Continue assisting NDOT in report mapping
+
+e Complete interface end-to-end data flow review to prep for agency validation sessions,
+schedule session.
+
+e Support HRM functional team in HRDW reports validation, continue Legacy and PROD
+support, support HRM and NDOT readiness activities
+
+e Continue HRDW migration from DEV to TEST
+
+During the fourth reporting period of September 2025:
+
+PROJECT MANAGEMENT:
+e HRM and NDOT Readiness and Cutover Plan review as well as validation planning
+e PROD incident management
+e SFTP re-establishment support
+
+INTERFACES:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 26

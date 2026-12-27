@@ -1,0 +1,54 @@
+   •   Functional Team Support
+          o OCM liaisons collaborated with functional teams by participating in meetings, assisting
+              with communications, and offering consistent support, helping to promote alignment and
+              increase visibility into workflows and emerging challenges.
+
+Blockers with Resolution Plan: None
+
+Training
+
+In September, the Training Team continued data preparation and system testing for both the HRM Go-
+Live Groundwork practice sessions and Phase 1C instructor-led training (ILT). On-demand learning was
+expanded to include four stand-alone Phase 1C NDOT-specific training videos. In partnership with
+OPM, the team developed just-in-time practice scenarios adapted from User Acceptance Testing (UAT)
+scripts. The training team also delivered six highly attended Las Vegas sessions (65 registered, 54
+attended) and launched sixteen Carson City sessions (186 registered) from September 25 to October
+2. Extensive data preparation and testing ensured realistic environments, with survey results showing
+61% rated hands-on practice highly effective, 52% said it reinforced training content, and 75% felt
+prepared for Go-Live, reinforcing readiness and user confidence ahead of the October 20 Go-Live.
+
+Major Accomplishments:
+   • Phase 1B
+         o Partnered with OPM to create practice scenarios from UAT scripts focused on Records
+            & Payroll.
+         o Data preparation & testing for HRM Go-Live practice sessions.
+         o 10 of the 22 Go-Live Groundwork sessions are complete.
+         o Las Vegas: 65 registrations, 54 attendees.
+         o Carson City: 186 registrations (31 of 52 registrants attended on September 25).
+                 • Additional sessions will run on Sept 30, Oct 1, and Oct 2.
+   • Phase 1C
+         o Materials for the four instructor-led training (ILT) courses have been finalized.
+         o Four Phase 1C standalone videos are final & available to end-users.
+         o Two of the four Phase 1C job aids are under review.
+         o NDOT ILT registration: 33 unique end-users.
+                 • Accounts Payable: 4
+                 • Agreement Services: 14
+                 • Cost Accounting: 9
+                 • Procurement: 7
+                 • NDOT-led independent practice:19
+   • Planning and Coordination
+         o Continued preparation and execution of HRM Go-Live Groundwork sessions continues.
+         o The October 15th State Trainer virtual forum will provide HRM and NDOT State Trainers
+            with guidance on post-Go-Live end-user support.
+         o Monitoring and tracking Phase 1B and 1C participants' completion of General
+            Navigation, ILTs, and NVeLearn courses.
+
+
+Blockers with Resolution Plan: None
+
+
+
+                                                                                                   11
+
+                                               Internal
+

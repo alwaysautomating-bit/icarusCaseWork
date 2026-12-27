@@ -1,0 +1,43 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Continue supporting technical efforts related to reports, interfaces, and conversion defect
+resolution.
+
+e Provide support for Mock[fctivities, including post-cycle simulation testing.
+e Advance cut-over planning efforts.
+
+e Facilitate interface verification by agencies.
+
+e Maintain support for NeoGov implementation.
+
+During the fourth reporting period of September 2025:
+Go-Live Posting Code Alignment:
+
+The HRM team finalized a critical decision to proceed with a production posting code update to
+support the October go-live. The change, tested in Bifend BB environments, ensures that payroll
+PREXPs validate when PAM runs. The request had been pending since August and was deemed
+urgent. Approval was granted to update PRD, with all relevant stakeholders informed.
+
+Readiness Assessment & Hypercare Planning:
+
+Team members were asked to update their HRM Readiness Assessment Checklist tasks ahead of a
+scheduled meeting. Updates included readiness status and action log comments to confirm
+progress or flag blockers.
+
+In parallel, a Hypercare Schedule workbook was distributed to support Phase 1B. Instructions were
+provided for updating contact info, availability, and shift assignments. The tool auto-populates shift
+coverage based on availability inputs.
+
+Environment Coordination & Testing:
+
+Wen vironment usage was reviewed and updated to support inbound/outbound interface testing,
+nightly cycles, and payroll testing. Downtime was aligned with production cutover expectations.
+Extract verbiage and incident management processes were also addressed. Testing will pause for
+FHWA Demo and Mock = resume through the end of September.
+
+During the fifth reporting period in September 2025:
+Accomplishments:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 10

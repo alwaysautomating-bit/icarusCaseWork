@@ -1,0 +1,42 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+During the second reporting period in September 2025: e Support training and transition
+Accomplishments: activities for end users and
+e Completed FHWA demo sessions on September 8 and 9 at NDOT. a eal
+
+Risks/Concerns/Blockers:
+
+¢ Mock{fonversion revealed multiple issues with project data from NDOT, resulting in
+significant rework to enable data loading.
+
+e Validation efforts are currently blocked due to lack of access to FDOT systems.
+Upcoming Activities:
+e Continued progress on TaaS workstream, with four team members actively assigned.
+
+During the third reporting period of September 2025:
+
+Accomplishments:
+e Completed and submitted demo-related action items to the appropriate agency for federal
+review.
+
+e Team is prepared to proceed with pending action items once agency responses are received.
+
+e Conducted user acceptance testing (UAT) for security and workflow roles to ensure leadership
+understands their responsibilities.
+
+e Prepared for upcoming system go-live activities.
+
+e Reviewed quiet period events and dates across functional areas.
+
+e Approved check form changes, scheduled for production release on 10/20.
+Risks/Concerns/Blockers:
+
+e Delay in obtaining required data snapshot from federal systems due to agency-side issues.
+This data is necessary to ensure synchronization across all three systems.
+
+Upcomi ctivities:
+
+e Continued progress on Taas initiative with four team members assigned.
+
+CORE.NV PROJECT Monthly Status Report — September 2025 5

@@ -1,0 +1,40 @@
+           o Focus areas include:
+                 ▪ Finalizing the communication plan within OPM.
+                 ▪ Establish how updates will be communicated back to the agencies.
+          o Developed multiple Go-Live reports to track, monitor, and drive action on items raised
+             during the Go-Live period.
+          o Created dashboards and reports to support tracking and resolution of all issues identified
+             post Go-Live on October 20, 2025.
+          o Scheduled a call to coordinate with DHRM, SCO, GTO, and NDOT Help Desk on
+             communication methods with the War Room.
+   •   Planned vs. Actual Velocity
+          o Figure 1 showed the monthly planned vs. actual report using dotted line velocity trends
+             across two sprints.
+          o Planned velocity was higher than actual due to significant carry-over work identified
+             during agency validation.
+          o Teams resolved this issue in Sprint 9.2, ahead of the September 29, 2025, code freeze.
+
+                            Figure 1: Planned vs Actual Velocity across Twp Sprints
+
+
+
+
+The team is on track to support a successful October Go-Live and has built the Jira structure needed to
+enable accurate and transparent reporting for upcoming quarterly releases. For next steps, the team
+will continue refining the Go-Live War Room process and communication plan to ensure the broader
+program remains fully informed as work progresses.
+Blockers with Resolution Plan: None
+
+Organizational Change Management (OCM) and Communications
+
+The Organizational Change Management (OCM) Team advanced key preparations for October 20 Go-
+Live through stakeholder communication and collaboration. Stakeholders were kept informed through
+targeted communications highlighting upcoming changes, important dates, and how to prepare for Go-
+Live. Staff-level coffee talks provided opportunities for more personal engagement with agencies,
+helping address questions and provide clarity on upcoming events. The team gathered, analyzed, and
+
+
+                                                                                                      9
+
+                                                   Internal
+

@@ -1,0 +1,60 @@
+Agile Project Management finalized Jira automation and dashboards, planned War Room
+communications, and resolved sprint velocity gaps ahead of the September 29 code freeze. OCM
+advanced stakeholder engagement through targeted communications, coffee talks, updated FAQs, and
+readiness materials. The Training Team delivered HRM Go-Live practice sessions and Phase 1C NDOT
+instructor-led training, with survey reports showing 75% of participants feeling prepared for Go-Live.
+Looking ahead, the team will complete Phase 1B cutover and Achieve stage in October, begin
+Hypercare support in November, and continue progress reporting and training through December.
+
+Project Management Office (PMO)
+In September, the PMO supported onboarding activities for two CGI project staff: an HRM Business
+Analyst and a Local Support Service HRM SME. Fingerprinting documentation and background checks
+continued, with identification badges in progress for new team members. Eight project risks remain
+open, with the most critical involving the unavailability of the SFTP server, which is impeding end-to-end
+interface testing. Three risks were recently closed. No active project issues remain as three were
+recently resolved. All project decisions are either closed or under review, with no active items. Approved
+deliverables this month included the August End-User Training Progress Report, Monthly Status Report
+#23, Program Increment Objectives 9, and the Program Increment Completion Report 8. No new
+change requests were initiated under scope management.
+
+PMO Operations
+
+     o    CGI PMO onboarded and offboarded CGI project staff for the project:
+             o Onboards (2)
+                    ▪ HRM Business Analyst (1)
+                    ▪ Local Support Service HRM SME (1)
+             o Offboards (1)
+                    ▪ LSS Technical Writer (1)
+     o    PMO continues to collect fingerprinting documentation and background checks. Identification
+          badges are in process for the newest onboards.
+
+Project Risks and Project Issues
+
+Project Risks and Project Issues are logged and maintained in Jira. Metrics and Heat Map figures were
+pulled on 09/30/2025.
+Project Risk Heat Map and Register
+
+High Exposure                                                 P0–Very High
+                                                  Priority1
+
+
+
+
+Medium Exposure                                               P1–High                                           1             2              1
+Low Exposure                                                  P2–Medium                                         3
+                                                              P3–Low
+                                                                                 1-            2-            3-       4 –Highly           5–
+In Review Candidates:                 1                                        Remote        Unlikely     Probable    Probable          Certainty
+Open Risks:                           7                                                                  Probability2
+Recently Closed Risks:                4
+
+
+1
+  Risk Priority: A metric that conveys the severity of a Risk so that agents can react accordingly. It identifies the relative importance of a Risk
+with the Risk Impact Level.
+2
+  Risk Probability: Likelihood or chance that a specific risk will occur.
+                                                                                                                                                      2
+
+                                                                        Internal
+

@@ -1,0 +1,53 @@
+Monthly Status Report
+ Reporting Month:                September 2025
+
+ Report Number:                  024
+
+ Submission Date:                10/02/2025
+
+ Project:                        State of Nevada Full Suite Advantage 4 System Integration
+
+ Project Leadership:                            [Program Director, CORE.NV Project]
+                                                   [Project Manager, CGI]
+
+ Author:                                            [Deputy Project Manager, PMO Lead]
+
+ Project Status:                In September, the CGI Project Team made strong progress in
+                                preparation for the October Phase 1B and 1C Go-Live events, with a
+                                particular focus on Financial, HRM and Technical workstreams. The
+                                CORE.NV team received a “Go” decision from the EAC to move
+                                forward with October’s Go-Live. The Financial team focused on
+                                finalizing Phase 1C configuration for NDOT. The team completed a
+                                pivotal demonstration for FHWA while supporting Mock 4 needs
+                                including data outputs for FHWA reconciliation. On the HRM side, the
+                                team concentrated on completing two additional Cycle simulations and
+                                Mock 4 validation. NEOGOV discovery and configuration progressing
+                                with intentions of completing configuration by October 3. These efforts
+                                ensure critical components remain on track and support broader
+                                readiness for the upcoming deployment. The State is making progress
+                                recovering from the cyber-incident, including bringing SFTP services
+                                back online supporting interface testing, client validation. The Technical
+                                team completed Mock 4 and data conversion efforts Additionally, We
+                                aligned environments on Advantage 4X, Feature Set 2. Final
+                                preparations are underway for Go-Live according to Readiness
+                                Assessment, which includes code-freeze, and the upcoming quiet
+                                period and production cutover.
+*Green – On Track | Yellow – At Risk | Red – Off Track
+
+Summary
+
+In September, CGI’s Project Team intensified preparations for October’s Go-Live, coordinating efforts
+across onboarding, data conversion, testing, stakeholder engagement, training, and reporting. The
+PMO onboarded two CGI staff, tracked eight open risks, and submitted four key deliverables while
+resolving three issues. The Financial Team focused on Phase 1C configuration for NDOT, including
+check form and printer configurations, batch job setups, and ACFR-related JVD transactions, while
+supporting FHWA demo and Mock 4 reconciliation. HRM executed Mock 4 conversions, ran cycle
+simulations, supported the FHWA demo, and continued NEOGOV coordination, while addressing two
+critical Go-Live issues. The Technical Team completed HRM and NDOT Mock 4 conversions, refined
+interface logic, and updated payroll and workforce reports to ensure cutover readiness. Operations
+upgraded environments except Training to the Go-Live build, supported legacy systems, and refreshed
+environments to enable NDOT conversion and FHWA demo readiness.
+                                                                                                             1
+
+                                                    Internal
+

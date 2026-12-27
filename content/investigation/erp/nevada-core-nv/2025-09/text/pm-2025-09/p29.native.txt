@@ -1,0 +1,57 @@
+ 282 As a significant amount of work w ill •       Extend the post-production support           •      We cannot extend the post-
+      rema in at go, live, OPM and                 period to sufficiently stabilize operations.        prod uction support period without
+      agencies will be challenged to                                                                   significant financial expenditure,
+      complete work within the planned                                                                 which at the current t ime is                   *~        *~
+                                                                                                                                                       .......   .......
+      support period. One of the lessons                                                               impossible given the universally         C:
+                                                                                                                                                Cl)
+                                                                                                                                                       z         z
+                                                                                                                                                Cl..    C:        C:
+      learned w ith the Phase 1A Finance                                                               recognized and documented                0       0         0
+                                                                                                                                                       ·..::;    ·..::;
+      implementation was that work not                                                                 budget restrictions OPM has been                ~
+                                                                                                                                                        u
+                                                                                                                                                                 ~
+                                                                                                                                                                  u
+
+      completed at go-live continued                                                                   placed under. This
+      throughout Phase 1 B.                                                                            recommendation is not helpfu l.
+
+
+ 280 Due to the statewide Cybersecurity •          OPM in collaboration with CGI, should     •         OPM did establish a plan to
+      incident occurring on A ugust 24,            establish a formal and documented plan              reestablish SFTP service in
+      2025, the states secure FTP (SFTP)           to perform the required interface "catch-           collaboration with the GTO. Due
+      was offline for more than 30 days.           up" processing needed to synchronize the            to the emergent nature of the
+      The SFTP server is a req uired               various interfaced systems. It may be               incident and response, we fe lt it
+      component for interface automation           necessary for OPM to conduct one or                 imprudent to stop work to
+      between Advantage 2/ 4 and other             more special batch processing cycles for            document a formal plan prior to                 *~
+                                                                                                                                                       .......
+                                                                                                                                                C:     z         ro
+      systems. During this period, only            this purpose. Add itionally, f unctional            engaging on relatively simple,           Cl)
+                                                                                                                                                Cl..      I
+                                                                                                                                                                  u
+                                                                                                                                                                 ·..::;
+                                                                                                                                                                 ·.::
+      essential interfaces were manually           va lidation should be sought in th is               known work. OPM has already              0       Cl)
+                                                                                                                                                        ::::i    u
+      run (i.e., manual interfacing). The          process to confirm the interface                    cond ucted al l testing, validation,            "'
+                                                                                                                                                       ~
+
+      result is a significant backlog of           processing and seq uencing was correct,             and catch up processing
+      interface processing (transactions)          and all data reconci les across systems.            approximately two weeks ago,
+      needed to "catch-up" the various                                                                 returning the State to normal
+      systems.                                                                                         operational tempo for th is item.
+
+
+
+
+c.] l
+--~ p a nte ffiQfafl I              Audit. Tax. Consulting.
+                                    Wealth Management.
+                                                              I lr'\~
+                                                                \.....\:,;,,"
+                                                                                •
+                                                                                •
+                                                                                    * As item is an Issue, Probabil ity is not applicable
+                                                                                    **As item is an Action, Probabil ity and Severity are N/A                    29
+

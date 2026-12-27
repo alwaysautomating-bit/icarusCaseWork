@@ -1,0 +1,47 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Scheduled mock validation sessions on 9/22, 9/24, and 9/26 to confirm connectivity and data
+validation with external systems.
+
+During the fourth reporting period of September 2025:
+
+NDOT Go-Live Readiness:
+
+The 10/20 go-live remains the central focus. Detailed punch list was compiled outlining critical tasks
+across modules (AR, AP, Agreements, & Security. FIN leads were asked to identify what would be
+missing if go-live occurred immediately. Key items include:
+
+e Data Migration: | a Data must be moved to production ahead of cut-over. Leads are
+preparing lists of required data for this transition.
+
+e Security & Workflow: Migration to Prod is pending & will be bundled with Designer config data.
+
+e AR Module: Event Types and Posting Codes for CR and CACR are still under discussion.
+Final testing and inclusion in GOLD data are expected soon.
+
+e AR Form Printing: A meeting was scheduled to finalize AR form printing and create a job aid
+for NDOT.
+
+e AP Module: Validation of checks, prenote files, and EF/ACH files for NDOT’s bank account is
+underway. Positive pay has been approved, but ACH is still pending with the bank.
+
+e Check Reconciliation & BAI Files: Testing in progress. NDOT’s check form has been validated
+& awaits formal approval for Prod deployment.
+
+e SCO Check Form: Updated form includes dept on RA Header. In Prod, pending confirmation
+after printing.
+
+Federal Reporting & Event Type Decisions:
+Discussion regarding Fed deposit interest & reporting implications. Items clarified:
+
+e NDOT’s CRs are simple and lack program/project coding.
+
+e Reclassification occurs via JVs (soon CACRs), which are the basis for Fed reporting in
+CORE.NV.
+
+e Reports will be configured to pull CACRs, not CRs, with Event Types and Posting Codes
+tailored to reporting needs.
+
+CORE.NV PROJECT Monthly Status Report — September 2025 6

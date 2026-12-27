@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Continued support for manual handling of PV & NEBS data during server outage and daily
+working sessions to prepare for E2E validation
+
+e NDOT: Ready to Demo — 6; In testing -
+e FIN SEFA- Awaiting final acceptance for[iibending SME access
+
+e HRM: Done — 2; To Release — 1; To Demo — 23; Dev and testing continues for: p
+ending decision to cance! i
+
+REPORTS:
+e Team continues to support NDOT in their mapping.
+
+e Team provided printed .pdfs, all reports ready for validation to allow DHRM to start their
+review.
+
+* HRM Reports: Ready to Release: 0; Ready to Demo: 14; In Progress: 2 (NE:
+Blocked: 1 (MM — likely to be canceled)
+
+e NDOT Reports: Ready to Release: 2; Ready to Demo: 4; In progress: 2
+
+DATA WAREHOUSE & DATA CONVERSION:
+
+e Team reports that it is comfortable in completing the remaining work
+
+e FS2 Data Warehouse testing
+
+¢ Data extracts for Mockgjj Legacy support, and HRDW Reports: Blocked: 0; To Release/Done:
+30; To Demo: 2; Review & Testing: 1; In Progress: 3; Ready/Assigned: 2; Backlog: 1
+
+e Currently refining how HRDW/FDOTDW and HRDW Reports are aggregated/identified in Jira,
+separate out PROD support from current reporting. Reorganizing Stories/Tasks/Subtasks to
+accurately reflect the item’s level, of 210 tasks on dashboard, 134 are project related. Of
+those: +» FDOTDW (18 Story, Tasks, Subtasks): Blocked: 0; To Release/Done: 0; To Review
+& Test: 5; In Progress: 3; Ready/Assigned: 5; Backlog : 0
+
+e HRDW (116 Story, Tasks, Subtasks): Blocked: 0; To Release/Done: 61; To Review & Test: 48;
+In Progress: 2; Ready/Assigned: 2; Backlog : 0
+
+RISKS/CONCERNS/BLOCKERS:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 25

@@ -1,0 +1,50 @@
+Blockers with Resolution Plan:
+
+   •    None
+
+Environment and Legacy Operations
+The Operations team continues to provide support for NEATS, NVAPS, and HR and Production Data
+Warehouse-related inquiries. Significant environment support was related to preparation for Mock 4
+execution and post conversion activity.
+Major Accomplishments:
+    • Legacy Operations
+         o Provided ongoing support for NEATS and HR and Production Data Warehouse tickets.
+         o Continued supporting the OPM Data Warehouse team with HRM data mapping from
+            Advantage 2X to 4X.
+         o Assisted with analysis and mapping of legacy interfaces.
+    • Environments
+         o Continued updates of monthly environment usage and release calendar.
+         o All project environments except the Training have now been upgraded to Go Live build
+            of
+         o Obfuscation of Training environment completed.
+         o Preparation of       environment to support NDOT FHWA Demo completed.
+   • Phase 1B & C Mock 4
+         o Prepared and supported the        environment throughout execution of Mock 4.
+         o Completed Post Conversion environment support activities to wrap up Mock 4.
+         o Refreshed        twice post Mock 4 to support conversion of NDOT with updated data.
+   • Build Deployment
+         o Assisted OPM with deployment of the                 build to the          environment.
+
+Blockers with Resolution Plan: None
+
+Testing
+All planned UAT activities leading up to Phase 1B Go-Live have been successfully completed.
+Major Accomplishments:
+   •    Test Automation (Test Savvy)
+           o The CGI Testing as a Service (TaaS) team activities are in progress. The OPM Team
+               has reviewed and approved the automation test designs for 54 scripts to date.
+
+
+Blockers with Resolution Plan: None
+
+APM (Agile Project Management)
+In September, the Agile Project Management Team focused on preparing for the upcoming October Go-
+Live while finalizing Jira automation and hierarchy enhancements to support a more effective Phase 2
+quarterly deliverables reporting.
+Key Accomplishments:
+   •    Go-Live Preparation & War Room Planning
+           o Continued War Room planning is underway in preparation for Go-Live.
+                                                                                                     8
+
+                                               Internal
+

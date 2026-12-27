@@ -1,0 +1,21 @@
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Number Risk/Issue Description Resolution/Mitigation Strategy
+1) End to End Nightly Cycle testing
+2) End user validation of Interfaces
+5) Support response time to OPM from SCO SME None identified at this time.
+6) Details to be added for Parallel Payroll 4 Dependencies Novi ideniied Gk this Hind.
+on HRM Interfaces
+7) Determine how non-Adv4 users will access NEOGOV. None identified at this time.
+With the potential for Advantage 2.0 to fail, and the need
+for critical Core.NV Project resources to be pulled off of
+8) the project to troubleshoot and fix defects, an alternate Resources will be identified and allocated, on an as needed basis, to
+
+plan must be created to address these issues as it may
+impact the ability of the Teach team to complete project
+work.
+
+resolve any defects in the Advantage 2.0 system.
+
+CORE.NV PROJECT Monthly Status Report — September 2025
+

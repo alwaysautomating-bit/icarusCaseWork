@@ -1,0 +1,54 @@
+The updates below are the major accomplishments around Phase 1C Configuration.
+    •   Accounts Payable – NDOT Travel
+          o
+
+                 ▪   Positive Pay file passed          Validation on September 24.
+                 ▪   Check Form MICR testing is pending.
+                 ▪   ACH file results are pending.
+          o
+                 ▪   NDOT requires a signature from the NDOT Director. CGI Tech created a new
+                     check form on the BIRT Server. The FIN team configured the form in CORENV
+          o
+                 ▪  Configured NDOT’s check and accounts receivable printer in CORENV. The
+                    connectivity has been tested and confirmed.
+    •   Accounts Receivable
+          o
+                 ▪   Tested printing Invoice, Past Due Invoice and Pre-Agency Collection Letters on
+                     the NDOT printer.
+          o
+                 ▪   Following batch jobs are added to nightly cycle for: 1C Go-Live, Generate
+                     Invoice, Past Due Invoice, Select for Collection, and Generate Collection.
+          o
+                 ▪   Updated General Accounting and Accounts Receivable configuration tracker for
+                     Phase 1C Go-Live     data.
+          o
+                 ▪   Configuration solution is completed.
+          o
+                 ▪   The solution is still being worked on and will continue in next sprint.
+          o
+                 ▪   Support is provided where needed.
+          o
+                 ▪   Two Event types are created for JVCA1 as per NDOT’s request.
+          o
+                 ▪   Configured four Event Types and related tables for P1C transaction for
+                     Retainage for NDOT in multiple environments.
+    •   Security & Workflow
+          o Continued NDOT build sessions for security and workflow.
+          o Supported NDOT security and workflow updates as state users assessed the current
+              configuration.
+          o Supported PII scrubbing for       and continued updating               .
+          o Supported Mock 4 tasks.
+    •   Agreements
+          o Mock 4 Support
+                  ▪ Provided functional support for the successful completion of the Agreements
+                     Mock 4 activity.
+                  ▪ This included coordination between the conversion team, and NDOT Agreement
+                     Service team on conversion logic and implementation of that logic.
+          o FHWA Support – Onsite
+                  ▪ Provided support in the preparation of the FHWA, particularly for the PRCs and
+                     the Agreements portion of the demo.
+          o Agreement Training Support
+                                                                                                      5
+
+                                                 Internal
+

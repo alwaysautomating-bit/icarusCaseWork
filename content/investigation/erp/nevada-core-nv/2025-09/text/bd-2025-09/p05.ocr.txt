@@ -1,0 +1,28 @@
+utilized for both the Phase 1B HRM/Payroll implementation as well as the Phase 1C NDOT
+implementation in order to both track the progress of the work leading to the October go-live as
+well as ensure that all critical work is completed. These checklists will continue to be updated,
+reviewed, and discussed on a regular basis to ensure that everything will be ready in time.
+Lastly, the project will see the teams working to provide Post Go-live/Hypercare support of the
+Production environment and the Core.NV system. A War Room will be established to coordinate
+the intake, monitoring, and resolution of any issues identified by end users.
+
+Figure 1-2: Upcoming 30-day Project Activity/Schedule Overview
+
+1.3 60 to 90-day Milestone Schedule Overview
+
+Figure 1-3 below provides an overview of the 60 to 90-day milestone schedule, including the
+immediate horizon of scheduled activities necessary to achieve the milestones.
+
+For the 60 to 90-day outlook, namely November and December 2025, the project will see the
+teams continue working to provide Post Go-live/Hypercare support of the Production
+environment and the Core.NV system. Lastly, the teams will also be working on any “high
+priority” items that have been identified as needed as soon as is possible, post go-live. This
+work will include the interface needed by NDOT for their Masterworks data. Also, meetings will
+resume to discuss the NEOGOV modules (Insight, Onboard, and Learn) and refine the
+requirements as well as upload some of the data needed for the respective functionalities.
+
+Figure 1-3: 60-to-90-day Milestone Schedule Overview
+
+wW
+
+CORE.NV PROJECT Monthly Status Report — September 2025

@@ -1,0 +1,37 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+lift for the work done by our CGI partners as they did not “pre-demo” their work. CGI technical
+resources continue to be very accessible and supportive.
+
+e Remaining HRM reports in validation are not required for October 20 go live however, the
+remaining tasks are heavily reliant on the availability of a single HRM SME. The Tech team is
+collaborating closely with HRM to schedule validation sessions that ensure efficient use of the
+SME's capacity.
+
+3 CORE.NV Project-Level Risks, Issues, and Decisions
+
+In Table 4-1 below are the issues that are currently impacting the CORE.NV Project with their resolution strategy as well as the risks
+anticipated to impact the CORE.NV Project-Level Risks and their corresponding mitigation strategies.
+
+Table 4-1: CORE.NV Project-Level Issues and Risks and the Corresponding Mitigation Strategies
+
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Number Risk/Issue Description Resolution/Mitigation Strategy
+1) None identified at this time. None identified at this time.
+
+— - a meeting with SCO, key The need to have SMEs come to all meetings fully prepared was
+
+stakeholders arrived unprepared, having not reviewed shared with the Executive Committee (with the Deputy Controller
+
+4) ini meeting notes or developed proposed solutions. present). The particular instance detailed in the description was also
+This lack of ee jeopardizes timely alignment on shared. Failure to come prepared wastes valuable resource time and is
+
+federal reimbursement processing and the proposed new potentially a risk to the project. The project team will monitor this risk for
+
+paar a epee = ing wahone wre mput may be compliance and improved discussions during meetings.
+feasible but would likely result in significant manual
+
+CORE.NV PROJECT Monthly Status Report — September 2025 31

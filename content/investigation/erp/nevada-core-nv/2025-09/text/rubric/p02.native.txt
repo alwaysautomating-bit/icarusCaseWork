@@ -1,0 +1,74 @@
+                                                                                                                                                                             One or more of the below circumstances is occurring:
+
+                                                                                          One or more of the below circumstances is occurring:                               •   There are known risks that have not yet been documented and they are
+           All criteria below are being met:                                                                                                                                     impacting, or are expected to impact, the current overall schedule and/or
+                                                                                          •   There are documented risks that do not have mitigation plans in place
+                                                                                                                                                                                 budget.
+           •    All known risks have been documented.                                         but are not expected to impact the current overall schedule and/or
+Risks:                                                                                                                                                                       •   There are documented risks that do not have mitigation plans in place,
+           •    All identified risks have mitigation plans in place.                          budget.
+                                                                                                                                                                                 and they are impacting, or are expected to impact, the current overall
+           •    Mitigation plans for all risks have been communicated, a risk owner has   •   There are mitigation plans that are not effectively assisting to avoid the
+                                                                                                                                                                                 schedule and/or budget.
+                been assigned, and the plans are regularly evaluated and assessed.            correlating risks but are not expected to impact the current overall
+                                                                                                                                                                             •   There are mitigation plans that are not effectively assisting to avoid the
+                                                                                              schedule and/or budget.
+                                                                                                                                                                                 associated risks and they are impacting, or are expected to impact, the
+                                                                                                                                                                                 current overall schedule and/or budget.
+
+                                                                                                                                                                             One or more of the below circumstances is occurring:
+
+                                                                                          One or more of the below circumstances is occurring:                               •   There are known issues that have not been documented and they are
+           All criteria below are being met:                                                                                                                                     impacting, or are expected to impact, the current overall schedule and/or
+                                                                                          •   There are documented issues that do not have resolution plans in place,
+           •    All known issues have been documented.                                                                                                                           budget.
+                                                                                              but they are not expected to impact the current overall schedule and/or
+Issues:    •    All identified issues have resolution plans in place.                                                                                                        •   There are documented issues that do not have remediation plans in
+                                                                                              budget.
+           •    Resolution plans for all issues have been communicated, an issue                                                                                                 place, and they are impacting, or are expected to impact, the current
+                                                                                          •   There are resolution plans that are not effectively assisting to resolve the
+                owner has been assigned, actionable steps to resolve the issue have                                                                                              overall schedule and/or budget.
+                                                                                              associated issue, but they are not expected to impact the current overall
+                been articulated, and a resolution target date has been established.                                                                                         •   There are remediation plans that are not effectively assisting to remedy
+                                                                                              schedule and/or budget.
+                                                                                                                                                                                 the correlating issues and they are impacting, or are expected to impact,
+                                                                                                                                                                                 the current overall schedule and/or budget.
+
+                                                                                          One or more of the below circumstances is occurring:                               One or more of the below circumstances is occurring:
+           All criteria below are being met:                                              •   There are quality standards and requirements for solution configuration        •   There are quality standards and requirements for solution configuration
+                                                                                              and/or documentation deliverables that are not well-defined, but they are          and/or documentation deliverables that are not well-defined and they are
+           •    All quality standards and requirements for solution configuration and
+                                                                                              not impacting the overall quality of the related items and/or end user             impacting the overall quality of the related items and/or end user
+Quality:        documentation deliverables are well-defined and communicated.
+                                                                                              satisfaction.                                                                      satisfaction.
+           •    All quality standards and requirements for solution configuration and
+                                                                                          •   There are quality standards and requirements for solution configuration        •   There are quality standards and requirements for solution configuration
+                documentation deliverables are being assessed and measured,
+                                                                                              and/or documentation deliverables that are not being met but are able to           and/or documentation deliverables that are not being met and they are
+                documented, and are being met.
+                                                                                              be remedied without impacting the current overall schedule, budget,                impacting the current overall schedule, budget, and/or end user
+                                                                                              and/or end user satisfaction.                                                      satisfaction.
+
+           All criteria below are being met:
+                                                                                          One or more of the below circumstances is occurring:                               One or more of the below circumstances is occurring:
+           •    All involved, impacted, and interested parties have been identified and
+                                                                                          •   There are a few involved, impacted, and/or interested parties that are         •   There are numerous involved, impacted, and/or interested parties that
+                documented.
+                                                                                              not being fully engaged with as needed to complete project work and/or             are not being engaged with at all, and as needed to complete project
+           •    All involved, impacted, and interested parties are being engaged
+OCM:                                                                                          prepare them to use the new solution.                                              work and/or prepare them to use the new solution.
+                according to the established Project Communications Plan in order to
+                                                                                          •   There are involved, impacted, and/or interested parties that are showing       •   There are numerous involved, impacted, and/or interested parties that
+                complete project work and prepare them to use the new solution.
+                                                                                              resistance to and/or dissatisfaction with the CORE.NV Project and/or the           are showing strong resistance to and/or complete dissatisfaction with the
+           •    No involved, impacted, and interested parties are showing resistance to
+                                                                                              new solution, but this resistance/dissatisfaction is being addressed and           CORE.NV Project and/or the new solution and this
+                and/or dissatisfaction with the CORE.NV Project and/or the new
+                                                                                              managed.                                                                           resistance/dissatisfaction is not being addressed and managed.
+                solution.
+
+
+
+
+                                                                                                              Page 2 of 2
+

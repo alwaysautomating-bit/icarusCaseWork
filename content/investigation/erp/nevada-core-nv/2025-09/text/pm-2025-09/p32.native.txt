@@ -1,0 +1,62 @@
+                                                                                                                                        VI
+                                                                                                                                        .....
+                                                                                                                                         :::J
+                                                                                                                                                VI
+                                                                                                                                                        ~
+                                                                                                                                        ~       .....
+                                                                                                                                                 :::J
+      Observation                         Recommendation                                       OPM Response                             V)
+                                                                                                                                                ~       :0
+                                                                                                                                                        111
+                                                                                                                                                              ~
+                                                                                                                                                              ...
+                                                                                                                                                V)
+                                                                                                                                        ~               .0
+                                                                                                                                                                ~
+                                                                                                                                        Q.
+                                                                                                                                        0
+                                                                                                                                                ~
+                                                                                                                                                Q.
+                                                                                                                                                        ...
+                                                                                                                                                         0
+                                                                                                                                                        Q.    V)
+                                                                                                                                                                Cl)
+
+
+
+ 266 • The OPM technical team has a • OPM Tech shou ld continue to review               • As reported last month, velocity is not
+       significant amount of interface­    interface staffing resource leve ls and        a good metric for judging prod uctivity
+       related work req uired for Phase    capabi lities, making adjustments where        of the OPM Tech Team. Any
+       18 and 1C (October 2025). The       necessary to meet the required workload.       development work that is not already
+       Jira data indicates a work          Additional ly, improvements shou ld be         in demo/ validation and is designated
+       queue for OPM Tech of 165           made to the col laboration w ith functiona l   fixVersion Phase 18 or Phase 1C is not
+       story points associated with        teams (FIN, HR, NDOT) to ensure timely         needed for October 20.
+       interface work, including 85 of     conveyance of information and
+       these story points in the           requirements to the OPM Tech
+       backlog (not started) status.       development teams to avoid unnecessary • All work for October 20 is in the sign
+       Given the historical velocity of    delays in the interface development            off stage: techn ical testing and                      ...
+                                                                                                                                                 0
+                                                                                                                                                .....          111
+       the team combined w ith             process and subsequent end-to-end              validation  is completed. The technical               ·2             u
+                                                                                                                                                              '..:;
+                                                                                                                                                              · ;;::
+       personnel changes, there is a       testing.                                       testing incl udes the HRM lead. Once                   0
+                                                                                                                                                              u
+                                                                                                                                                ~
+       risk of interface development                                                      the HRM lead "passes" the interface
+       not being completed by the                                                         we move on to include the final
+       required deadline, delaying the                                                    validation w ith f unctional
+       go-live date or significantly                                                      stakeho lders. Thus far the
+       impacting the quality of the                                                       validation/ sign off step has not
+       system at go-live.                                                                 uncovered substantial re-work. We,
+                                                                                          and our f unctional partners, are
+                                                                                          confident in where we stand for the
+                                                                                          October 20 go live. Our efforts are
+                                                                                          focused on obtaining sign off
+                                                                                          documentation.
+
+
+
+c.] plante moran I Audit. Tax. Consulting. I 1r'\~                         • As item is an Issue, Probabi lity is not applicable                              32
+--~                               Wealth Management.       \.....\:,;,,"   **As item is an Action, Probabi lity and Severity are N/ A
+

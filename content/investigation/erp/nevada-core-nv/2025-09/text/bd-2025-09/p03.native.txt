@@ -1,0 +1,48 @@
+1 Roadmap
+This section provides an overview of the CORE.NV Project Roadmap—including strategic
+milestones, timeline updates, changes to the roadmap over the past month, as well as a look
+ahead to the next 30 days and the next 60 to 90 days.
+
+1.1 Previous 30-day Project Milestone Overview
+Figure 1-1 below provides a high-level overview of the previous 30-day CORE.NV Project
+Milestone Schedule, including the CORE.NV Project scheduled activities, completed
+milestones, and performance against plan.
+
+During this first reporting period, workstream teams continued to split their time between
+completing Phases 1B and 1C work, the upcoming FHWA demo, and assisting in resolving
+issues stemming from the recent cyber incident. NDOT has exclusively focused on the
+upcoming FHWA demo, to almost the complete exclusion of any of their Phase 1C work. In
+addition, DHRM as handed off their Phase 1B support work to OPM resources. NDOT's focus
+and DHRM's transitioning of work has strained OPM workstream team resources with this
+increased workload not being sustainable for any real length of time. With only a few weeks
+remaining before the code freeze date and the quiet period, agencies will have to dedicate
+resources to full-time Phase 1B and 1C work in order to smoothly transition to the October 20,
+go-live date.
+
+During this second reporting period, after a great deal of time and effort by the combined
+OPM/BerryDunn and CGI teams in preparation for the FHWA demo sessions, two days of
+meetings were very successfully conducted on September 8th and 9th. The workstream teams
+continue to manually process files in order to keep payments flowing from the Core.NV system.
+The single most important effort currently underway in resolving the impacts from the cyber
+incident is the recreation of the SFTP server. This will allow the automated processing of files
+and will allow the resumption of interface testing and validation. The next reporting period will
+see a flurry of activity with the start of Mock as well as the first sprint, Sprint , of Program
+Increment all leading to the Go/No-go decision date of September 23, 2025, and the code
+freeze date of September 29, 2025.
+
+During this third reporting period, the single largest risk to the Core.NV Project being able to go
+live on October 20, 2025, with Phases 1B and 1C, namely the lack of having a functional SFTP
+server, was finally resolved. The project team immediately set out to distribute security keys to
+the appropriate agencies in order to allow them access to resume testing of the interfaces and
+reports that were awaiting validation. In addition, the nightly cycle can resume normal
+operations and the manual swapping of files in order for them to be processed by the Core.NV
+system can be ceased. While the delay in establishing the SFTP server did cause some loss of
+time in completing project work, it is anticipated that the workstream teams will be able to
+complete the most critical work necessary for a successful go live. Work continues to be
+prioritized, and any non-critical requirements will be scheduled for post-go live completion.
+
+
+
+
+CORE.NV PROJECT Monthly Status Report – September 2025                                                1
+

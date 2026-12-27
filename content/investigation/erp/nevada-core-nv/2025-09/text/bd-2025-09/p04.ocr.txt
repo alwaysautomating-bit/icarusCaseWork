@@ -1,0 +1,44 @@
+During this fourth reporting period, the Executive Committee (EC) unanimously approved the
+October 20, 2025, go live date for Phases 1B and 1C of the Core.NV Minimum Viable Product
+(MVP). The remaining issues involving the re-establishment of the SFTP server were resolved
+and security keys were distributed to the respective agencies. The remaining testing tasks were
+completed in order to determine if the ae were to be deployed into
+production. After a review and discussion of the results, as approved for deployment
+beginning after the nightly cycle on September 26, 2025. As such, the Core.NV system was to
+be taken offline/down on both 09/26 and 09/27 and then brought back online/up on 09/28.
+Validation work continued with NDOT in an effort to complete all work by the upcoming due
+dates. Key dates include: 09/29 - code freeze date; 10/03 - final date to enter all transaction;
+10/06 - quiet period start date.
+
+During this fifth and final reporting period, work continued to fully restore the SFTP server. Once
+completed, the existing backlog of files will be processed to catch up with present day
+processing. A mini-mock, labeled as Mock Hl was completed to further refine the NDOT
+Project data and identify any discrepancies/inaccuracies as compared to data from both the
+Advantage 2.0 system and Masterworks. Several session were conducted with NDOT
+resources to assist with data validation and to answer questions. NDOT functional resources
+are to be working to validate the data from the mini-mock with a due date of Monday, October 6,
+2025. A final, combined HRM/NDOT. Readiness Assessment meeting was conducted to assess
+all remaining work and when that work will be completed. All agency transactions were to have
+been submitted by 10/03/2025 with the quiet period set to commence on 10/06/2025.
+
+Figure 1-1: Previous 30-day Project Milestone Overview
+
+1.2 Upcoming 30-day Project Activity/Schedule Overview
+
+Figure 1-2 below provides an overview of the status of in-progress activities, and risk levels
+associated with meeting upcoming, short-term (i.e., next 30 days) target milestone dates and
+rationale.
+
+For the next monthly reporting period, October 2025, the Core.NV Project will see the
+completion of the first sprint of Program Increment | namely Sprint i which is a two-week
+sprint that will end on October 3, 2025. This date is also the one communicated to all agencies
+for them to submit their final transactions, so that they can be processed and recorded prior to
+the beginning of the quiet period, which begins on Monday, October 6, 2025. Sprint which is
+also a two week sprint, will take the project to Friday, October 17, 2025, which is the last
+working day prior to the go live date of Monday, October 20, 2025.
+
+The workstream teams will continue to work very closely with NDOT and DHRM Subject Matter
+Experts (SMEs) and other CORE.NV Project resources to test and validate all of the work
+needed for October 2025’s go-live event. Readiness Assessment Checklists will continue to be
+
+CORE.NV PROJECT Monthly Status Report — September 2025 z

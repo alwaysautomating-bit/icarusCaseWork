@@ -1,0 +1,47 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Account coding for CACRs must be finalized to support 10/20 go-live.
+Concerns:
+
+How changes in transaction handling could affect CMIA interest calculations & Treasury-State
+Agreement reporting, especially if legacy systems are still required for FY26.
+
+Configuration Approvals:
+rior to cut-over received full support. Testing will occur in Pecfore
+
+Pian to oc
+any Prod deployment. ticket will be logged to initiate the approval process.
+
+During the fifth reporting period of September 2025:
+
+Accomplishments:
+
+e Completed ongoing data validations for transportation department and budget/cost accounting
+modules.
+
+e Supported go-live readiness, including war room preparation and validation of critical modules
+(accounts receivable, accounts payable, agreements, security).
+
+e Finalized and loaded statewide and department-specific budgets into the financial system.
+
+e Approved check form changes for production deployment; validated check forms and positive
+pay files for bank accounts.
+
+e Conducted and documented incident management meetings, action items, and technical
+troubleshooting for user acceptance testing and production support.
+
+e Developed and refined scripts for reimbursement and cash receipt transactions; supported
+configuration and testing of nightly batch cycles.
+
+e Facilitated meetings to finalize form printing and created job aids for end users.
+
+e Coordinated with multiple teams to review quiet period events, system requirements, and
+compliance checklists.
+
+Risks/Concerns/Blockers:
+
+e Data migration and validation challenges due to issues with agency-side systems and
+alignment across technical teams.
+
+CORE.NV PROJECT Monthly Status Report — September 2025 7

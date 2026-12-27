@@ -1,0 +1,54 @@
+                  ▪   Continued to provide feedback and any support needed to finalize training
+                      materials for Agreement Services.
+    •   Cost Accounting
+          o Supported FHWA Demo prep meetings and ongoing testing sessions. The ongoing
+              testing sessions have been instrumental in familiarizing NDOT users with the Cost
+              Accounting functionality.
+          o Provided onsite support for the FHWA demo from September 8 - 9, 2025.
+          o Met with NDOT Financial Management and Project Accounting teams to review Mock 4
+              data conversion results. Data conversion feedback from NDOT teams is ongoing and
+              discussions are being held to resolve data discrepancies.
+          o Supported cross-functional meetings to review, discuss, and address Cost Accounting
+              related requirements impacting FIN, TECH, and HRM.
+    •   Budget Control and COA
+          o Supported cross-functional meetings to review, discuss, and address Budget Control
+              and Chart of Accounts requirements impacting FIN, TECH, and HRM.
+
+Blockers with Resolution Plan:
+
+   •    None
+
+Human Resources Management (HRM)
+The HRM team focused on supporting the Mock 4 effort, reviewing the output of the Cycle Simulation
+tests, supporting the FHWA demo, supporting the Technical Team’s builds, validating interfaces and
+reports, and continuing NEOGOV discovery.
+
+Major Accomplishments:
+    •   Mock 4
+          o Converted HRM 2X data from September 11 to 4X as part of the Mock 4 effort. The
+              HRM team participated in planning, including validating the steps prior to the actual
+              Mock. As part of the Mock, the team validated data and ran batch jobs to perform mass
+              changes jobs to support FDOT conversion and the move to Positive Pay.
+    •   Cycle Simulation Testing
+          o Completed two additional rounds of testing for HRM cycles.
+                 ▪ Ran cycles in          using Mock 3 data (July 14, 2025).
+                         • Utilized the scheduler to mimic the production nightly cycle runs from July
+                              25 to August 8, 2025.
+                 ▪ Ran cycles in          using Mock 4 data (September 11, 2025).
+                         • Utilized the scheduler to mimic the production nightly cycle runs from
+                              September 11 to September 19, 2025.
+                 ▪ Performed tuning of cycles.
+    •   FHWA Demo Support
+          o Supported the FHWA Demo by running payroll cycles, validating results of the PAM
+              process, and answering questions as the teams prepared for the demo.
+          o Attended first day of the demo to answer questions and run a payroll when requested.
+    •   NEOGOV
+          o Held NEOGOV meetings for Onboard, Insight, and Learn.
+                 ▪ Participants from DHRM, OPM, CGI, and NEOGOV attended weekly meetings
+                     facilitated by the NEOGOV team.
+                 ▪ Provided NEOGOV an opportunity to present the work completed based on the
+                     information provided by the State teams.
+                                                                                                     6
+
+                                                Internal
+

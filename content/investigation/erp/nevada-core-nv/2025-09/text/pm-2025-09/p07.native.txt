@@ -1,0 +1,35 @@
+              Key RAID items since last report                                                                        «:@rll ~
+
+              Each IV&V RAID item has been documented in the accompanying document, Observations and
+              Recommendations Spreadsheet
+
+
+                                     OPM                                                       IV&V
+                                                                     Em Mar             Apr May Jun            Jul   Aug Sep
+ Risks Open *           7        6      1      1       3        8       5       10       8      11       6      8    9      7
+ Actions
+                        1        1      0      0       0                         5       5       3       6      4     1     2
+ Open***
+ Issues Open            1        2      1      1       0        2       0        5       7       9       3      3    5      5
+
+
+ Decisions**            3        9      9      0       7        2       7
+
+ Decisions
+                        1       4       4      0       4        1       4
+ Open**
+
+
+
+
+ * Includes Candidates for NV Project
+ ** IV&V Decisions - IV&V not making decisions, but many Action items can be considered Decisions when adjudicated
+ *** OPM discontinued reporting Action Items
+
+
+c.] plante moran I Wealth
+--~
+                   Audit.Tax.Consulting. I lr'\~"
+                          Management.       \.....\:,;,,
+                                                                                                                                 7
+

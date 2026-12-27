@@ -1,0 +1,71 @@
+                                                                                                 Project Health Assessment Rubric
+
+
+
+                                                                                                                   Project Health Status Categorizations
+Project Health
+                                                     Green                                                                     Amber or Yellow
+ sessment Area
+                 All criteria below are being met                                                One or more of the below circumstances is occurring:
+                                                                                                                                                                                    One or more of the below circumstances is occurring:
+                     The scope is well-defined.                                                      There are one or more areas of scope that have yet to be fully defined,
+                                                                                                                                                                                        There are areas of scope that have yet to be fl.Illy defined, and these
+                     The scope has not been changed outside of the original scope definition         but they are not expected to impact the current overau schedule and/or
+                                                                                                                                                                                        unknowns are expected to impact the current overall schedule andfor
+                     or any scope changes made are not expected to impact the current                budget.
+ope:                                                                                                                                                                                    budget.
+                     overall schedule or budget.                                                     The scope has not been changed outside of the original scope definition
+                                                                                                                                                                                        The scope has been changed outside of the original scope definition and
+                 If scope re-baselining has ocwffed, status may retum to this                        or any scope changes made are expected to have no, or minimal,
+                                                                                                                                                                                        any such scope changes are expected to impact the current overan
+                 categonzation---provided that the above criteria is met for the re-baselined        impact to the current overall schedule or budget, and wiU not impact the
+                                                                                                                                                                                        schedule or budget andfor critical path.
+                 scope                                                                               critical path.
+
+                 All criteria below are being met:
+                                                                                                 One or more of the below circumstances is occurring:
+                     The schedule and critical path are well-defined.                                                                                                               One or more of the below circumstances is occurring:
+                                                                                                     There are areas of the schedule that have yet to be fl.lily defined, but the
+                     The schedule is progressing as planned, with all critical path milestones                                                                                          There are areas of the critical path schedule that have yet to be fully
+hedule:                                                                                              critical path is well-defined.
+                     and deadlines being met                                                                                                                                            defined..
+                                                                                                     The schedule is not progressing as planned but, all critical path
+                 If schedule ~selining has occurred, status may retum to this                                                                                                           The sched\Jle is not progressing as planned and critical path milestones
+                                                                                                     milestones and deadlines are currently being met and are expected to
+                 categorization---provided that the above criteria is met for the re-basellned                                                                                          and deadlines are not being met andfor are expected to not be met
+                                                                                                     continue to be met.
+                 schedule.
+
+                 All criteria below are being met:                                                                                                                                  One or more of the below circumstances is occurring:
+                                                                                                 One or more of the below circumstances is occurring:
+                     The budget is well-defined.                                                                                                                                        There are areas of the budget that have yet to be fUlly defined and
+                                                                                                     There are areas of the budget that have yet to be fully defined, but
+                                                                                                                                                                                        estimated funds needed are not expected to be available.
+                     Budget fl.Inds have been allocated as needed.                                   estimated fl.Inds that will be needed are available.
+                                                                                                                                                                                        Budget funds are not being aUocaled as needed and this is impacting
+st:                  The budget is being expended as required.                                       Funds needed are exceeding originaly budgeted funds and it is
+                                                                                                                                                                                        the critical path.
+                 Ifbudget ~se/ining has occurred, status may retum to this                           impacting the current overall schedule but, not the critical path.
+                                                                                                                                                                                        The budget is being over-expended per the original planned budget and
+                 categonzation---provided that the above criteria is met for the re-baselined        The short-term budget is being over-expended but, spending is
+                                                                                                                                                                                        spending is expected to exceed the overall budget (including any
+                 budget                                                                              expected to remain within the overall long-term budget
+                                                                                                                                                                                        contingency funds).
+                                                                                                                                                                                    One or more of the below circumstances is occurring:
+                                                                                                 One or more of the below circumstances is occurring:                                   There are needed resources that have yet to be fully identified and this
+                 All criteria below are being met                                                    There are needed resources that have yet to be fully identified, but it is         is impacting, or is expected to impact, the current overall schedule
+                                                                                                     not expected to impact the current overall schedUle andfor budget                  andfor budget
+                     All needed resources have been identified.
+sources:                                                                                             There are identified resources that have yet to be allocated, but they are         There are identified resources that have yet to be allocated and they are
+                     All identified resources have been allocated.
+                                                                                                     not expected to impact the current overall schedule andfor budget                  impacting, or are expected to impact, the current overall schedule andfor
+                     There are no overaUocated resources.                                                                                                                               budget.
+                                                                                                     There are resources that are overallocated, but these are not expected
+                                                                                                     to impact the current overall schedule andfor budget                               There are allocated resources that are overanocated and it is impacting,
+                                                                                                                                                                                        or is expected to impact, the current overall sched\Jle andfor budget
+
+
+
+
+                                                                                                                                                                                                                                                        2
+

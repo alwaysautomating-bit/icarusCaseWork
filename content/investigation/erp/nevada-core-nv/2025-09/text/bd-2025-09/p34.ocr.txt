@@ -1,0 +1,58 @@
+Number
+
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Risk/Issue Description
+
+Resolution/Mitigation Strategy
+
+accounting corrections post-go-live, increasing
+operational risk and resource strain.
+
+2)
+
+End User Interface Validation for NDOT go live
+
+The Current State of End User Validation of Interfaces on
+09-Sep-2025 is as below.
+
+Phase1B and Phase1C: 9 out of 43 Interfaces required
+for October 20 release have completed End User
+Validation.
+
+The End user validation is impeded by unavailability of a
+SFTP server. Once this server becomes available, we
+will need to:
+
+e Re-issue new SSH keys to all Agency
+representatives identified as Interface validators.
+
+e Provide access to the test environment (if not
+provided already) for these individuals.
+
+e Once they confirm access to both of the above,
+they will need to ensure files are loaded into the
+nightly cycle folders, then after the nightly cycle
+runs, confirm their data in the test environment.
+
+For P1A, it took about x week to get all agencies keyed,
+and environment access confirmed, and then about
+another 2-3 weeks to get all agencies to go in and
+validate data. This is not a duration estimate, as it
+COULD be done in less time with full commitment by the
+agency representatives, but until we have SFTP up and
+running, we cannot do anything other than grant test
+environment access to identified individuals.
+
+None identified at this time.
+
+3)
+
+End User Interface Validation for Phase-1B HRM
+
+None identified at this time.
+
+CORE.NV PROJECT Monthly Status Report — September 2025
+
+32
+
