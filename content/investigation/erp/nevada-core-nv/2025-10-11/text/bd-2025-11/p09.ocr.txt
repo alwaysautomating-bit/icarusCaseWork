@@ -1,0 +1,62 @@
+Workstream Status Review
+
+Next Month Upcoming Activities
+
+Current Month Status
+
+o Help desk ticket resolution for Cost Accounting and Budget Structures.
+o Security production support and closure of critical tickets.
+o Documentation of lessons learned and escalation of complex issues.
+e Completed creation and review of job aids for organizational change management.
+
+e Finalized preparations for Phase 2 Procurement/VSS and Cost Accounting discovery
+sessions:
+
+o Developed presentations and drafted new Jira stories.
+o Setup resources and initial meetings.
+e Supported UAT Round 2 activities by closing action items and tracking open issues.
+
+e Assisted with technical validation and conversion tasks for NDOT agreements, projects, and
+grants.
+
+Risks/Concerns/Blockers:
+e No new blockers reported this week.
+
+During this first reporting period of November 2025:
+
+Accomplishments:
+e Successfully processed payroll for all employees, ensuring accurate and timely payments.
+e Corrected PERS deductions and resolved issues with pay stub display in NEATS.
+
+e Continued hyper-care and production support for HR systems, including monitoring and rapid
+issue resolution.
+
+e Supported payroll and personnel management module go-live activities and validated user
+roles.
+
+e Completed fixes for pay parameters for non-classified employees and addressed mismatches
+between NEATS and Advantage systems.
+
+e Finalized and shared new Service Desk job aid for HRM go-live reminders.
+
+e Assisted with end-user validation and approval for pending payment and balance reports.
+
+Upcoming Activities:
+
+NEOGOV Leadership Meeting
+on Monday to weave OCM,
+Training, and OPM/BerryDunn
+with DHRM activities moving
+forward.
+
+Attract, Learn, Insight, Onboard,
+and Connect NEOGOV
+discovery weekly meetings
+continue. Beginning Insight end
+user training.
+
+Partnering with Tech and FIN on
+Enhancements workflow and
+
+CORE.NV PROJECT Monthly Status Report —- November 2025
+

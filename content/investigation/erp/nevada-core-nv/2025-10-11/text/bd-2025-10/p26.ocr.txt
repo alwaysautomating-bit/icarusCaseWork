@@ -1,0 +1,43 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+o Reports team supporting NDOT in their mapping; business identified 6 additional
+Accounting/Travel reports likely to be canceled (duplicates of ADV4 reports). Working with
+business to identify those reports critical for Oct 20 and develop plan for those to complete
+post go-live.
+
+e Of 25 reports identified as of today: Sign Off 4: Sign Off requested: 0; Ready for Sign Off: 1;
+Ready to Demo: 3; In progress: 11; Cancelled - 18
+
+Data Warehouse & Date Conversion:
+
+e FDOTDW report development was blocked for the Las Vegas development resources until
+10/2 which impacted productivity.
+
+e HRDW Reports: Of 42: Ready to release: 37; Ready to Demo: 5
+e HRDW Batch/Bridge: Of 24 tasks; Ready to release — 13; Review & Testing: 9; Cancelled - 2
+
+e FDOTDW Reports: Of 19: Ready to release — 1; Ready to Demo: 12; Review & Testing: 0; In
+progress: 5; Backlog : 0. NDOT technical and project leadership have stated that their
+resources do not have the capacity to only conduct spot checks for report validation.
+
+e FDOTDW Batch/Bridge: Of 35 Tasks: Ready to Release/Done: 26; Review & Testing: 6
+Risks/Concerns/Blockers:
+
+e Only remaining development work not in validation is FDOTDW reports. The team believes
+that work will be completed by end of next week, or worst case scenario, the week of go live.
+
+e HRM functional has a very large load in validation, large lift for the work done by CGI as they
+did not “pre-demo’ their work.
+
+e Remaining HRM reports in validation are not required for October 20 go live however, the
+remaining tasks are heavily reliant on the availability of a single HRM SME.
+
+During this second reporting period of October 2025:
+
+Project Management:
+e HRM and NDOT Readiness and Cut-over Plan review
+
+e Conducted daily Go-Live Cut-over readiness task review working sessions
+
+CORE.NV PROJECT Monthly Status Report — October 2025 24

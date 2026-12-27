@@ -1,0 +1,55 @@
+                     •   When applicable, reoccurring Receivable (RE) transactions have been
+                         created.
+
+             ▪   Configure to not update the                           Table.
+             ▪   Configure to result in a total amount of $0 or trigger an error.
+
+             ▪   Identify and document the General Accounting and Accounts Receivable
+
+             ▪   Verify the identified                                                  .
+             ▪   Verify the                                                         .
+             ▪   Assisted with
+
+             ▪   All the                     have been printed with the correct name and address
+                 and provided to NDOT.
+
+             ▪   Added records on                      for a Prefix associated with FDT-generated
+                 REs
+
+             ▪   The ticket is in progress. CGI FIN working with tech team with the solution
+
+              ▪ Configure on the         table.
+      o   Provided NDOT with the following Job-aids:
+              ▪ CR Transactions with Multiple Vendors and Multiple Accounting Lines
+              ▪ NDOT Future Transaction Triggering (FDT) for RERE Customers
+              ▪ NDOT Reprint Invoice on          page
+      o Provided Hands on training to NDOT for the following:
+              ▪ Create Receivable (RE) transaction
+              ▪ Reprinting an invoice on        page
+              ▪ Create Cash Receipt (CR) via copy forward functionality with Multiple Vendors
+                 and Multiple Accounting Lines
+•   Security and Workflow
+      o Supported Go-Live Activities
+              ▪ Assisted with moving                                tables from
+                 prior to cutover
+              ▪ Assisted with creating the           document to load users
+              ▪ Assisted with migrating              changes into
+•   Agreements
+      o Go-Live Support
+              ▪ Ticket creations, tracking, and support:
+
+
+                             o   In progress. CAPS indicated a fix has been identified.
+
+
+                             o   Awaiting update from SCC Team
+
+                             o             created and populated in            .
+                             o   Completed, awaiting final confirmation from NDOT to close
+
+                             o   Updated needed on Transaction Control Configuration
+
+                                                                                                    5
+
+                                            Internal
+

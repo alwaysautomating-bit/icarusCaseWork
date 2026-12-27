@@ -1,0 +1,47 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e All teams will continue to support Hypercare.
+
+e Continuing discovery and planning for Integrations
+
+¢ Continue analysis and development for [—Masterworks, IProMiles, and
+(SSA) in Sprint 9.5, begin work on J
+
+e HRM Reports RPT419, RPT166, and RPT171 scheduled for Sprint 9.5
+e Complete Tech component for the CORENV Legacy System Impact Report
+
+During this third reporting period of November 2025:
+Project Management:
+
+e Continued Hypercare support including workflow for production support and incident
+management.
+
+e Obtained PMO lead feedback on Tech Team Roles and Responsibilities document
+
+e Continued discovery for Phase 2 integrations.
+
+e Continued drafting Tech component for CORENV Legacy System Impact Report
+Interfaces:
+
+e Provided Hypercare support; reviewed nightly-cycle issues daily.
+
+e Continued OPM/CGI knowledge transfer sessions.
+
+e SFTP: continued documenting current archive process.
+
+¢ Continued discovery and analysis for J Masterworks.
+
+e Continued production hardening
+
+e Initial scope analysis for new CoreStream interface
+Reports:
+
+e Team is working to obtain final validation of all Bank Recon reports (5)
+
+e Development for BQ80
+
+¢ Development for reports to support J (PERS), I
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 20

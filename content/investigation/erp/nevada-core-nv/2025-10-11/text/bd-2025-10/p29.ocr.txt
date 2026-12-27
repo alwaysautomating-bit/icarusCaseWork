@@ -1,0 +1,39 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e FDOTDW reports are ready for NDOT spot check after data conversion is completed
+
+e HRDW Reports: Final 4 reports to be validated once data warehouse conversion is complete
+Upcoming Activities:
+
+e Support data warehouse validation
+
+e Support go live
+
+e Continue report development in yay
+
+During this fourth reporting period of October 2025:
+Project Management:
+e Provided Hypercare support.
+e Developed initial draft for Tech Team R&R.
+e Revisited discovery for Phase 2 integrations.
+Interfaces:
+e Provided Hypercare support.
+e Held daily nightly cycle reviews.
+e Developed plan to demo CGl-developed interfaces to optimize production support.
+e Held OPM/CGI joint review of draft architecture diagram.
+
+e SFTP: held working sessions with 3rd parties. Continued documenting current archive
+process.
+
+e Restarted discovery and analysis for JJ Masterworks.
+Reports:
+
+e Obtained sign off on 2 of 3 post-October 20 HRM reports; remaining one is in validation/demo.
+Data Warehouse & Data Conversion:
+
+e Completed FDOTDW conversion troubleshooting.
+
+e Conducted HRDW conversion troubleshooting.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 27

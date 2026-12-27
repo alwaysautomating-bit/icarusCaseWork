@@ -19,5 +19,5 @@ Paths:
 OCR: pages with fewer than 60 native words were rendered at 300 dpi (pdftoppm) and read with `tesseract --psm 3`.
 LlamaParse not used; held items H1–H3 in `statements.json` are its candidates.
 
-Check: `node content/investigation/erp/nevada-core-nv/2025-09/validate-quotes.mjs content/investigation/erp/nevada-core-nv/2025-09`
+Check: `node content/investigation/erp/nevada-core-nv/validate-quotes.mjs content/investigation/erp/nevada-core-nv/2025-09`
 verifies every quote against its page text (whitespace and typographic quotes normalized) and every anchor/tension ref.

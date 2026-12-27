@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+Risks/Concerns/Blockers: SOP for J as well as
+None working with Tech on HRM
+Upcoming Activities: reports.
+e Meeting with OCM for Phase 2
+
+Continue hyper-care support, monitoring for any new issues and ensuring smooth operations. . .
+° ¥P PPO 9 y 9 pe planning/forecasting.
+e Address outstanding import errors and authorization discrepancies.
+e Prepare for migration and administrative setup of new HR modules and Phase 2 planning.
+
+e Validate and monitor interfaces and payroll processes, track workarounds for inclusion in
+future updates.
+
+e Conduct backlog refinement and sprint planning for HRDW and related reporting tasks.
+
+During the second reporting period of November 2025:
+
+Accomplishments:
+
+e Continued Hypercare and production support for Phase 1 go-live of Core.NV, including
+monitoring systems and responding to user issues promptly.
+
+e Maintained logging and tracking of all support requests, ensuring regular updates to users.
+
+e Provided dedicated support for HRM configuration and operational processes to stabilize the
+production environment.
+
+e Established security and workflow troubleshooting processes to ensure system integrity during
+Hypercare.
+
+Risks/Concerns/Blockers:
+
+e No new blockers reported this week; previous risks related to readiness and cut-over activities
+have mitigation plans in place.
+
+e Continued vigilance required for any late-emerging issues during Hypercare and stabilization
+efforts.
+
+Upcoming Activities:
+e Complete outstanding support tickets and validate acceptance criteria for open stories.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 8

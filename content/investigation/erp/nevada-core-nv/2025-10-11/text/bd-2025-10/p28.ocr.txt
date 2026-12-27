@@ -1,0 +1,37 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e HRDW Batch/Bridge: Of 24 tasks; Ready to release — 22; Cancelled — 2
+Upcoming:
+
+e Support validation of remaining inbound interfaces; support 3rd parties in validating SFTP
+access and file transmission
+
+e Support data conversion
+e Continue report development in yg
+
+During this third reporting period of October 2025:
+Project Management:
+e HRM and NDOT Readiness and Cut-over Plan support
+e PROD incident management
+e Project SFTP re-establishment support
+Interfaces:
+e Developing production support tool to enable easier troubleshooting
+e HRM: Support validation sessions, all inbound interfaces signed off.
+
+e SFTP: Agency SFTP finalized. PEBP 3rd parties still validating access/keys. If 3rd parties do
+not validate by go live, no impact on payroll. Prepared to continue legacy push processes for
+PEBP 3rd parties.
+
+Reports:
+e HRM: Oct 20 reports moved to production. Three post go-live reports are being validated.
+
+e NDOT: October 20 reports moved to production. Reports team continue to support NDOT
+reports team on post go live reports.
+
+Data Warehouse & Data Conversion:
+e Provided conversion extracts for HRDW and FDOTDW to CGI.
+e Identified and resolved a NEATS timekeeping mapping issue.
+e Conducted post Adv4 conversion data warehouse conversion for FDOTDW and HRDW.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 26

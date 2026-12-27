@@ -1,0 +1,35 @@
+Major Accomplishments:
+   •   Test Automation (Test Savvy):
+          o Continued CGI Testing as a Service (TaaS) team activities.
+          o Included 300 automated test scripts for TaaS initial automation effort.
+                 ▪ 244 scripts identified by OPM (125 FIN scripts and 119HR scripts).
+                         • 52 of these OPM approved test designs have been automated by the
+                            TaaS team.
+                 ▪ 56 automation test designs yet to be identified by OPM. This activity continues to
+                     make progress each week.
+
+
+Blockers with Resolution Plan: None
+
+Agile Project Management (APM)
+The APM Team focused on supporting the FIN and HRM teams through Go-Live and subsequent
+Hypercare phase. The emphasis was on ensuring teams got support they needed to resolve tier 4, & 5
+level issues, and working with leads to on communication back to stakeholders as issues were
+resolved.
+Major Accomplishments:
+   •   Go-Live Hypercare:
+          o Facilitated issue triage and coordinated timely escalations during the initial two weeks
+              post-launch.
+          o Monitored system stability metrics and worked closely with the support and technical
+              teams to reduce incidents.
+   •   Team & Stakeholder Support:
+          o Supported team ceremonies (PI Planning prep, sprint reviews, retrospectives).
+          o Maintained clear communication between FIN and HRM leads for issue prioritization and
+              capacity management by using standups and weekly lead meetings.
+
+
+
+
+                                                                                                     7
+                                               Internal
+

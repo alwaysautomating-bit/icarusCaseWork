@@ -1,0 +1,61 @@
+Project Issue Heat Map and Register:
+
+
+
+
+                                                Priority3
+High Exposure                                               P0 – Very High
+Medium Exposure                                             P1 – High
+Low Exposure                                                P2 – Medium
+                                                            P3 – Low
+                                                                                            2-                              4-
+                                                                             1 - Low                      3 - High                  5 - Critical
+In Review Candidates                 0                                                     Medium                       Significant
+Active Issues                        0                                                                   Severity4
+Recently Closed Issues               0
+
+Project Decisions:
+
+Project Decisions are logged and maintained in Jira. Figures were pulled on November 28, 2025.
+In Review Candidates                        0
+Active Decisions                            0
+Recently Closed Decision                    0
+
+Schedule Management & Deliverables:
+
+     •    The following November project deliverables were approved by OPM:
+             o EUT Monthly Progress Report October – Approval 11/6/2025
+             o Monthly Status Report #25 – Approval 11/18/2025
+             o P1B Hypercare Support Month 1 – Approval 11/26/2025
+
+
+Scope Management:
+
+     •    In Progress Change Requests:
+              o None
+
+Financial
+The Financial Team focused on the NDOT Phase 1C Go-Live Hypercare activities. This included
+recurring meetings with OPM and NDOT teams to discuss any issues and questions. In addition, CGI
+and OPM worked to resolve submitted tickets as reflected in the accomplishments section below.
+
+Major Accomplishments:
+Phase 1A Ongoing Support:
+
+      •     Accounts Payable:
+                o
+                          ▪     Worked with OPM to correct checks in CORE.NV that were incorrectly marked as
+                                Stale on the        table and not reconciled due to         files being
+                                missed during the January Go-Live.
+                o
+
+
+
+3
+  Issue Priority: A metric that conveys the severity of an Issue so that agents can react accordingly. It identifies the relative importance of an
+incident and is usually based on the impact and urgency.
+4
+  Issue Severity: The degree of harm or potential harm caused by the incident/problem.
+                                                                                                                                                     3
+                                                                        Internal
+

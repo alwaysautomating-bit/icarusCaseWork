@@ -1,0 +1,51 @@
+Blockers with Resolution Plan: None.
+
+Technical
+The Technical Team continued to provide Hypercare for the project with focus on Nightly Cycles,
+Payroll, and Interfaces.
+
+Major Accomplishments:
+    •   Coordinated with CGI Cloud Team in scheduling and executing two Regular Payrolls in
+        November.
+    •   Analyzed Nightly Cycle Behavior and the Payroll Cycle and made changes in the cycle to
+        accommodate the State’s Business requirements. The Regular Cycle, Deadline Cycles, Online
+        and Supplemental Cycles were adjusted to accommodate the State’s business needs working
+        in coordination with the State and CGI Cloud Teams.
+    •   Implemented Performance Enhancement Changes to improve Nightly Cycle Performance with
+        Paycheck Processor Job.
+    •   Supported Delayed Printing of Checks and Transmissions of EFTS based on the State’s
+        request.
+    •   Changed                                  Interfaces to accommodate the updated requirements
+        from the State.
+    •   Initiated handover of Phase 1 HRM Interfaces to the OPM Technical team with completion
+        expected in December.
+
+Blockers with Resolution Plan:
+
+    •   None
+
+Environment and Legacy Operations
+Following the successful Phase 1 Go-Live, November was dedicated to transitioning environments into
+a Steady State to ensure stability and reliability. At the same time, preparations completed to support
+Hypercare activities, enabling rapid response and issue resolution. These efforts were completed in
+parallel with ongoing environment support and Phase 2 preparation.
+Major Accomplishments:
+    •   Environments:
+          o Refreshed environment         with              backup as of November 10, 2025.
+          o Refreshed following environments                                 with Go-Live backup.
+    •   Phase 2 Environment Support:
+          o Continued testing for       Payroll cycle testing prior to actual
+              execution for seamless payroll.
+          o Completed                  Container deployment to          .
+          o Continued support of Discovery sessions.
+
+Blockers with Resolution Plan: None
+
+Testing
+The Testing Team focused on test script automation support, and early planning efforts for Phase 2 UAT
+activities.
+
+
+                                                                                                          6
+                                                Internal
+

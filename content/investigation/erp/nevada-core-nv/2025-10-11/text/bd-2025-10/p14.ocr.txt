@@ -1,0 +1,41 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+o Completed functional validation for multiple conversion groups, including reports, interfaces,
+and payroll components.
+
+o Conducted shakedown and spot checks for leave balances and payroll accuracy.
+
+Supported go live and cut-over activities, ensuring smooth transitions and rapid issue
+resolution.
+
+o Loaded HRM users into production and assigned roles for feature access.
+o Provided ongoing support for NEOGOV implementation.
+o Validated security and workflow configurations for production readiness.
+Risks/Concerns/Blockers:
+e No active blockers reported this week.
+Upcoming Activities:
+e Support technical team efforts for resolving outstanding report, interface, and conversion
+defects.
+
+e Continue cut-over support and production monitoring.
+
+e Finalize interface and report validation, including sign-off by agencies and third parties.
+e Maintain hyper-care and go-live support to address any emerging issues.
+
+e Continue implementation support for NEOGOV and related recruiting processes.
+
+During this fourth reporting period of October 2025:
+Accomplishments:
+
+e HRM Minimum Viable Product (MVP) successfully went live.
+e Interfaces processed 192 transactions without major issues.
+
+e Automated step advancement completed for over 400 employees.
+e Time sheet validation largely successful; only one failure for a valid reason.
+e Nightly cycles remained stable with no critical errors.
+
+e Multiple configuration decisions implemented to resolve reported issues.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 12

@@ -1,0 +1,49 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+Risks/Concerns/Blockers:
+
+e Accritical defect related to employee ID (root cause identified, update expected soon); another
+concerning adjustments is under review to determine criticality and possible workaround.
+
+Recurring issue with OCHK resolved temporarily, a permanent solution is needed for
+production.
+
+Validation tasks are heavily reliant on the availability of a single SME, which may impact
+timelines.
+
+Some discrepancies found in leave balances, fringe displays require further review and
+resolution.
+
+e Items from readiness assessments and conversion efforts still need follow-up.
+
+e Certain payroll and data conversion issues require ongoing monitoring and technical fixes.
+Upcoming Activities:
+
+e Continue supporting technical teams with report, interface, and conversion defect resolution.
+
+e Conduct post-mock cycle simulation testing.
+
+e Advance cut-over planning and checklist development for transition.
+
+Complete interface and report validation and obtain agency sign-off.
+
+Maintain support for external HR system implementation.
+
+Finalize production cycle documentation and address outstanding issues.
+
+Prepare for go-live phase with dedicated support and regular check-ins.
+
+Continue development and validation of automation scripts and data conversion processes.
+
+Monitor and resolve any new issues arising from ongoing testing and validation.
+
+During this second reporting period of October 2025:
+
+Accomplishments:
+
+e Progress made on interface and report validation, with most third-party vendors confirming
+SFTP access and readiness for file transfer validation.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 10

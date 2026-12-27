@@ -1,0 +1,53 @@
+Financial
+In October, Financial focused on the Phase 1C (NDOT) Go-Live Achieve Stage activities ahead of our
+Go-Live on October 20. This included completing our final Mock Installations and completion of the
+NDOT Project Data load to the production system. The team successfully accomplished CGI and
+Nevada Department of Transportation’s goal of going live on Advantage 4 in CORE.NV.
+
+Major Accomplishments:
+Phase 1A Ongoing Support
+
+    •   Accounts Payable
+
+                 ▪   Worked with OPM to correct checks in CORE.NV that were incorrectly marked as
+                     Stale on the        table and not reconciled due to Paid Check files being
+                     missed during the January go-live.
+
+                 ▪   Work with OPM to provide solution to updating error messages on the
+                     table that were preventing disbursements from being created in CORENV.
+
+                 ▪Provided functional support to the Training Team for the 1099 process which
+                  includes assistance in the application on the process and reviewing training
+                  materials.
+Phase 1C (NDOT) Configuration
+    •   Accounts Payable – Phase 1C (NDOT) Go-Live
+
+                 ▪   SCO's printing job now only process for
+
+
+                 ▪   Provided functional support for NDOT nightly cycle updates for Interfaces and
+                     Batch Jobs. This includes ensuring interfaces and jobs needed for NDOT were
+                     added/updated and providing support to the OPM and CGI Tech Teams as they
+                     developed the interfaces.
+
+                 ▪   Provided on-site support to NDOT during the week of 10/20/25 for Phase 1C
+                     (NDOT) Go-Live.
+                 ▪   Support included addressing any issues that arise, answering any staff questions
+                     related to Accounts Payable such as processing transactions and navigation in
+                     CORE.NV.
+
+                         •    The Phase 1C (NDOT) transaction for Contractor Payments needed a
+                              record on the Transaction Allowable Reference (DARF) to allow
+                              associated AD and EFT disbursement transactions to release payments.
+                              Worked with OPM to create the record to resolve the issue.
+    •   Accounts Receivable
+
+                 ▪   Confirm the Following jobs are part of Nightly cycle for Go-live:
+                        • Invoice, Past Due Invoices, and Pre-collection letter forms have been
+                            generated.
+                        • The Pending Collection Agency Referral page has been updated.
+                        • When applicable, Collection letter (CL) transactions have been created.
+                                                                                                     4
+
+                                               Internal
+

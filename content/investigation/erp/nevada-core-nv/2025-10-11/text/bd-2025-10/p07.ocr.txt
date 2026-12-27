@@ -1,0 +1,46 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+Ongoing need for improved communication and coordination between finance, technical, and
+external partners regarding compliance checklists and system requirements.
+
+Pending approval and testing for ACH files with the bank; some transaction handling changes
+may impact interest calculations and federal reporting.
+
+Issues attaining required data snapshots for federal demo, with resolution plans in progress to
+synchronize all data systems.
+
+Continued rework required for project data conversion and legacy system dependencies for
+upcoming fiscal year.
+
+Upcoming Activities:
+e Continue data validation and support for cost accounting, agreements, and budget modules.
+
+e Maintain technical support and troubleshooting for user acceptance testing and production
+issues.
+
+Finalize and communicate updates to compliance checklists and project timelines; track and
+document action items from meetings.
+
+Prepare for mock validation meetings and deliverables tracking; ensure readiness for go-live
+on October 20.
+
+Continue configuration and testing of batch cycles, form printing, and account coding for
+federal reporting.
+
+Support training and transition activities for end users and agency staff.
+
+During the second reporting period of October 2025:
+
+Accomplishments:
+
+e Completed data validations with the transportation department, including validation of Gold
+data in the gggenvironment.
+
+e Finalized and reviewed quiet period events and dates across functions.
+
+e Conducted and completed the final meeting with the federal highway administration, including
+review of Mini Mock gg
+
+CORE.NV PROJECT Monthly Status Report — October 2025 5

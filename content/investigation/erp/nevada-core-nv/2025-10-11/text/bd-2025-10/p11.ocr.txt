@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+During this fifth reporting period of October 2025:
+
+Accomplishments:
+
+e Finalized and distributed job aids for operating, appropriation, and revenue budgets, as well as
+overall budget structures, to support training and daily use.
+
+e Provided support for help desk ticket resolution related to cost accounting and budget
+processes.
+
+e Provided functional support for nightly cycle configuration and testing for go-live.
+e Supported training team with 1099 training and travel configuration activities.
+e Continued hyper-care support for cost accounting, budget, and grant processes.
+
+During this first reporting period of October 2025:
+
+Accomplishments:
+
+e Progress made on interface and report validation, with most custom reports validated by end
+
+users. Upcoming Activities:
+
+e Successful completion of the latest mock cycle. * Continue hyper-care support
+
+e Final HRM interfaces are ready for end-to-end testing and validation. monitoring for new issues and
+
+e Cycle simulation testing and support activities completed. ensuring smooth operations.
+
+e Issues with payroll table caching and check number display resolved. e Address and resolve outstanding
+import errors and authorization
+
+e Leave balances and fringe display on checks reviewed for accuracy.
+e Security and workflow validation tasks advanced. © Prepare for further migration and
+e Quarterly IRS reporting and readiness assessment activities completed. administrative setup of new HR
+
+discrepancies.
+
+e Support provided for cutover planning and go-live readiness. modules.
+e Data conversion scripts and bank account code updates finalized.
+e Ongoing support for implementation of external HR systems.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 9

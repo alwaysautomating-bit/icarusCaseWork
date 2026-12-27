@@ -1,0 +1,21 @@
+IV&V Recommendations
+Center of Excellence
+   Establish a Sustainment Organization
+   • Establish the sustainment organization that will remain once the
+     project is complete to continue the administration of the system.
+   • Business owners should drive business process change across the
+     enterprise and applications.
+   • Review releases and new features for potential deployment through
+     the life of the system.
+   • Invest in sustainment resource training and development.
+   • Establish the CGI relationship team who will work with CGI
+     throughout the life of the system, including discussing new release
+     feature sets.
+   • Assign the resources and processes that will be used to maintain and
+     administer the system for the long term.
+   • Support and troubleshoot the business process and the application-
+     related issues with the business owners, agencies and end users.
+
+
+                                                                            15
+

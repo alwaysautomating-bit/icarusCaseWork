@@ -1,0 +1,38 @@
+Number
+
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Risk/Issue Description
+
+Resolution/Mitigation Strategy
+
+another 2-3 weeks to get all agencies to go in and
+validate data. This is not a duration estimate, as it
+COULD be done in less time with full commitment by the
+agency representatives, but until we have SFTP up and
+running, we cannot do anything other than grant test
+environment access to identified individuals.
+
+2)
+
+Support response time to OPM from SCO SME
+
+None identified at this time.
+
+3)
+
+Dependencies on HRM Interfaces for End to End Cycle
+testing
+
+None identified at this time.
+
+4)
+
+Determine how non-Adv4 users will access NEOGOV
+
+None identified at this time.
+
+CORE.NV PROJECT Monthly Status Report — October 2025
+
+30
+

@@ -1,0 +1,54 @@
+                                  o   Ongoing work that needs approval to update configuration settings
+                                      on the CEC Transaction.
+
+
+                                  o   Turn down               to a warning.
+                                  o   Completed.
+
+
+                                  o   Turn down               to a warning.
+                                  o   Completed.
+    •   Cost Accounting
+          o Met with NDOT Financial Management and Project Accounting teams to review
+                  data conversion results. Data conversion feedback from NDOT teams resulted in
+              minimal changes to KTR prior to cutover.
+          o Supported cross-functional meetings to review, discuss, and address Cost Accounting
+              related requirements impacting FIN, TECH, and HRM.
+          o Provided onsite (NDOT) Hypercare support to the NDOT Financial Management and
+              Project Accounting staff.
+
+Blockers with Resolution Plan:
+
+   •    None
+
+Human Resources Management (HRM)
+The HRM team focused on the Phase 1B (HRM) Go-Live activities. This included successfully
+completing our HRM Data Cutover, running the Employee Mass Changes for Positive Pay, moving
+employees out of NDOT specific Benefit Policies and running Step Advance clean up. The team
+accomplished the goal of going live on Advantage 4 in CORE.NV and ran a successful regular payroll
+on October 29.
+
+Major Accomplishments:
+    •   HRM Data Conversion
+          o Converted HRM 2X data from October 11 to 4X as part of the cutover effort. The HRM
+              team participated in final planning for cutover, including validating the steps prior to the
+              actual cutover. As part of the cutover, the team validated data and ran batch jobs to
+              perform mass changes jobs to support FDOT conversion and the move to Positive Pay.
+          o Completed and validated the Data Conversion steps in under 15 hours, resulting in
+              54,075,161 rows of data.
+          o 426 Employees received a Step Advance as part of a catch-up process for employees
+              that were to advance during the quiet period (October 11 – 19).
+          o More than 13,000 ESMTs were processed to move employees to Positive Pay and out
+              of NDOT Benefit Policies.
+    •   Paychecks Printed
+          o Pay checks from the final 2X Payroll Run were successfully printed.
+    •   Payroll Run
+          o Ran first payroll cycle on October 29.
+                  ▪ 18,809 timesheets were successfully interfaced in and submitted to final.
+                  ▪ 295 paper checks, 18,598 ETS and 145 prenotes were generated.
+    •   Hypercare Support
+
+                                                                                                             6
+
+                                                   Internal
+

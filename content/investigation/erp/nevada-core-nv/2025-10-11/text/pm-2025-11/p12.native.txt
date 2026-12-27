@@ -1,0 +1,23 @@
+IV&V Recommendations
+Optimization
+   Risk management is a continuous process
+
+   • Regularly assess risks.
+   • Control and review access.
+   • Segregation of duties awareness.
+   • Data quality is controlled.
+
+   Develop agency power users to
+
+   • Provide expert knowledge of their department’s business including
+     policies and procedures.
+   • Assist with troubleshooting application-related problems.
+   • Support configurations and helps translate functional business
+     requirements into technical requirements/specifications.
+   • Train new end users or coordinates the training with the support
+     team to gain user acceptance.
+   • Contribute to the ongoing process development.
+
+
+                                                                         12
+

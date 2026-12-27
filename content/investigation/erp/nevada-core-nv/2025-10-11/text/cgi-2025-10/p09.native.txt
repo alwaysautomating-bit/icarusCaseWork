@@ -1,0 +1,30 @@
+              ▪   These reports enabled the team to respond in near real-time when the issues
+                  were created allowing visibility for the more current priorities.
+•   October Go-Live Tier 1-3 and Tier 4,5 issues
+
+       o   The table below shows the total number of Tier 1, 2, and 3 level issues created with the
+           first 2 weeks post Go-Live.
+
+                             Category                              Count
+                             Advantage-HR                          3
+                             CORE.NV Finance                       51
+                             CORE.NV HRM                           374
+                             HR Data Warehouse (HRDW)              27
+                             Inquiry / Help                        33
+                             NEATS                                 1
+                             NEATS Time                            1
+                             NVeLearn Certificates                 1
+                             Payroll Data Warehouse (PRDW)         3
+                             Security                              1
+                             Grand Total                           495
+
+       o   The tables below show the total number of Tier 4 and 5 issues along with their status for
+           HRM {Left} and Financial {Right}.
+
+
+
+
+                                                                                                      9
+
+                                              Internal
+

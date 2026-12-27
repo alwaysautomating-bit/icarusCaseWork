@@ -1,0 +1,43 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Completed all action items in the project workbook.
+
+e Supported cost accounting needs and provided training for agreements and cost accounting,
+including validation and interface support for go-live.
+
+e Configured and validated online printing parameters for payment processing, including
+successful setup and testing for check printing.
+
+e Provided ongoing production support for chart of accounts, budget, and financial operations,
+including monitoring and resolving support tickets.
+
+e Assisted with and refined scripts for TaaS, ensuring all outstanding items were labeled and
+sorted, with investigation into unclear test setups.
+
+e Supported security and workflow cleanup in preparation for production migration.
+Upcoming Activities:
+
+e Continue work on TaaS, with all team members assigned to complete outstanding tasks.
+
+e Review and finalize job aides for the upcoming phase, ensuring materials are ready for end
+users.
+
+e Conduct brainstorming sessions for phase two planning, including discovery and
+recommendations for future rollout.
+
+e Move Gold data to production ahead of cut-over, with final validation and shakedown planned.
+e Continue support for agreements and cost accounting, including training and go-live support.
+e Migrate security and workflow configurations to production.
+
+During the third reporting period of October 2025:
+
+Accomplishments:
+e Data Validation and Cut-over Preparation
+
+e Completed comprehensive data validations for Budget, Cost Accounting, and Chart of
+Accounts modules.
+
+e Finalized and moved Gold data to production ahead of cut-over.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 6

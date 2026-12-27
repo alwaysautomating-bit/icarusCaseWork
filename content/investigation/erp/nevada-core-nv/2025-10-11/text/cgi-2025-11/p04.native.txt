@@ -1,0 +1,55 @@
+                 ▪   Worked with OPM to solution updating error messages on the                  table that
+                     were preventing disbursements from being created in CORENV.
+          o
+                 ▪Provided functional support to the Training Team for the 1099 process which
+                  included assisting the application process and reviewing training materials.
+Phase 1C (NDOT) Hypercare:
+
+   •   Accounts Payable – Phase 1C Go-Live:
+          o
+                 ▪   Successful processing of SCO's printing job for Bank                    ,
+
+          o
+                 ▪   Provided functional support for NDOT nightly cycle updates for Interfaces and
+                     Batch Jobs. This includes ensuring interfaces and jobs needed for NDOT were
+                     added/updated and providing any help to the OPM and CGI Tech Teams as they
+                     developed the interfaces.
+          o
+                 ▪   Supported including addressing any issues that arose, answering any staff
+                     questions related to Accounts Payable such as processing transactions and
+                     navigation in CORE.NV.
+          o
+                 ▪ Worked with OPM to create record to resolve issues with Phase 1C transaction
+                   for Contractor Payments. It needed a record on the
+                                     to allow associated AD and EFT disbursement transactions to
+                   release payments.
+   •   Accounts Receivable:
+          o
+                 ▪   Provided ongoing support for NDOT Go-live.
+          o
+                 ▪   Tested the fix successfully in        and migrated it to            .
+          o
+                 ▪   Continued testing and implementation in
+          o
+                 ▪   Added Prefixes                                             for   transactions for
+                     NDOT.
+          o
+                 ▪   Updated BORULE successfully.
+          o
+                 ▪   Updated                to allow department        to use posting code
+
+          o
+                 ▪   Prepared outline for AR Phase 2.
+                 ▪   Initiated presentation slides for discovery sessions.
+          o
+                 ▪  Delivered payment plan presentation to NDOT on November 18, 2025. Slide
+                    deck and sample payment plans forms provided to NDOT and OPM.
+   •   Security & Workflow:
+         o Supported Go-Live Activities:
+                 ▪ Assisted moving                                tables from  into      prior to
+                    cutover.
+                 ▪ Assisted in creating the          document to load users.
+                 ▪ Assisted migrating            changes into       .
+                                                                                                              4
+                                                Internal
+

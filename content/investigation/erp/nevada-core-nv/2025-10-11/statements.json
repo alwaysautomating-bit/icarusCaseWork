@@ -1,0 +1,53 @@
+{
+  "contract": "icarus-assertion/2.0-draft (pilot; not normative)",
+  "period": "October–November 2025",
+  "prior_slice": "../2025-09",
+  "anchors": [
+    {"key":"A4","label":"Go-live Mon Oct 20 2025 (occurred)","kind":"act","sources":["bd10-s1","cgi10-s1"],"note":"Scheduled in Sept slice; reported as done here"},
+    {"key":"A6","label":"First full payroll Oct 29","kind":"act","sources":["cgi10-s2"]},
+    {"key":"A7","label":"Report submissions","kind":"document","sources":["cgi10-s0","cgi11-s0","bd11-s0"],"note":"CGI 11/04 and 12/02; BerryDunn Nov 2 Dec 2025; BerryDunn Oct and Plante Moran Nov dates not legible/stated"},
+    {"key":"A8","label":"Hypercare second and final month ends before Christmas","kind":"scheduled","sources":["bd11-s3"]}
+  ],
+  "statements": [
+    {"id":"cgi10-s0","party":"CGI","source":"cgi-2025-10","page":1,"layer":"native","quote":"Submission Date: 11/04/2025","kind":"document_metadata","basis":"self"},
+    {"id":"cgi10-s1","party":"CGI","source":"cgi-2025-10","page":1,"layer":"native","quote":"Phase 1B (HRM) and Phase 1C (NDOT) Go-Live events were successful.","kind":"status_claim","basis":"self_assessment","status_term":"successful"},
+    {"id":"cgi10-s2","party":"CGI","source":"cgi-2025-10","page":1,"layer":"native","quote":"ran the State’s first full payroll on October 29","kind":"act_report","basis":"self"},
+    {"id":"cgi10-s3","party":"CGI","source":"cgi-2025-10","page":2,"layer":"native","quote":"Four project risks remain open; no active project issues or decisions were identified.","kind":"count","basis":"system_of_record","attribution_boundary":"Jira pull 10/31/2025"},
+    {"id":"cgi10-s4","party":"CGI","source":"cgi-2025-10","page":1,"layer":"native","quote":"The Testing Team validated system readiness by completing all UAT activities leading up to Go-Live","kind":"status_claim","basis":"self","note":"Source term kept verbatim (AS-05); the word is the vendor's, not an Icarus concept"},
+    {"id":"cgi11-s0","party":"CGI","source":"cgi-2025-11","page":1,"layer":"native","quote":"Submission Date: 12/02/2025","kind":"document_metadata","basis":"self"},
+    {"id":"cgi11-s1","party":"CGI","source":"cgi-2025-11","page":1,"layer":"native","quote":"The CORE.NV Project remained on track during November with stable project health and no active issues or decisions.","kind":"status_claim","basis":"self_assessment","status_term":"on track"},
+    {"id":"cgi11-s2","party":"CGI","source":"cgi-2025-11","page":1,"layer":"native","quote":"delayed payments associated with the cyber incident","kind":"status_claim","basis":"self"},
+
+    {"id":"bd10-s1","party":"BerryDunn","source":"bd-2025-10","page":4,"layer":"ocr","quote":"Phases 1B and 1C, as well as Payroll all went live, as scheduled, on Monday, October 20, 2025.","kind":"act_report","basis":"self"},
+    {"id":"bd10-s2","party":"BerryDunn","source":"bd-2025-10","page":4,"layer":"ocr","quote":"A small number of Critical (one) or High (three) severity defects were reported","kind":"count","basis":"system_of_record"},
+    {"id":"bd10-s3","party":"BerryDunn","source":"bd-2025-10","page":4,"layer":"ocr","quote":"Recent metrics indicate a resolution rate of 55%","kind":"metric","basis":"system_of_record","interpretation_boundary":"Denominator and measurement date not stated"},
+    {"id":"bd10-s4","party":"BerryDunn","source":"bd-2025-10","page":4,"layer":"ocr","quote":"six defects were escalated to CGI's Solution Center","kind":"count","basis":"self"},
+    {"id":"bd10-s5","party":"BerryDunn","source":"bd-2025-10","page":31,"layer":"ocr","quote":"1) None identified at this time. None identified at this time.","kind":"count","basis":"self"},
+    {"id":"bd11-s0","party":"BerryDunn","source":"bd-2025-11","page":1,"layer":"ocr","quote":"December 2, 2025","kind":"document_metadata","basis":"self"},
+    {"id":"bd11-s1","party":"BerryDunn","source":"bd-2025-11","page":4,"layer":"ocr","quote":"with the majority of the defects being resolved in under one full day","kind":"metric","basis":"self","interpretation_boundary":"No count or source system given"},
+    {"id":"bd11-s3","party":"BerryDunn","source":"bd-2025-11","page":4,"layer":"ocr","quote":"The second month of Hypercare will be ending shortly before the Christmas holiday.","kind":"schedule","basis":"self"},
+
+    {"id":"pm11-s0","party":"Plante Moran","source":"pm-2025-11","page":1,"layer":"native","quote":"Final Monthly","kind":"document_metadata","basis":"self","note":"Final IV&V report: no health rating and no RAID counts in it"},
+    {"id":"pm11-s1","party":"Plante Moran","source":"pm-2025-11","page":9,"layer":"native","quote":"This ongoing commitment has delayed the completion of current project tasks and negatively affected product quality at go- live.","kind":"retrospective_assessment","basis":"assessment"},
+    {"id":"pm11-s2","party":"Plante Moran","source":"pm-2025-11","page":9,"layer":"native","quote":"Continued Production Support by the project team will consume project budget.","kind":"risk","basis":"assessment"}
+  ],
+  "lineage": [
+    {"from":"cgi10-s1","to":"bd10-s1","relation":"concurs","independence":"unassessed","note":"Both report go-live occurred; BerryDunn is PMO for the State, CGI the vendor. Whether they observed it independently is a human question."},
+    {"from":"pm11-s1","to":"2025-09:pm-s3","relation":"confirms_own_forecast","independence":"same_party","note":"Same author confirming its own September forecast. Not corroboration."},
+    {"from":"pm11-s1","to":"2025-09:pm-s4","relation":"restates","independence":"same_party"},
+    {"from":"2025-09:bd-s1","to":"2025-09:cgi-s2","relation":"common_origin","origin":"Executive (Advisory) Committee decision","independence":"not_independent","note":"Two reports of one decision; the committee's own record is not in the corpus"},
+    {"from":"cgi11-s1","to":"cgi10-s1","relation":"continues","independence":"same_party"}
+  ],
+  "tensions": [
+    {"key":"T2","carried_from":"2025-09","field":"Open issues","refs":["cgi10-s3","bd10-s2","bd10-s5","cgi11-s1"],"status":"open","note":"After go-live the gap moves from issues to defects: CGI's Jira shows 0 active issues while BerryDunn reports 1 Critical + 3 High defects. Different objects (issue vs defect), not a contradiction; no source maps one to the other."},
+    {"key":"T3","carried_from":"2025-09","field":"Open risk count","refs":["cgi10-s3"],"status":"open","note":"CGI 8/7 in Sept → 4 in Oct → 2 in Nov. Sept prose/heat-map gap not explained in later reports."},
+    {"key":"T4","carried_from":"2025-09","field":"Health rating vs completeness","refs":["cgi10-s1","cgi10-s4","cgi11-s1","pm11-s1"],"status":"open","note":"Vendor: successful, all UAT complete, on track. IV&V (final report): support load negatively affected product quality at go-live. Both can hold: 'successful' = it went live on schedule. IV&V's statement confirms its own forecast, so it is not independent support. No defect-quality data in corpus decides it."},
+    {"key":"T1","carried_from":"2025-09","field":"SFTP / cyber incident effects","refs":["cgi11-s2"],"status":"open","note":"SFTP not mentioned after go-live; the cyber incident reappears as delayed payments in November. Silence is not resolution (is_silent_on)."},
+    {"key":"T5","field":"Independent assessment coverage","refs":["pm11-s0"],"status":"open","note":"The IV&V engagement ends with a recommendations-only final report. From December the corpus has no independent health rating: later 'on track' statements are vendor and PMO only."}
+  ],
+  "held": [
+    {"key":"H4","detail":"BerryDunn Oct submission date (p1)","reason":"OCR did not capture a 'Submitted On' line"},
+    {"key":"H5","detail":"Deliverable/payment tables in BerryDunn figures 1-2 (amounts like 150,000.00, 1,200,000.00)","reason":"OCR fragments; amounts not reliably tied to deliverable names. Do not extract."},
+    {"key":"H6","detail":"Plante Moran Nov section-divider pages (p3, p6, p8, p10, p13)","reason":"Image-only graphics; OCR noise"}
+  ]
+}

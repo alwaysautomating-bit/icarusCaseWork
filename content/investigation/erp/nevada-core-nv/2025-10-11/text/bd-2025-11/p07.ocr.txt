@@ -1,0 +1,40 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+Upcoming Activities:
+e Continue Hypercare support and resolving any remaining help desk tickets, focusing on Cost
+Accounting and Budget Structures.
+
+Further develop and test security and workflow for IDT and ITI/ITA.
+Progress Phase 2 planning and stakeholder coordination.
+
+Maintain OCM support through job aid refinement.
+
+Participate in incident management meetings for timely issue resolution.
+
+Continue SEFA & ACFR action log management and decision support.
+
+During the second reporting period in November 2025:
+
+Accomplishments:
+
+e Delivered post-Phase 1C go-live support, including Hypercare activities for Cost Accounting
+and Budget Structures.
+
+e Assisted with help desk ticket resolution and validated scripts for TAAS.
+e Supported NDOT go-live activities, including security validations and transaction processing.
+e Documented cut-over activities and tracked issues for production stabilization.
+e Developed materials and coordinated for Phase 2 discovery sessions.
+e Created or updated job aids to assist end users.
+e Completed initial setup for Phase 2 procurement preparation.
+Risks/Concerns/Blockers:
+
+e Continued need for alignment across multiple teams for incident resolution and discovery
+preparation.
+
+Upcoming Activities:
+e Maintain Hypercare support for NDOT Cost Accounting and Agreement functionality.
+e Continue monitoring and resolving help desk tickets, focusing on stabilization.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 5

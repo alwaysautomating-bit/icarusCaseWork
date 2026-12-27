@@ -1,0 +1,46 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Supported functional validation of agreements, projects, and grants conversions.
+
+e Finalized job aids for Budget Structures and operational processes.
+
+e Supported nightly cycle configuration and testing for go-live, including batch jobs for invoices
+and collections.
+
+e Provided functional support for go-live activities, including onsite and remote assistance for
+training and production support.
+
+e Completed configuration and validation of printing parameters and security roles for production
+readiness.
+
+e Created and approved customer forms for agreements processes.
+e Supported help desk ticket resolution and hyper-care activities to ensure stability post—go live.
+
+e Facilitated incident management meetings and tracked closure of action items for cost
+accounting and agreements.
+
+e Assisted with TaaS script refinement and supported related testing activities.
+e Conducted brainstorming and planning sessions for future project phases.
+
+e Participated in cross-functional reviews of quiet period events and dates to ensure alignment
+across teams.
+
+e Supported UAT rounds and provided feedback for ongoing improvements.
+Risks/Concerns/Blockers:
+
+e No active blockers reported this week.
+Upcoming Activities:
+
+e Continue support for TaaS items and script refinement.
+
+Review and finalize job aids for Phase 1C.
+
+Ongoing hyper-care support for cost accounting and budget structures.
+
+Continue planning and coordination for Phase 2, including future agency roll-outs and
+requirements gathering.
+
+Conduct additional brainstorming sessions for Phase 2 planning and resource alignment.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 7

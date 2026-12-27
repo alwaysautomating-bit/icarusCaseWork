@@ -1,0 +1,50 @@
+Blockers with Resolution Plan: None
+
+Testing
+All planned UAT activities leading up to Phase 1B (HRM) Go-Live have successfully completed.
+Major Accomplishments:
+   •   Test Automation (Test Savvy)
+          o CGI Testing as a Service (TaaS) team activities are in progress.
+          o Phase 1 and Phase 2 combined will include up to 300 automated test scripts:
+                 ▪ 47 automation test designs are currently being reviewed by OPM
+                 ▪ 67 automation test designs have been reviewed and approved by the OPM
+                     Team.
+                         • 49 of the OPM approved test designs have been automated by the TaaS
+                            team.
+                         • 18 of the OPM approved test designs are in progress to be automated by
+                            the TaaS team.
+                 ▪ 88 automation test designs yet to be identified by OPM.
+                         • OPM identifying test scenarios for Phase 1 by early January 2026
+                         • OPM identifying test scenarios for Phase 2 by early March 2026
+                 ▪ 98 automation test designs have been identified but this backlog needs
+                     refinement for prioritization.
+
+
+Blockers with Resolution Plan: None
+
+APM (Agile Project Management)
+In preparation for Go-Live, teams focused on readiness to make sure all War Room team members
+were aligned on the communication process and coordination across all areas. Efforts included Help
+Desk support, HRM / FIN leads and daily reporting for Tiers 4 and 5 issues. This process was
+accomplished by conducting a series of weekly meetings with the Help Desk and ensuring all parties
+were aligned. Communication with the Help Desk and leadership was important to ensure visibility for
+daily issues and highlight any priorities items that required escalation to the Leadership Team.
+Key Accomplishments:
+   •   Go-Live Preparation and War Room Planning
+          o Held Weekly War Room planning meetings to prepare for Go-Live.
+          o Focused areas included:
+                  ▪ Finalization of the communication plan within OPM.
+                  ▪ Establishing how updates will be communicated back to the agencies, this
+                      included a daily standup that was stored and distributed for external stakeholder
+                      consumption. This also included a Go-Live Microsoft teams chat to facilitate a
+                      proactive response to issues in Tier 4 and 5, instead of waiting and disseminating
+                      through several lower priority issues.
+          o Developed multiple Go-Live reports to track, monitor, and drive action on items raised
+              during the Go-Live period, this allowed team members to see real time that status of
+              each Tier 4 and 5 issue as well as the category of issue of the issues.
+
+
+                                                                                                       8
+
+                                                Internal
+

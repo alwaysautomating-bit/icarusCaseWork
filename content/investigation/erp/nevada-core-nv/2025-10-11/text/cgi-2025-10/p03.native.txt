@@ -1,0 +1,53 @@
+                                                                                      Response
+    Risk #       Description                                      Status                       Priority           Probability Severity
+                                                                                      Status
+
+
+
+
+Project Issue Heat Map and Register
+                                                Priority3
+
+
+
+
+High Exposure                                               P0 – Very High
+Medium Exposure                                             P1 – High
+Low Exposure                                                P2 – Medium
+                                                            P3 – Low
+                                                                                                                             4-
+                                                                                 1-Low       2-Medium       3-High                       5-Critical
+In Review Candidates   0                                                                                                 Significant
+Active Issues          0                                                                                 Severity4
+Recently Closed Issues 0
+
+Project Decisions
+
+Project Decisions are logged and maintained in Jira. Figures were pulled on 10/31/2025.
+In Review Candidates                        0
+Active Decisions                            0
+Recently Closed Decision                    0
+
+Schedule Management and Deliverables
+
+      o   The following September project deliverables were submitted by CGI or approved by OPM:
+             o Monthly Status Report #24 – Approved 10/14/2025
+             o PI8 Completion Report – Approved 10/10/2025
+             o EUT Monthly Progress Report September – Approved 10/2/2025
+             o P1B Achieve Stage Complete – Approved 10/21/2025
+
+Scope Management
+
+      •   In Progress Change Requests:
+              o None
+
+
+3
+  Issue Priority: A metric that conveys the severity of an Issue so that agents can react accordingly. It identifies the relative importance of an
+incident and is usually based on the impact and urgency.
+4
+  Issue Severity: The degree of harm or potential harm caused by the incident/problem.
+                                                                                                                                                     3
+
+                                                                           Internal
+
