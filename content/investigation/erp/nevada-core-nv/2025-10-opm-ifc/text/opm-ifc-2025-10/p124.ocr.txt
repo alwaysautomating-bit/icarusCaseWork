@@ -1,0 +1,45 @@
+114
+
+CORE
+
+1.0 Reporting Period
+
+This document is the status report for the CORE.NV Project and the activities of the Office of Project
+Management (OPM) presented to the Interim Finance Committee for the period covering October 2025,
+as requested by the Interim Finance Committee. This status report is submitted for inclusion on the
+agenda for the December Interim Finance Committee Meeting.
+
+2.0 Issues or Delays in the Project Plan
+
+The Office of Project Management is reporting no issues in the current Project Plan. Go-live for Phase 1B
+(Statewide Human Resources Management Technical Upgrade) and Phase 1C (NDOT Financial Upgrade)
+was successful on October 20, 2025. This completes all of Phase 1 for the CORE.NV Project!
+
+SEFA and ACFR Reporting elements have been delayed in accordance with decisions made between OPM
+and the State Controller’s Office (SCO), along with the reality that these changes within CORE.NV are
+reliant upon SCO completing the Fiscal Year 2024 ACFR and SEFA reports with current digital
+infrastructure and tools. Specifics surrounding these decisions are outlined in Section 3, below.
+
+3.0 Progress Towards Phase 2 Go-Live Dates
+
+Following the go-live event on October 20, 2025, the CORE.NV Project Team is ramping up efforts for
+Phase 2 work.
+
+The CORE.NV Human Resources Management (HRM) Team is working alongside the Division of Human
+Resource Management and sub-vendor NeoGov to build and implement the NeoGov Recruiting,
+Onboarding, and Learning Management systems. These are expected to be ready for release statewide
+in Quarter 3 of Fiscal Year 2026. The HRM Team is simultaneously researching the possibility of
+expediting the release of Employee Self Service in a read-only format. This will allow all State employees
+to begin their individual integrations to CORE.NV prior to mandated utilization for timesheets or other
+
+personnel related matters.
+
+The CORE.NV Finance Team has been working with select agencies on the initial plans and outlines for
+the Statewide release of Cost Accounting and Grants Lifecycle Management. The Executive Committee
+provided a decision on October 21, 2025, that any agency utilizing grants will be required to utilize
+CORE.NV Cost Accounting upon release. This is in conjunction with previous decisions that any agency
+utilizing grants will also be required to utilize Grants Lifecycle Management. Following these decisions,
+the CORE.NV Finance Team will be initiating discovery and build work with all impacted agencies, with an
+anticipated Cost Accounting go-live date of July 1, 2026.
+
+Page | 3

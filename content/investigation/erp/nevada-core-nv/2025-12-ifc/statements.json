@@ -30,6 +30,6 @@
     {"key":"T4","carried_from":"2025-10-11","field":"Health rating vs completeness","refs":["ifc-s2","2025-10-11:pm11-s1"],"status":"open","note":"OPM to the Legislature: no major issues, no delays. IV&V final report: support load negatively affected product quality at go-live."}
   ],
   "held": [
-    {"key":"H7","detail":"OPM October report to IFC (Document 31924, p.124)","reason":"Cited in REPLAY.md as NV-08; not yet retrieved"}
+    {"key":"H7","detail":"OPM October report to IFC (Document 31924)","reason":"Retrieved 2027-01-01; see ../2025-10-opm-ifc"}
   ]
 }
