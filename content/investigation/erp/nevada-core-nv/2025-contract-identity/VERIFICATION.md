@@ -49,4 +49,4 @@ OPM's IFC report and the IFC minutes (leg.state.nv.us not reachable from here).
   files within the award. They are not stable direct URLs.
 - Interim Finance Committee minutes, December 18, 2025, item O, pp. 90–91 (NV-09 in REPLAY.md):
   https://www.leg.state.nv.us/App/InterimCommittee/REL/Document/34599#page=90
-  Not yet retrieved or hashed here; the site is outside this environment's network.
+  Retrieved and hashed 2027-01-01; see `../2025-12-ifc/`.
