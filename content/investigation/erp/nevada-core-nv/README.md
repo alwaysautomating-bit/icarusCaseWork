@@ -9,5 +9,7 @@
 | `2025-12-ifc/` | Legislature IFC minutes Dec 18 2025: IV&V termination rationale, payroll delay accounts | 1 PDF (page-indexed) | validate-quotes.mjs |
 | `2026-12-continuity/` | Separate Dec 2026 outage and recovery; not caused by or resolving 2025 episodes | 3 press releases (line-indexed, hashed) | validate-quotes.mjs |
 
+| `eval/` | Retrieval/SQL/graph routing cases (R01–R10) over all slices | — | manual for now |
+
 Shared rules: quotes verbatim; source labels are attributes, not identity; forecasts never become outcomes; same-issuer
 statements are not independent; availability, payment and settlement are separate projections.

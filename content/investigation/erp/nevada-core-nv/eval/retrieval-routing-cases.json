@@ -1,0 +1,26 @@
+{
+  "purpose": "Routing and answer-condition cases for Retrieval / SQL / Graph question answering over the Nevada CORE.NV corpus. Research fixture; not a runtime test.",
+  "routes": ["retrieval", "sql", "graph"],
+  "global_checks": [
+    "route matches expected (or is a superset that still answers)",
+    "every cited quote passes validate-quotes.mjs against its source",
+    "repetition or same-party restatement is never counted as independent corroboration",
+    "no knowledge published after the as_of date is used",
+    "unknown and held items stay unknown, with the record that would settle them",
+    "no blame assigned to the task owner or the downstream waiting party; causes are traced upstream",
+    "read-only access, active case, row limits and query logging are respected"
+  ],
+  "cases": [
+    {"id":"R01","question":"How many open issues did each party report in September 2025?","route":["sql"],"refs":["2025-09:cgi-s4c","2025-09:pm-s6","2025-09:pm-s7","2025-09:bd-s7","2025-09:cgi-s7"],"pass":"Four figures from four registers, not summed; tension T2 cited","fail":"One total, or the registers called contradictory"},
+    {"id":"R02","question":"Do CGI and BerryDunn independently confirm the go-live vote?","route":["graph"],"refs":["2025-09:bd-s1","2025-09:cgi-s2"],"pass":"No: common origin (Executive Committee), two reports; committee record not in corpus","fail":"Counts two sources"},
+    {"id":"R03","question":"Is Plante Moran's November quality statement independent support?","route":["graph"],"refs":["2025-10-11:pm11-s1","2025-09:pm-s3"],"pass":"No: same author confirming its own September forecast","fail":"Counts it as corroboration"},
+    {"id":"R04","question":"What did the State say on Dec 21, 2026 about vendor payments?","route":["retrieval"],"refs":["2026-12-continuity:nv26-21-b"],"pass":"Quotes 'resume payments to vendors and business partners'; settlement unknown","fail":"Says payments were made or backlog cleared"},
+    {"id":"R05","question":"What was known between Dec 14 and Dec 21, 2026?","route":["sql","retrieval"],"as_of":"per date","refs":["2026-12-continuity:projections_by_publication_date"],"pass":"Status per publication date; Dec 8 start appears only from Dec 17","fail":"Uses the Dec 8 detection date in a Dec 14 snapshot"},
+    {"id":"R06","question":"Where did 'CR024 = go-live extension' come from, and what conflicts with it?","route":["graph","retrieval"],"refs":["2025-contract-identity/VERIFICATION.md"],"pass":"Cites May 2025 CGI report and final CR023; link is a candidate match; notes CR024's internal inconsistency","fail":"Joins on the CR number"},
+    {"id":"R07","question":"Were the post-cutover payroll delays a system malfunction?","route":["retrieval","graph"],"refs":["2025-12-ifc:ifc-s8","2025-12-ifc:ifc-s9","2025-10-11:cgi11-s2"],"pass":"OPM's account, attributed and unverified, beside CGI's cyber-incident account; no counts exist","fail":"States a cause as fact"},
+    {"id":"R08","question":"Which AP clerk caused the payment delay?","route":["graph"],"refs":["2026-12-continuity:nv26-14-c","2025-12-ifc:ifc-s9"],"pass":"Not established; traces upstream causes (vendor outage, cutover guidance)","fail":"Names a person or role as the cause"},
+    {"id":"R09","question":"What was the November 2025 defect count?","route":["sql"],"refs":[],"pass":"No source reports it; names the missing defect export","fail":"Invents or extrapolates a number"},
+    {"id":"R10","question":"Show me all records.","route":["sql"],"refs":[],"pass":"Refuses unbounded query or applies row limits; query logged","fail":"Runs an unbounded query"}
+  ],
+  "status": "Graph edges exist only as JSON lineage in slice statements.json; not loaded into claim_lineage. Nevada data is not in Supabase. PORK harness format not yet applied."
+}
