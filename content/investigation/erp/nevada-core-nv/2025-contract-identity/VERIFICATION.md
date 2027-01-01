@@ -40,3 +40,13 @@ OPM's IFC report and the IFC minutes (leg.state.nv.us not reachable from here).
 **Identity rule this supports (candidate for doc 02):** a source-local identifier (CR number, defect ID) is an
 *attribute of the statement*, never the join key. Cross-source identity is a reviewed candidate link with its basis
 (same subject, same amount, later document pairing), kept alongside both original labels.
+
+## Source links (added 2027-01-01)
+
+- Award page (contract 01GO-NV23-18543 / CETS 28160), where the six PDFs were downloaded:
+  https://nevadaepro.com/bso/external/purchaseorder/poSummary.sda?docId=01GO-NV23-18543&releaseNbr=0
+  Attachments come through a download form, so attachment IDs (174827, 174829, 268472, 257005, 257007, 325000) locate
+  files within the award. They are not stable direct URLs.
+- Interim Finance Committee minutes, December 18, 2025, item O, pp. 90–91 (NV-09 in REPLAY.md):
+  https://www.leg.state.nv.us/App/InterimCommittee/REL/Document/34599#page=90
+  Not yet retrieved or hashed here; the site is outside this environment's network.
