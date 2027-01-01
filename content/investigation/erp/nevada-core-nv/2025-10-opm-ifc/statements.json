@@ -1,0 +1,35 @@
+{
+  "contract": "icarus-assertion/2.0-draft (pilot; not normative)",
+  "period": "OPM status report to IFC for 'October 2025', memo dated Oct 23 2025; heard Dec 18 2025",
+  "prior_slice": "../2025-10-11",
+  "anchors": [
+    {"key":"A10","label":"OPM memo dated Oct 23 2025 (3 days after go-live)","kind":"document","sources":["opm-s0"]},
+    {"key":"A11","label":"Expenditures as of Oct 22 2025 9:00 AM","kind":"document","sources":["opm-s6"]},
+    {"key":"A12","label":"Executive Committee decision Oct 21 2025 (grants agencies must use Cost Accounting)","kind":"decision","sources":["opm-s4"],"note":"Reported by OPM; EC record not in corpus"}
+  ],
+  "statements": [
+    {"id":"opm-s0","party":"OPM (Bowles)","source":"opm-ifc-2025-10","page":122,"layer":"ocr","quote":"DATE: October 23, 2025","kind":"document_metadata","basis":"self"},
+    {"id":"opm-s1","party":"OPM","source":"opm-ifc-2025-10","page":124,"layer":"ocr","quote":"The Office of Project Management is reporting no issues in the current Project Plan.","kind":"status_claim","basis":"self_assessment"},
+    {"id":"opm-s2","party":"OPM","source":"opm-ifc-2025-10","page":124,"layer":"ocr","quote":"was successful on October 20, 2025. This completes all of Phase 1 for the CORE.NV Project!","kind":"status_claim","basis":"self_assessment","status_term":"successful"},
+    {"id":"opm-s3","party":"OPM","source":"opm-ifc-2025-10","page":124,"layer":"ocr","quote":"SEFA and ACFR Reporting elements have been delayed in accordance with decisions made between OPM and the State Controller’s Office (SCO)","kind":"status_claim","basis":"self","note":"A delay reported in the same section that reports 'no issues'; framed as a decision, not an issue"},
+    {"id":"opm-s4","party":"OPM","source":"opm-ifc-2025-10","page":124,"layer":"ocr","quote":"The Executive Committee provided a decision on October 21, 2025","kind":"reported_decision","basis":"reported"},
+    {"id":"opm-s5","party":"OPM","source":"opm-ifc-2025-10","page":124,"layer":"ocr","quote":"anticipated Cost Accounting go-live date of July 1, 2026.","kind":"schedule","basis":"self"},
+    {"id":"opm-s6","party":"OPM","source":"opm-ifc-2025-10","page":126,"layer":"ocr","quote":"FY 2026 Expenditures as of October 22, 2025 at 9:00 AM","kind":"document_metadata","basis":"system_of_record"},
+    {"id":"opm-s7","party":"OPM","source":"opm-ifc-2025-10","page":126,"layer":"ocr","quote":"9 ERP IMPLEMENTATION S 3,601,411","kind":"amount","basis":"system_of_record","note":"OCR renders '$' as 'S'; kept verbatim. Read as $3,601,411 only by a human."},
+    {"id":"opm-s8","party":"OPM","source":"opm-ifc-2025-10","page":126,"layer":"ocr","quote":"OPM currently has no identified items within our current budget that are known to result in cost savings","kind":"status_claim","basis":"self"},
+    {"id":"opm-s9","party":"OPM","source":"opm-ifc-2025-10","page":125,"layer":"ocr","quote":"TOTAL $ 34,980,105","kind":"amount","basis":"system_of_record","note":"Includes $15,611,940 marked 'NOT FUNDED AS OF REPORT DATE'"}
+  ],
+  "lineage": [
+    {"from":"opm-s2","to":"2025-10-11:cgi10-s1","relation":"concurs","independence":"unassessed","note":"OPM (State) and CGI (vendor) both call go-live successful"},
+    {"from":"opm-s1","to":"2025-10-11:bd10-s2","relation":"same_period_different_register","independence":"not_applicable","note":"OPM 'no issues in the Project Plan' vs BerryDunn defects in hypercare. Plan issues and defects are different objects."}
+  ],
+  "tensions": [
+    {"key":"T2","carried_from":"2025-10-11","field":"Open issues","refs":["opm-s1","opm-s3","2025-10-11:bd10-s2","2025-10-11:cgi10-s3"],"status":"open","note":"A fifth register joins: OPM's 'Project Plan' issues = none, while reporting a SEFA/ACFR delay framed as a decision. BerryDunn reports 1 Critical + 3 High defects in the same month."},
+    {"key":"T7","field":"Report period vs writing date","refs":["opm-s0","opm-s6","opm-s1"],"status":"open","note":"Labelled 'October 2025' but dated Oct 23 with expenditures as of Oct 22: it covers three days of hypercare. It was heard Dec 18. A reader in December sees an October label on a three-days-after-go-live snapshot. Documentation clock ≠ reporting-period clock ≠ hearing date."},
+    {"key":"T8","field":"Savings","refs":["opm-s8"],"status":"open","note":"Oct 23: no identified cost savings for FY2026. Dec 18 (2025-12-ifc): ~$665K from terminating IV&V. Not a contradiction: a later decision. When the termination was decided is not in the corpus."}
+  ],
+  "held": [
+    {"key":"H8","detail":"Information Services and Total expenditure lines (p126)","reason":"OCR truncated digits ('S 11,97', '$ 4,885,10'); do not extract without a clearer read"},
+    {"key":"H9","detail":"Rest of Document 31924 (450 pages, other agency items)","reason":"Only pp. 121-126 (CORE.NV item) read"}
+  ]
+}

@@ -1,0 +1,41 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+During this fourth reporting period of October 2025:
+
+Accomplishments:
+e Successfully completed go-live activities and initiated hyper-care support.
+
+e Resolved configuration issues blocking contractor payments.
+e Implemented fixes for invoice printing for miscellaneous customers and receivables.
+e Ran data corrections for cost accounting and enforced 7-digit transaction ID requirement.
+
+e Approved multiple production changes to improve transaction processing efficiency, prevent
+inaccurate function codes, and update interfaces for payment and check descriptions.
+
+e Completed proof of concept for updating missing contract numbers. Approval received and
+implemented in production.
+
+e Closed several open issues and logged new defects for system improvements.
+Risks/Concerns/Blockers:
+
+e Data validation tasks remain incomplete despite repeated advisories; hyper-care period is
+limited to 30 days, with one week already elapsed.
+
+e Lack of engagement and preparedness from key stakeholders during requested meetings is
+causing delays and impacting project success.
+
+e Identified gaps in converted elements for prior go-live and ongoing issues with agreements
+and reimbursement processes.
+
+e Continued need for manual coordination and SQL-based updates for funding line adjustments.
+Upcoming Activities:
+e Continue go-live support and monitor hyper-care progress.
+
+e Execute approved production changes and address newly logged defects (e.g., dunning
+message printing).
+
+e Support refinement of agreements process and potential interface modifications.
+e Plan and initiate Phase 2 activities, including strategy alignment and resource coordination.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 8

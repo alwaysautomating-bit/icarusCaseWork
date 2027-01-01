@@ -1,0 +1,40 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Finalized updates to gold data required for Mass Change Processes in Mock | ie Cut-over, e Prepare for go-live phase with
+including transitions to Positive Pay and updates to benefit policies. dedicated support and regular
+e Shared HRM Production Cycle schedule for review. check-ins.
+e Outlined plans for Post Mock Bbycle Simulation testing. * Continue development and
+
+validation of automation scripts
+
+e Initiated interface verification process. and data conversion processes
+
+Risks/Concerns/Blockers: e Monitor and resolve any new
+e Three interfaces outstanding that must be delivered by the end of |g enable testing and issues arising from ongoing
+verification. testing and validation.
+
+Upcoming Activities:
+e Continue supporting technical team efforts related to reports, interfaces, and conversion defect
+resolution.
+
+Provide Mock Bi upport.
+Execute Post Mock [iP ycle Simulation testing.
+Advance Cut-over planning.
+
+Facilitate interface verification by agencies.
+
+During the third reporting period in September 2025:
+Accomplishments:
+e Shared the HRM Production Cycle schedule for review.
+e Completed system integration testing (SIT) for OCHK; ready for end-user walk-through.
+e Established security access for the FUD report.
+e Ongoing validation of interfaces and reports.
+Risks/Concerns/Blockers:
+
+e Two outstanding interfaces remain pending; expected to be delivered by the end of sprint |
+Testing and verification will follow upon receipt.
+
+Upcoming Activities:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 9

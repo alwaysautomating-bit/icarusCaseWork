@@ -1,0 +1,70 @@
+Workstream Status Review
+
+Current Month Status
+
+Next Month Upcoming Activities
+
+e Ongoing need for improved communication and coordination between finance, technical, and
+external partners regarding compliance checklists and system requirements.
+
+e Pending approval and testing for ACH files with the bank; some transaction handling changes
+may impact interest calculations and federal reporting.
+
+e Issues attaining required data snapshots for federal demo, with resolution plans in progress to
+synchronize all data systems.
+
+e Continued rework required for project data conversion and legacy system dependencies for
+upcoming fiscal year.
+
+During this first reporting period of September 2025:
+
+Accomplishments:
+e Continued progress on NEOGOV build and discovery support.
+
+e Successful testing of Mass Changes for Positive Reporting during cut-over.
+e Significant progress on Step Advance research and testing.
+e Ongoing analysis of payroll and end-to-end cycle testing results.
+
+Upcoming Activities:
+
+e Continued support for technical teams on forms, reports, and interfaces.
+
+e Functional user testing and validation of HRM interfaces and data warehouses.
+
+e Finalization of current State HRM process changes and continued conversion efforts.
+e Ongoing blackout date task coordination and communication planning.
+
+e Participation in weekly payroll implementation meetings.
+
+¢ Support for Mock BPciivities.
+
+During the second reporting period in September 2025:
+
+Accomplishments:
+e Completed FHWA support activities.
+
+Upcoming Activities:
+
+Continue supporting technical
+teams with report, interface, and
+conversion defect resolution.
+
+Conduct post-mock cycle
+simulation testing.
+
+Advance cut-over planning and
+checklist development for
+transition.
+
+Complete interface and report
+validation and obtain agency
+sign-off.
+
+Maintain support for external HR
+system implementation.
+
+Finalize production cycle
+documentation and address
+outstanding issues.
+
+CORE.NV PROJECT Monthly Status Report — September 2025

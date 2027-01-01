@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e SFTP NPRD and PRD re-established, keys provided to and validated by agencies and 3rd
+parties.
+
+e Continued support for manual handling of PV & NEBS data during server outage; loaded
+transaction files held since server outage.
+
+e Agency validation for ere slowed by the need for sample data and the
+need for data refresh in
+
+e Continued daily working sessions to prepare for end-to-end validation; started scheduling
+validation sessions with agencies and 3rd parties.
+
+e HRM: Of 29, Done — 3; Ready to Release — 1; Ready to Demo — 24; Development and testing
+continues for: | Cancelled
+
+e NDOT: Of 10 identified: Done — 1; Ready to Release — 2; Ready to Demo — 4; In progress 109,
+113; Cancelled - 1
+
+* FIN SEFA - Awaiting final acceptance for [bending SME availability
+REPORTS:
+
+e Reports team continues to support NDOT in their mapping; business identified 6 additional
+Accounting/Travel reports that are likely to be canceled as they duplicate corresponding ADV4
+reports. Reports team is working with business to identify those reports critical for day 1 (Oct
+20) and develop plan for those to complete post go-live
+
+e Replication issue with connecting to semantic models via DAX and Snowflake via PBI
+resolved
+
+e NDOT: Of 26 reports identified as of today: Sign Off 2: Sign off requested: 1; Ready for Sign
+Off: 1; Ready to Demo: 3; In progress: 11; Cancelled - 8
+
+e HRM Reports: Of18, Sign Off: 0; Ready to Demo: 15; In progress: 3 BB iocked: 1
+(BB likely to be cancelled
+
+DATA WAREHOUSE & DATA CONVERSION:
+e [Hltesting was slowed by loss of connection to DB link. Resolved as of 9/25.
+
+e Legacy support
+
+CORE.NV PROJECT Monthly Status Report — September 2025 27

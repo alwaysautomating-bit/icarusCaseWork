@@ -1,0 +1,98 @@
+              Bugs Reported                                                                                                                              «:@rll ~
+
+                                                                                          OPM Bugs Reported by Month
+                                                               70
+       •   293 bugs have been reported                         60
+
+           in Jira to date.                                    so
+                                                               40
+       •   5 new bugs were reported in                         30
+
+           the current reporting period.                       20
+
+
+           OPM Status of Reported Bugs with Criticality
+                           Assigned
+                                                               10
+
+                                                               0    •v
+                                                                    ~
+                                                                    ,._
+                                                                    0.
+                                                                          •v vI Iv v v Iv v v
+                                                                          N      N       ~
+                                                                          >-rn ....,::,c :5
+                                                                                         ....,
+                                                                                                 II
+                                                                                                 N
+                                                                                                  Oil
+                                                                                                  ::,
+                                                                                                        N     N
+                                                                                                        a. .t,u > u
+                                                                                                                  QJ
+                                                                                                                    N   N
+                                                                                                                      c .I:J
+                                                                                                                                in
+                                                                                                                                N
+                                                                                                                                     III I I • I I
+                                                                                                                                     in
+                                                                                                                                     N
+                                                                                                                                             in
+                                                                                                                                             ~
+                                                                                                                                             ,._
+                                                                                                                                             rn
+                                                                                                                                                   in
+                                                                                                                                                   ~
+                                                                                                                                                   ,._
+                                                                                                                                                   0.
+                                                                                                                                                         in
+                                                                                                                                                         N
+                                                                                                                                                                in
+                                                                                                                                                                N       ~
+                                                                                                                                                                         in
+
+                                                                                                                                                         >-rn ....,::,c :5
+                                                                                                                                                                        ....,
+                                                                                                                                                                                    in
+                                                                                                                                                                                    N
+                                                                                                                                                                                    Oil
+                                                                                                                                                                                    ::,
+                                                                                                                                                                                          in
+                                                                                                                                                                                          N
+                                                                                                                                                                                          a.
+  35                                                                <(
+                                                                          ~                      <(     ~ 0 z 0
+                                                                                                                0    ....,rn LL      QJ
+                                                                                                                                             ~     <(
+                                                                                                                                                         ~                          <(    ~
+  30
+  25
+  20                                                                                 OPM Status of Reported Bugs Not
+  15
+  10
+                                                                                            Done/Cancelled
+   5                                                                                                                        I
+
+   0                                                                                                    Testing
+                                                                                       Ready for Review
+                                                                                                            Ready
+                                                                                                            Open
+                     ■ Low   Medium   ■ High   ■ Critical                                        Investigating
+                                                                                                      In Review
+*Data is not available for the dates when bug statuses are
+                                                                                                  In Progress
+changed Plante Moran is only able to track open dates and
+                                                                                                        Blocked
+provide a snapshot ofstatuses as they existedin early
+                                                                                          Backlog - - - - - •
+September.                                                     (Hotfix) - Ready For Immediate PRD... - - - •
+**One bug entered on 111 was identified as a Test Bug with                                                          0       1            2         3           4                5             6
+no information included, so this was removed from the totals
+ resented here.
+
+c.] plante moran I Wealth
+--~
+                   Audit. Tax.Consulting. I lr'\~ "
+                           M anagement.      \.....\:,;,,
+                                                                                                                                                                                                  15
+

@@ -1,0 +1,58 @@
+CGI
+
+[e)
+
+Status Summary - Oct HRM
+
+Status
+Total Issues: 110
+
+rn
+o3
+O
+%
+
+Ml Done
+
+@ Cancelled
+
+HB On Hold
+
+Hi In Progress
+
+Post Release Validation
+@ Assigned
+
+Hi Open
+
+@ Triage
+
+In Testing
+
+Ml Ready for Release Manager Review
+
+Below shows the total number of Tier 4 and 5 issues by category logged post the
+
+Status Summary -Oct FIN
+
+Status
+Total Issues: 31
+
+* 1 De
+
+i Done
+
+HB (Hotfix) - Ready For Immediate PRD Release
+HB On Hold
+
+HB Assigned
+
+i Cancelled
+
+21
+
+October 20 Go-Live and is broken down by percentage for HRM {Left} and FIN {Right}.
+
+Internal
+
+10

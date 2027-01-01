@@ -1,0 +1,46 @@
+2 CORE.NV Project Workstream Status Review
+
+Table 3-1 below provides a high-level overview of the CORE.NV Project workstreams for September 2025 and a look ahead to the
+upcoming activities for October 2025.
+
+Table 3-1: CORE.NV Project Workstream Status Review for September 2025
+
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+During this first reporting period in September 2025: Upcoming Activities:
+Accomplishments: ° pba data validation and
+rt st ti
+* Scheduled FHWA demo for September 8-10 at NDOT (venue subject to network SUP Por Tor cost accounmng:
+wa. agreements, and budget
+accessibility). hiciiiles
+e Completed full end-to-end scenario for FHWA demo in || replication underway in a. * Maintain technical support and
+demo use. .
+troubleshooting for user
+e CGI successfully sent Windows test print pages to NDOT printers, enabling next steps for acceptance testing and
+check validation. production issues.
+Risks/Concerns/Blockers: Finalize and communicate updates
+e Mock Besults revealed issues with data from NDOT, requires significant rework by CGI. to compliance checklists and
+
+project timelines; track and
+
+e Validation efforts are blocked due to NDOT’s inability to access FDOT. ox
+document action items from
+
+e Previous test check printing connectivity issues blocked Wells Fargo validation; resolution is in
+
+_ : meetings.
+progress but, final confirmation is pending. ae
+; Ce e Prepare for mock validation
+Upcoming Activities: meetings and deliverables
+e Prepare for FHWA demo. tracking; ensure readiness for
+e Resume printing 6-10 test checks on check stock for MICR testing. go-live on October 20.
+e Plan Core.NV Project Team Talk. e Continue configuration and
+
+testing of batch cycles, form
+printing, and account coding for
+federal reporting.
+
+e Conduct workflow and security meeting preparation.
+
+CORE.NV PROJECT Monthly Status Report — September 2025 -

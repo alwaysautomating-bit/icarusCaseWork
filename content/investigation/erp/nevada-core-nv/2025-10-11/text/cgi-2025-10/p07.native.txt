@@ -1,0 +1,51 @@
+              o   The team had members embedded at NDOT and Musser Street offices for support as
+                  well as a team supporting from the OPM office.
+        .
+Blockers with Resolution Plan: None.
+
+Technical
+The Technical Team successfully executed the cutover of HRM and NDOT Data resulting in a
+successful Go-Live of Phase 1B (HRM) and Phase 1C (NDOT) of the CORE.NV Project. The Team
+traveled to Carson City to support the State during the first two weeks of Hypercare period.
+
+Major Accomplishments:
+    •       Planned the CORE.NV Cutover plan for Phase 1B (HRM) and Phase 1C (NDOT).
+    •       Presented Cutover Plan to OPM, CGI Functional Teams, CORE.NV Project Management, and
+            all the stake holders across OPM and CGI prior to starting cutover. A series of meetings were
+            held to seek feedback and assign tasks in the cutover to the respective owners.
+    •       Executed the final Go-Live cutover of Phase 1B (HRM) and Phase 1C (NDOT) starting October
+            12 over a three-day period. The Cutover activities were fully automated and completed on time,
+            resulting in a successful Go-Live of Phase 1B (HRM) and Phase 1C (NDOT).
+    •       Performed the Pre Go-Live testing and tuning of all the Interfaces, Reports and Conversion
+            Maps, Automated Nightly Cycles during the first 2 weeks of October.
+    •       Traveled to Carson City to support the State teams during the first two weeks of Hypercare.
+    •       Supported the following Nightly Cycles on            n and       Environments during the
+            Hypercare period: Standard Nightly, Online Payroll Cycle and the first full Payroll Run of
+            October 29.
+
+Blockers with Resolution Plan:
+
+   •    None
+
+Environment and Legacy Operations
+The Operations Team continues to provide support for NEATS, NVAPS, and HR and Production Data
+Warehouse-related inquiries. Significant environmental support was related to preparation and
+execution of Pre Cutover,             Cutover and Post Cutover activity for Phase 1B (HRM) and Phase
+1C (NDOT) Go-Live.
+Major Accomplishments:
+    •       Legacy Operations
+              o Provided ongoing support for NEATS and HR and                  Data Warehouse tickets.
+              o Continued supporting the OPM Data Warehouse team with HRM data mapping from
+                  Advantage 2X to 4X.
+    •       Environments
+              o Refreshed                  with the Phase 1B (HRM) and Phase 1C (NDOT) Go-Live
+                  backup.
+   •        Phase 1B (HRM) and Go-Live Cutover
+              o Prepared and supported both the                         environments throughout
+                  execution Go-Live Cutover.
+              o Completed Post Cutover support activities to conclude Go-Live Cutover Checklist and
+                  bring up the Production application on the scheduled Go-Live date of October 20.
+                                                                                                         7
+
+                                                   Internal
+

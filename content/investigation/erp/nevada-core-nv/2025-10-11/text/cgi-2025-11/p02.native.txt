@@ -1,0 +1,52 @@
+Two project risks remain open, with no active issues or decisions this month. Approved deliverables
+included the November End-User Training (EUT) Progress Report and Monthly Status Report #25. No
+new change requests were initiated.
+
+PMO Operations:
+
+      o   CGI PMO onboarded and offboarded CGI project staff for the project:
+              o Onboards (2)
+                     ▪ Training Developer (1)
+                     ▪ Training Analyst (1)
+              o Offboards (3)
+                     ▪ Conversion Lead (1)
+                     ▪ Scrum Master – HRM (1)
+                     ▪ PMO Intern (1)
+      o   PMO continues to facilitate OPM’s supplemental background checks. Identification badges are
+          in process for the newest onboards.
+
+Project Risks and Project Issues:
+
+Project Risks and Project Issues are logged and maintained in Jira. Metrics and Heat Map figures were
+pulled on November 28, 2025.
+Project Risk Heat Map and Register:
+
+High Exposure                                                 P0 - Very High
+                                                  Priority1
+
+
+
+
+Medium Exposure                                               P1 - High
+Low Exposure                                                  P2 - Medium                                       2
+                                                              P3 - Low
+                                                                                 1-           2-            3-       4 - Highly 5-
+In Review Candidates:                 0                                        Remote       Unlikely     Probable Probable Certainty
+Open Risks:                           2                                                                 Probability2
+Recently Closed Risks:                2
+
+                                                                                Response
+    Risk #       Description                                    Status                   Priority                   Probability Severity
+                                                                                Status
+
+
+
+
+1
+  Risk Priority: A metric that conveys the severity of a Risk so that agents can react accordingly. It identifies the relative importance of a Risk
+with the Risk Impact Level.
+2
+  Risk Probability: Likelihood or chance that a specific risk will occur.
+                                                                                                                                                      2
+                                                                         Internal
+

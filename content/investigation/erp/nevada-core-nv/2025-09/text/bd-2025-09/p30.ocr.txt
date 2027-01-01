@@ -1,0 +1,41 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e HRDW Reports: Of 42: Ready to release: 37; Blocked: 0; Ready to Demo: 2; Backlog : 3
+(Pending Payroll data eta 9/29)
+
+e HRDW Batch/Bridge: Of 6 Epics with multiple tasks; Review & Testing: 3; In progress: 3
+
+e FDOTDW Reports: Of 19: Ready to Demo: 4; Review & Testing: 5; In progress: 5; Backlog :
+10
+
+e FDOTDW Batch/Bridge: Of 34 Tasks: Ready to Release: 10; Review & Testing: 21; In
+progress: 2: Cancelled: 1
+
+RISKS/CONCERNS/BLOCKERS:
+
+e Dev work is progressing well for go-live MVP functionality; however, remaining validation tasks
+are heavily reliant on the availability of a single HRM SME. The Tech team is collaborating
+closely with HRM to schedule validation sessions, prioritizing tasks to ensure efficient use of
+the SME's capacity and support a successful go live.
+
+UPCOMING ACTIVITIES:
+e [lelease
+e Obtain sign off for 8 NDOT interfaces
+e Conduct end-to-end interface validation for all HRM interfaces and obtain sign off
+¢ Obtain HRM feport validation
+e Obtain sign off on 5 HRDW reports (dependent on 3 batch jobs)
+e Support NDOT [iieport finalization of Oct 20 reports and their development
+
+e Drill in to plan to hand off to ensure it specifies roles and responsibilities for supporting the
+nightly cycle
+
+During the fifth reporting period of September 2025:
+
+PROJECT MANAGEMENT:
+e HRM and NDOT Readiness and Cutover Plan review
+e Conducted daily Go-Live Cutover readiness task review working sessions
+e PROD incident management
+
+CORE.NV PROJECT Monthly Status Report — September 2025 28

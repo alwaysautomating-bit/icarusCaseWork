@@ -1,0 +1,42 @@
+3 CORE.NV Project-Level Risks, Issues, and Decisions
+
+In Table 3-1 below are the issues that are currently impacting the CORE.NV Project with their resolution strategy as well as the risks
+anticipated to impact the CORE.NV Project-Level Risks and their corresponding mitigation strategies.
+
+Table 3-1: CORE.NV Project-Level Issues and Risks and the Corresponding Mitigation Strategies
+
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Number Risk/Issue Description Resolution/Mitigation Strategy
+1) None identified at this time. None identified at this time.
+
+End User Interface Validation for Phase-1B HRM
+
+The Current State of End User Validation of Interfaces on
+09-Sep-2025 is as below.
+
+Phase1B and Phase1C: 9 out of 43 Interfaces required
+for October 20 release have completed End User
+Validation.
+
+The End user validation is impeded by unavailability of a
+SFTP server. Once this server becomes available, we
+will need to:
+
+1) e Re-issue new SSH keys to all Agency
+representatives identified as Interface validators.
+
+None identified at this time.
+
+e Provide access to the test environment (if not
+provided already) for these individuals.
+
+e Once they confirm access to both of the above,
+they will need to ensure files are loaded into the
+nightly cycle folders, then after the nightly cycle
+runs, confirm their data in the test environment.
+
+For P1A, it took about a week to get all agencies keyed
+and environmental access confirmed, and then about
+
+CORE.NV PROJECT Monthly Status Report — October 2025 29

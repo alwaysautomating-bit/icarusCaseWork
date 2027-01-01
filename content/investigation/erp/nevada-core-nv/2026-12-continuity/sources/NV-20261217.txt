@@ -1,0 +1,18 @@
+CORE.NV Expected to Return to Full Service Next Week
+December 17, 2026
+CARSON CITY, Nev.
+— The Nevada Office of Project Management (OPM), in partnership with the Governor’s
+Tech
+n
+ology
+Office (GTO), announced today that all known security threats related to the recent CORE.NV outage have been addressed, and the system is expected to return to full operations on Monday, December 21.
+On December 8, 2026, CGI, the State of Nevada’s CORE.NV vendor and a provider of the CGI Advantage platform for multiple states and municipalities, detected suspicious activity within its data center environment. In response, CGI proactively took affected systems offline to protect client information while it investigated the incident. Since then, State employees and technology experts have worked around the clock to restore CORE.NV, Nevada’s system for managing payroll, finances, human resources, procurement, and other essential government functions.
+“This has been an incredible team effort,” said Brian Bowles, Office of Project Management Director. “We want to thank the staff at OPM, GTO, and State agencies across Nevada who worked long hours to help restore services as quickly and safely as possible. Their dedication helped minimize disruptions and keep critical State operations moving forward.”
+As part of the recovery effort, the State completed extensive testing and security reviews to verify the system is functioning properly and that services can safely return to normal operations.
+While restoration efforts are nearing completion, CORE.NV will remain in a limited operating status through the end of the week. System access will continue to be restricted to activities conducted at secure facilities in Carson City and Las Vegas.
+These temporary measures will help ensure the system is fully
+validated
+and ready for statewide use when operations resume on December 21.
+The State appreciates the patience and cooperation of employees, agencies, vendors, and business partners throughout the outage and recovery process. OPM and GTO will continue
+monitoring
+the system and completing final readiness activities ahead of the planned return to full service.

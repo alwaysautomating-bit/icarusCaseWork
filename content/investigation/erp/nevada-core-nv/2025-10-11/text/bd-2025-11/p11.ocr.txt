@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Continue Hypercare and production monitoring as Sprint 9.5 concludes.
+
+e Prepare for transition out of Hypercare, including documentation of lessons learned and
+recommendations for ongoing support.
+
+e Begin planning for integration of future modules into HRM as part of the broader Core.NV ERP
+Phase 2 roadmap.
+
+During this third reporting period of November 2025:
+
+Accomplishments:
+
+e Delivered continuous Hypercare and production support for Phase 1 go-live, including system
+monitoring and rapid issue resolution.
+
+e Maintained security and workflow production support, ensuring all tickets for the sprint were
+tracked and resolved.
+
+e Logged and tracked all support requests, providing regular updates to users for transparency
+and accountability.
+
+e Participated in daily stand-ups and coordination meetings to align priorities and share
+progress.
+
+e Stabilized critical HRM functions such as Personnel Management and Position Control,
+addressing user-reported issues promptly.
+
+Risks/Concerns/Blockers:
+e No new blockers reported this week.
+
+e Continued vigilance required for late-emerging issues during Hypercare and stabilization
+efforts.
+
+Upcoming Activities:
+
+e Continue Hypercare and production monitoring, focusing on closing remaining open issues.
+
+e Provide immediate assistance for critical HRM issues and work toward completing outstanding
+child issues under key program epics.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 9

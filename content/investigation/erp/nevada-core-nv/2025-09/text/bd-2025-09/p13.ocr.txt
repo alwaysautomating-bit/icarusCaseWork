@@ -1,0 +1,51 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Progress made on interface and report validation, with most custom reports validated by end
+users.
+
+e Successful completion of the latest mock cycle.
+
+e Final HRM interfaces are ready for end-to-end testing and validation.
+
+e Cycle simulation testing and support activities completed.
+
+e Issues with payroll table caching and check number display resolved.
+
+e Leave balances and fringe display on checks reviewed for accuracy.
+
+e Security and workflow validation tasks advanced.
+
+e Quarterly IRS reporting and readiness assessment activities completed.
+
+e Support provided for cutover planning and go-live readiness.
+
+e Data conversion scripts and bank account code updates finalized.
+
+e Ongoing support for implementation of external HR systems.
+Risks/Concerns/Blockers:
+
+e Accritical defect related to employee ID (root cause identified, update expected soon); another
+concerning adjustments is under review to determine criticality and possible workaround.
+
+e Recurring issue with Wi csolved temporarily, a permanent solution is needed for
+production.
+
+e Validation tasks are heavily reliant on the availability of a single SME, which may impact
+timelines.
+
+e Some discrepancies found in leave balances, fringe displays require further review and
+resolution.
+
+e tems from readiness assessments and conversion efforts still need follow-up.
+e Certain payroll and data conversion issues require ongoing monitoring and technical fixes.
+
+Organizational Change Management (OCM)
+
+During this first reporting period of September 2025:
+
+es — Upcoming Activities:
+Communication Activities:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 11

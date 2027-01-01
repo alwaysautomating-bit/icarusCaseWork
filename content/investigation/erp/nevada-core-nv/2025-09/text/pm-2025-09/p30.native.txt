@@ -1,0 +1,49 @@
+ 276 Low votes of confidence •      Continue to work •            Th is is acknowledged as an adoption risk. Work has been ongoing
+     from NDOT end users on         deliberately w ith            with NDOT leadership for approximately two years in this vein, to no
+     recent surveys may             NDOT leadership               great success. OPM is open to any other recommendations that
+     indicate lower adoption        at all levels to              Plante may have here.
+     levels at go-live. Over        make sure end      •           I agree w ith staff, this has been a risk all along and OCM has been
+     half reported being            users are                     mitigating th is all along the way.                                             C:     J::       J::
+                                                                                                                                                  Cl)
+                                                                                                                                                          M         M
+     nervous/ doubtf ul about       prepared for go-                                                                                              Cl..
+                                                                                                                                                         I         I
+                                                                                                                                                  0
+     the system, and the same       live.
+     either somewhat or
+     strongly disagreed that
+     the new system will
+     enhance the quality of
+     their work.
+ 281 Add itional va lidation of •   Prioritize the     •          All October 20 interfaces for NDOT have received agency sign off.
+     interfaces and data wil l      work req uired for            For HRM, eighteen (18) of 27 interfaces are actively in
+     be required after go-live      completion w ith              demo/ va lidation to obtain sign off: three are internal to Adv4. The
+     from agencies as not all       OPM continuing                final 3 are impeded by the 3rd parties involved have been slow to
+     planned work w ill be          to drive agencies             validate SFTP and provide pgp keys. We w ill continue to pursue them.
+     complete.                      for sign-off and              Our functional team has validated the f unctiona lity, so the 3rd party                *4'.
+                                                                                                                                                         .......
+                                    completion of                 acceptance is added, not MVP, va lue                                            C:     z
+                                                                                                                                                  Cl)     I        4'.
+                                                                                                                                                                   .......
+                                    outstanding data                                                                                              Cl..
+                                                                                                                                                          C:       z
+                                                                                                                                                  0       0
+                                    conversion and     •          There are NO interfaces on the FI N side requ iring va lidation after the              ·-g
+                                    interface                     go live date. The fina l interface - has been officia lly approved                     4'.
+                                    validation                    today.
+                                                       •          Disagree w ith the observation that 'not all planned work w ill be
+                                                                  complete.' We are actually nearing completion of all planned work
+                                                                  early. Further, the recommendation is to continue with OPM status
+                                                                  quo procedure, so again, why was this item brought forward?
+
+
+c.] l
+--~ p ante ffiQfafl I               Audit. Tax. Consulting.
+                                    Wealth Management.
+                                                              I lr'\~
+                                                                \.....\:,;,,"
+                                                                                  •
+                                                                                  •
+                                                                                      * As item is an Issue, Probabil ity is not applicable
+                                                                                      **As item is an Action, Probabil ity and Severity are N/A                    30
+

@@ -1,0 +1,45 @@
+During the fourth and final reporting period, the workstream teams saw a slightly abbreviated
+work week with the Thanksgiving and Family Day holidays, which occurred on Thursday and
+Friday, November 26th and 27th. The team’s focus continued to be on resolving any
+defects/bugs being reported during the Hypercare period, which is now in its second, and final,
+month of support. The HRM workstream team continued to work with DHRM to resolve any of
+their reported defects in addition to being actively engaged in making sure that each payroll run
+from the Core.NV system is completed accurately and on time. The team also began
+discussions of their Phase 2 functionality roadmap and implementation dates. The FIN
+workstream team continued discussions with the PMO Leadership teams regarding their
+proposed Phase 2 roadmap, which included implementation dates. The first wave of the CA
+schedule was approved by the PMO Leadership.
+
+Figure 1-1: Previous 30-day Project Milestone Overview
+
+1.2 Upcoming 30-day Project Activity/Schedule Overview
+
+Figure 1-2 below provides an overview of the status of in-progress activities, and risk levels
+associated with meeting upcoming, short-term (i.e., next 30 days) target milestone dates and
+rationale.
+
+For the next monthly reporting period, December 2025, we will see the Program Increment (PI)
+10 planning sessions being conducted as well as the Phase 2 Cost Accounting (CA) kick-off
+meeting and the first of several discovery sessions, to elicit requirements, from the first of three
+waves of agencies. The Joint Team Leads meeting will reconvene on December 17, 2025 and
+will resume a normal weekly meeting cadence beginning on January 7, 2026. Of course, the
+month will end with the Christmas day holiday as well as the New Years holiday.
+
+The second month of Hypercare will be ending shortly before the Christmas holiday. Teams
+continue to make excellent progress in resolving the defects/bugs that are being reported, with
+the majority of the defects being resolved in under one full day. After Hypercare, the project will
+be entering the period called Steady State, which entails the regular maintenance of the
+Core.NV system along with any release management duties based upon CGl’s issuing of
+patches, updates, etc.
+
+Figure 1-2: Upcoming 30-day Project Activity/Schedule Overview
+
+150,000.00
+
+Deliverable $
+
+Deliverable $ 80,645.00
+Deliverable implementation Serv. = 1,200,000.00
+Deliverable implementation Serv. $ 1,100,000.00
+
+CORE.NV PROJECT Monthly Status Report — November 2025 2

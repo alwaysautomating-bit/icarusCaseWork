@@ -1,0 +1,16 @@
+1.3 60 to 90-day Milestone Schedule Overview
+
+Figure 1-3 below provides an overview of the 60 to 90-day milestone schedule, including the
+immediate horizon of scheduled activities necessary to achieve the milestones.
+
+For the 60 to 90-day outlook, namely January and February, 2026, workstream teams will be
+readying for the launch of the first of the four NeoGov modules. NeoGov Insight will be
+implemented on January 12, 2026. The three remaining modules, namely Attract, Onboard, and
+Learn, will all be implemented during the last month of the first quarter of Fiscal Year (FY) 2026,
+on March 16, 2026. Regular FIN workstream meetings will continue as requirements for the
+Cost Accounting functionality will be determined as well as HRM meetings to determine the
+requirements for both the Employee and Management Self-Service functionalities.
+
+Figure 1-3: 60-to-90-day Milestone Schedule Overview
+
+CORE.NV PROJECT Monthly Status Report — November 2025 3

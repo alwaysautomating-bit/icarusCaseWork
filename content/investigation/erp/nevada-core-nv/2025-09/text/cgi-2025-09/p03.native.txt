@@ -1,0 +1,44 @@
+                                                                                      Response
+    Risk #       Description                                      Status                       Priority           Probability       Severity
+                                                                                      Status
+
+
+
+
+Project Issue Heat Map and Register
+
+High Exposure
+                                                Priority3
+
+
+
+
+                                                            P0 – Very High
+Medium Exposure                                             P1 – High
+Low Exposure                                                P2 – Medium
+                                                            P3 – Low
+                                                                                                                             4-
+                                                                                 1-Low       2-Medium       3-High                       5-Critical
+In Review Candidates                 0                                                                                   Significant
+Active Issues                        0                                                                   Severity4
+Recently Closed Issues               3
+
+Project Decisions
+
+Project Decisions are logged and maintained in Jira. Figures were pulled on 9/30/2025.
+In Review Candidates                        0
+Active Decisions                            4
+Recently Closed Decision                    8
+
+
+
+
+3
+  Issue Priority: A metric that conveys the severity of an Issue so that agents can react accordingly. It identifies the relative importance of an
+incident and is usually based on the impact and urgency.
+4
+  Issue Severity: The degree of harm or potential harm caused by the incident/problem.
+                                                                                                                                                     3
+
+                                                                           Internal
+

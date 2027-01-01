@@ -1,0 +1,46 @@
+N
+
+IV&V Recommendations
+Transformation - Technical
+
+Communicate
+CGI’s schedule for
+the hosted
+environments to
+
+Understand and
+document CGI’s
+system schedule
+for upgrades,
+patches, and
+general
+
+relevant
+stakeholders to
+
+minimize
+maintenance of
+
+the hosted
+environments.
+
+disruptions to
+business
+operations.
+
+Audit. Tax. Consulting. -™
+Wealth Management. | IC:
+
+plante moran
+
+Develop and
+maintain a project
+environment
+management plan
+to support ongoing
+project work such
+as configuration,
+testing, and
+reporting
+development.
+

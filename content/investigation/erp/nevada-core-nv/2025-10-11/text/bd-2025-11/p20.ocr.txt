@@ -1,0 +1,54 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Continue to attend NeoGov meetings
+
+TECH
+
+During this first reporting period of November 2025:
+
+Project Management:
+e Provided Hypercare support.
+
+e Updated draft for Tech Team Roles and Responsibilities document
+
+e Continued discovery for Phase 2 integrations.
+
+e Began work on the CORENV Legacy System Impact Report
+Interfaces:
+
+e Provided Hypercare support.
+
+e Held daily, nightly-cycle reviews.
+
+e Continued OPM/CGI joint review of draft architecture diagram.
+
+e SFTP: continued documenting current archive process.
+
+e Restarted discovery and analysis for [iJ Masterworks.
+
+¢ [ERRRRE CORE.NV to SSN in analysis
+Reports:
+
+e Team is working to obtain final validation of all Bank Recon reports (5)
+
+¢ RPT for (PERS)
+Data Warehouse and Data Conversion:
+
+e Conducted HRDW and FDOTDW conversion troubleshooting.
+Upcoming Activities:
+
+e Conduct backlog refinement for FIN, Sprint retrospective and Sprint planning.
+
+Upcoming Activities:
+e FS3 impact review and testing
+e HRM backlog refinement
+e Hypercare/Production support
+e Integration Survey results review
+
+e All teams will continue to support Hypercare.
+
+e Continuing discovery and planning for Integrations
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 18

@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e HRM:
+o Of 18, Sign Off received: 5; Sign off requested — 3; Demo/validation in progress - 1;
+Ready to demo — 7; In progress: 1; Backlog — 1 (during validation, discovered that
+in Adv4, report needed to be split into three parts; report is not needed on day 1 of
+go live, but is needed by November 3 so report team is getting as far as possible by
+October 6).
+
+e NDOT:
+
+o Reports team continues to support NDOT in their mapping; business identified 6
+additional Accounting/Travel reports that are likely to be canceled as they duplicate
+corresponding ADV4 reports. Reports team is working with business to identify
+those reports critical for day 1 (Oct 20) and develop plan for those to complete post
+go-live
+
+o Of 25 reports identified as of today: Sign Off 4: Sign Off requested: 0; Ready for
+Sign Off: 1; Ready to Demo: 3; In progress: 11; Cancelled — 18
+
+DATA WAREHOUSE & DATA CONVERSION:
+e FDOTDW report development was blocked for the Las Vegas development resources until
+10/2 which impacted productivity.
+
+e HRDW Reports: Of 42: Ready to release: 37; Ready to Demo: 5
+e HRDW Batch/Bridge: Of 24 tasks; Ready to release — 13; Review & Testing: 9; Cancelled — 2
+
+e FDOTDW Reports: Of 19: Ready to release — 1; Ready to Demo: 12; Review & Testing: 0; In
+progress: 5; Backlog : 0. NDOT technical and project leadership have stated that their
+resources do not have the capacity to only conduct spot checks for report validation.
+
+e FDOTDW Batch/Bridge: Of 35 Tasks: Ready to Release/Done: 26; Review & Testing: 6
+
+RISKS/CONCERNS/BLOCKERS:
+
+e Only remaining development work, not in validation, is FDOTDW reports. The team believes
+
+that work will be completed by end of next week, or worst case scenario, the week of go live.
+
+e HRM functional has a very large load in validation, but the OPM technical dev resources
+worked closely with their functional partners as they prepared their work for “demo”. Greater
+
+CORE.NV PROJECT Monthly Status Report — September 2025 30

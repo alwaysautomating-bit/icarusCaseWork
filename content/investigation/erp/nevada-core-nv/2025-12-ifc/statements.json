@@ -1,0 +1,35 @@
+{
+  "contract": "icarus-assertion/2.0-draft (pilot; not normative)",
+  "period": "Interim Finance Committee meeting, December 18, 2025 (item O, CORE.NV status)",
+  "prior_slice": "../2025-10-11",
+  "anchors": [
+    {"key":"A9","label":"IFC meeting Dec 18 2025","kind":"document","sources":["ifc-s0"]}
+  ],
+  "statements": [
+    {"id":"ifc-s0","party":"Legislature","source":"ifc-2025-12-18","page":1,"layer":"native","quote":"DECEMBER 18, 2025","kind":"document_metadata","basis":"self"},
+    {"id":"ifc-s1","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":88,"layer":"native","quote":"On October 20 we went live","kind":"act_report","basis":"self"},
+    {"id":"ifc-s2","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":88,"layer":"native","quote":"we have no major issues and we have no delays","kind":"status_claim","basis":"self_assessment"},
+    {"id":"ifc-s3","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":88,"layer":"native","quote":"we didn’t need them anymore","kind":"attributed_quote","basis":"reported","note":"OPM attributes these words to Plante Moran's lead analyst. Plante Moran's own statement is not in the corpus."},
+    {"id":"ifc-s4","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":88,"layer":"native","quote":"we have duplicative services from our other vendor, Barry Dunn","kind":"rationale","basis":"self","note":"Spelling 'Barry Dunn' kept verbatim (AS-05). Claim that PMO services duplicate IV&V; independence is not addressed."},
+    {"id":"ifc-s5","party":"OPM (Phillips)","source":"ifc-2025-12-18","page":90,"layer":"native","quote":"approximately $665,000","kind":"estimate","basis":"self","interpretation_boundary":"Estimated savings from early termination; not an audited figure"},
+    {"id":"ifc-s6","party":"OPM (Phillips)","source":"ifc-2025-12-18","page":90,"layer":"native","quote":"we are estimating around $1.1 million in savings on the project total","kind":"estimate","basis":"self","interpretation_boundary":"Includes avoided cost of a hypothetical extension to June 2027"},
+    {"id":"ifc-s7","party":"Sen. Titus","source":"ifc-2025-12-18","page":90,"layer":"native","quote":"some errors in the paycheck or delay","kind":"reported_complaint","basis":"reported","note":"Employees' reports relayed by a legislator; no count or amount"},
+    {"id":"ifc-s8","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":90,"layer":"native","quote":"Wasn’t due to a system malfunction at all","kind":"causal_claim","basis":"self","note":"Attributed causal account; not independently verified"},
+    {"id":"ifc-s9","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":91,"layer":"native","quote":"We had a number of agencies actually holding on to overtime over a number of pay periods","kind":"causal_claim","basis":"self"},
+    {"id":"ifc-s10","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":91,"layer":"native","quote":"just in the pay periods 9 and 10 when we were going through our cutover","kind":"scope_claim","basis":"self"},
+    {"id":"ifc-s11","party":"OPM (Bowles)","source":"ifc-2025-12-18","page":91,"layer":"native","quote":"We got that all cleared up now, so all should be fine.","kind":"status_claim","basis":"self_assessment","note":"'should be' is a forecast, not an observed settlement"}
+  ],
+  "lineage": [
+    {"from":"ifc-s3","to":"2025-10-11:pm11-s0","relation":"attributed_to","independence":"not_independent","note":"OPM's paraphrase of the IV&V vendor; Plante Moran's final report contains no such statement in the text read"},
+    {"from":"ifc-s4","to":"2025-10-11:pm11-s0","relation":"explains_end_of","independence":"same_party_as_decision_maker","note":"The party that ended the oversight states the reason for ending it"},
+    {"from":"ifc-s7","to":"ifc-s8","relation":"answered_by","independence":"not_applicable"}
+  ],
+  "tensions": [
+    {"key":"T5","carried_from":"2025-10-11","field":"Independent assessment coverage","refs":["ifc-s3","ifc-s4","ifc-s5","ifc-s6"],"status":"open","note":"The reason IV&V ended is now on record: OPM says phase one succeeded, services duplicated BerryDunn's, and it saves ~$1.1M. Whether a PMO vendor provides the same independence as IV&V is not addressed in the minutes."},
+    {"key":"T6","field":"Payroll errors/delays after cutover","refs":["ifc-s7","ifc-s8","ifc-s9","ifc-s10","ifc-s11","2025-10-11:cgi11-s2"],"status":"open","note":"Legislator relays employee reports of paycheck errors/delays. OPM: not a system malfunction; agencies held overtime; pay periods 9 and 10; cleared up. CGI's November report separately cites delayed payments tied to the cyber incident. Two causal accounts for delays; neither independently verified; no counts."},
+    {"key":"T4","carried_from":"2025-10-11","field":"Health rating vs completeness","refs":["ifc-s2","2025-10-11:pm11-s1"],"status":"open","note":"OPM to the Legislature: no major issues, no delays. IV&V final report: support load negatively affected product quality at go-live."}
+  ],
+  "held": [
+    {"key":"H7","detail":"OPM October report to IFC (Document 31924)","reason":"Retrieved 2027-01-01; see ../2025-10-opm-ifc"}
+  ]
+}

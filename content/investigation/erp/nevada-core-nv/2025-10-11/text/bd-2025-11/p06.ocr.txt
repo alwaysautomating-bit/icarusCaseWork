@@ -1,0 +1,70 @@
+2 CORE.NV Project Workstream Status Review
+
+Table 2-1 below provides a high-level overview of the CORE.NV Project workstreams for November 2025 and a look ahead to the
+upcoming activities for December 2025.
+
+Table 2-1: CORE.NV Project Workstream Status Review for November 2025
+
+Workstream Status Review
+
+Current Month Status
+
+Supported NDOT Cost Accounting Go-Live with Hypercare activities, including real-time
+validation of transactions and issue resolution.
+
+Provided helpdesk support by researching, logging, and resolving tickets; escalated issues as
+needed and confirmed fixes in production.
+
+Delivered security production support for Go-Live and initiated development/testing of security
+and workflow for IDT and ITI/ITA.
+
+Participated in incident management meetings to track and resolve outstanding issues.
+
+Advanced planning for Phase 2 module implementation, including scheduling and
+coordination.
+
+Supported Organizational Change Management by creating and updating job aids for end
+users.
+
+Managed action logs and discussions for SEFA & ACFR, closing out UAT Round 2 items.
+
+Risks/Concerns/Blockers:
+
+No new blockers reported this week.
+
+Continued monitoring required for stabilization of Cost Accounting and Budget Structures
+during Hypercare.
+
+During this first reporting period in November 2025:
+
+Accomplishments: Upcoming Activities:
+
+Next Month Upcoming Activities
+
+Continue Hypercare support for
+Phase 1C go-live:
+
+o Monitor help desk tickets
+and provide user support.
+
+o Document recurring issues
+and resolutions.
+
+Ramp up Phase 2 discovery
+activities:
+o Organize and facilitate Cost
+
+Accounting discovery
+sessions.
+
+o Maintain collaboration with
+project, FTA, and OPM staff.
+
+Transition from Hypercare to
+stabilization:
+
+o Emphasize knowledge
+transfer, documentation, and
+process improvements.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025

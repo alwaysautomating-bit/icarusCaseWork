@@ -1,0 +1,36 @@
+                                                                                          Target go-live
+              Program Status - Septem                                                 Phase 1B & 1C Oct 25'~@rll ~
+
+
+
+
+              Per the Project Health Assessment Rubric definition for Green ("any scope changes made are not expected to
+              impact overall schedule or budget"), the remaining validation and development work will not impact either
+              schedule or budget.
+
+          •   Although not all tasks are completed, including interface validation and report builds, the project has decided to
+              go-live on the scheduled date, which is the reason IV&V has reflected green herein.
+
+
+
+          •   The budget has been approved for the current fiscal quarter. Given the uncertainty of the available budget beyond
+              this quarter, there is risk to the completion of the planned project.
+          •   It should be noted that OPM has been performing post-go-live support for the prior phases which has impacted
+              their resources. Typically, project resources focus on completion of project tasks, not production support.
+              Resources are overallocated and could impact the overall budget for the project.
+          •   The cyber incident touched on various system services, delaying completion of project tasks. Although the OPM
+              team and agencies pivoted to work around challenges, insufficient time was available to complete all scheduled
+              work. As a result, not all work will be complete or sufficiently validated by go-live, therefore impacting the quality
+              and subsequent incident management by the team.
+          •   The work required for go-live in October continues to challenge resources, both on the project team and agencies
+              that are part of the project. These same resources will be supporting the go-live issues in addition to completing
+              their project tasks.
+
+
+
+c.] plante moran I Wealth
+--~
+                   Audit.Tax.Consulting. I lr'\~"
+                          Management.       \.....\:,;,,
+                                                                                                                                 4
+

@@ -1,0 +1,66 @@
+2 CORE.NV Project Workstream Status Review
+
+Table 2-1 below provides a high-level overview of the CORE.NV Project workstreams for October 2025 and a look ahead to the
+upcoming activities for November 2025.
+
+Table 2-1: CORE.NV Project Workstream Status Review for October 2025
+
+Workstream Status Review
+
+Current Month Status
+
+Completed ongoing data validations for transportation department and budget/cost accounting
+modules.
+
+Supported go-live readiness, including war room preparation and validation of critical modules
+(accounts receivable, accounts payable, agreements, security).
+
+Finalized and loaded statewide and department-specific budgets into the financial system.
+
+Approved check form changes for production deployment; validated check forms and positive
+pay files for bank accounts.
+
+Conducted and documented incident management meetings, action items, and technical
+troubleshooting for user acceptance testing and production support.
+
+Developed and refined scripts for reimbursement and cash receipt transactions; supported
+configuration and testing of nightly batch cycles.
+
+Facilitated meetings to finalize form printing and created job aids for end users.
+
+Coordinated with multiple teams to review quiet period events, system requirements, and
+compliance checklists.
+
+Risks/Concerns/Blockers:
+
+Data migration and validation challenges due to issues with agency-side systems and
+alignment across technical teams.
+
+Next Month Upcoming Activities
+
+During this first reporting period in October 2025:
+
+Accomplishments:
+Upcoming Activities:
+
+Continue hyper-care support for
+cost accounting, budget, and
+grant processes, focusing on
+issue resolution and
+stabilization.
+
+Ongoing support for help desk
+ticket resolution and incident
+management, with emphasis on
+timely responses.
+
+Prepare for additional training
+and documentation updates as
+needed for financial system
+users.
+
+Collaborate with technical teams
+to address outstanding vendor
+conversion and data issues.
+
+CORE.NV PROJECT Monthly Status Report — October 2025

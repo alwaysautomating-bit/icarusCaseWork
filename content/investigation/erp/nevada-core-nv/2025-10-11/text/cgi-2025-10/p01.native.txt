@@ -1,0 +1,52 @@
+Monthly Status Report
+ Reporting Month:                October 2025
+
+ Report Number:                  025
+
+ Submission Date:                11/04/2025
+
+ Project:                        State of Nevada Full Suite Advantage 4 System Integration
+
+ Project Leadership:                            [Program Director, CORE.NV Project]
+                                                   [Project Manager, CGI]
+
+ Author:                                            [Deputy Project Manager, PMO Lead]
+
+ Project Status:                Congratulations to the entire CORE.NV Project Team. Phase 1B (HRM)
+                                and Phase 1C (NDOT) Go-Live events were successful. The State
+                                entered the quiet period prior to production cutover. Cutover completed
+                                ahead of schedule due to operational performance improvements. The
+                                HRM team completed cutover into Advantage 4 and ran the State’s first
+                                full payroll on October 29. The FIN team brought Nevada Department of
+                                Transportation onboard Advantage 4 Financial. The Project entered the
+                                Hypercare period for Phase 1B (HRM) and Phase 1C (NDOT). Phase 2
+                                discussions and planning are well underway.
+*Green – On Track | Yellow – At Risk | Red – Off Track
+
+Summary
+
+October was a milestone month for the CORE.NV Program, marked by the successful Phase 1B (HRM)
+Go-Live and completion of the first payroll in the new system on October 29. This achievement is a
+major step forward in modernizing the State’s HR and payroll operations.
+The success of Go-Live was made possible through close coordination across all project teams. The
+HRM team’s efforts, ranging from completing the HRM Data Cutover and Employee Mass Changes to
+refining benefit policies and step advances, were instrumental in achieving a smooth transition to
+Advantage 4. The Financial Team reached its own milestone with Phase 1C (NDOT) Go-Live,
+completing data migration and system installation activities. The Technical and Operations Teams
+executed the cutover for both HRM and NDOT data, provided onsite Hypercare support in Carson City,
+and ensured stable system performance throughout the transition period. The Testing Team validated
+system readiness by completing all UAT activities leading up to Go-Live, while the APM Team
+maintained alignment across War Room operations and support tiers through consistent
+communication and daily issue reporting.
+Supporting end-user readiness and adoption, the OCM and Training Teams played a critical role in
+preparing agencies and staff for the transition. Updated job aids, targeted communications, and positive
+survey feedback reinforced user confidence. The PMO team provided overarching coordination and
+governance, supporting War Room operations, onboarding a new Business Intelligence Analyst, and
+overseeing deliverables and risk management activities.
+
+
+
+                                                                                                          1
+
+                                                    Internal
+

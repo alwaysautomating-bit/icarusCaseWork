@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+Data Warehouse and Data Conversion:
+
+e Deep dive and clean up in Jira on status of data warehouse stabilization.
+e Conducted HRDW and FDOTDW conversion troubleshooting.
+e Reviewed Legacy System Impact report
+
+Upcoming Activities:
+
+e Conduct backlog refinement for FIN, Sprint retrospective and Sprint planning.
+e All teams will continue to support Hypercare.
+
+¢ Continue analysis and development for Masterworks, JProMiles, and
+(SSA), begin work on
+
+e HRM Reports RPT419, RPT166, and RPT171 scheduled for Sprint 9.5
+e Finalize Tech component for the CORENV Legacy System Impact Report
+
+During the fourth reporting period of November 2025:
+Project Management:
+
+e Continued Hypercare support including work flow for production support and incident
+management.
+
+e Finalized Tech component for CORENV Legacy System Impact Report
+Interfaces:
+
+e Provided Hypercare support; reviewed nightly-cycle issues daily.
+
+e Continued OPM/CGI knowledge transfer sessions.
+
+e SFTP: continued documenting current archive process.
+
+¢ Continued discovery and analysis for [J Masterworks.
+
+e Continued production hardening
+
+e Initial scope analysis for new CoreStream interface
+
+Reports:
+e Team is working to obtain final validation of all Bank Recon reports (5)
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 21

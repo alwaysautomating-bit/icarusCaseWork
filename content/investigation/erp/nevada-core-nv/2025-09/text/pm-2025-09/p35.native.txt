@@ -1,0 +1,30 @@
+             RAID Approach
+                                               RAID LOG DEFINITIONS
+           Risk Log             Risks are events that September occur over the course of the project that
+                                could have adverse or detrimental effect on overall success
+           Action Log           Actions are the things that need to be done throughout the duration of the
+                                project and should be communicated to stakeholders
+           Issue Log            An issue is an unexpected event happening in the present moment with a
+                                potential negative impact on reaching goals
+           Decision Log         Decisions that need to be made over the course of the project should be
+                                communicated with stakeholders and memorized
+
+
+                  Priority Ranking                                        Severity Ranking
+  L= Low               Item is less important at this      L= Low          Item will not materially affect the
+                       time                                                usability of the system
+  M = Medium           Item is usually necessary but       M = Medium     Item September impact some
+                       are not the most important                         portion of the usability of the
+                       item at present                                    system but not the overall ability to
+                                                                          go live
+  H = High             Items is critical to address
+                       currently                           H = High       Item September impact the ability
+                                                                          to go live if not mitigated
+
+
+c.] plante moran I W
+--~
+                   Audit.Tax.Consulting. I lr'\~"
+                     ealth Management.      \.....\:,;,,
+                                                                                                                  35
+

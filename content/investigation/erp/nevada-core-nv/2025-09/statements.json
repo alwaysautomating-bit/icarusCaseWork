@@ -1,0 +1,56 @@
+{
+  "contract": "icarus-assertion/2.0-draft (pilot; not normative)",
+  "period": "September 2025",
+  "anchors": [
+    {"key":"A1","label":"Executive Committee approves Oct 20 go-live","kind":"decision","sources":["bd-s1","cgi-s2"],"note":"Both parties report it; date of the vote not given"},
+    {"key":"A2","label":"Code freeze 09/29","kind":"scheduled","sources":["bd-s3","cgi-s5"]},
+    {"key":"A3","label":"Quiet period starts 10/06","kind":"scheduled","sources":["bd-s3","bd-s4"]},
+    {"key":"A4","label":"Go-live Mon Oct 20 2025","kind":"scheduled","sources":["bd-s1","bd-s4","cgi-s6","pm-s1"]},
+    {"key":"A5","label":"Report submissions","kind":"document","sources":["cgi-s1","bd-s0"],"note":"CGI 10/02/2025, BerryDunn Oct 6 2025; Plante Moran date not stated"}
+  ],
+  "statements": [
+    {"id":"cgi-s1","party":"CGI","role":"system integrator","source":"cgi-2025-09","page":1,"layer":"native","quote":"Submission Date: 10/02/2025","kind":"document_metadata","basis":"self"},
+    {"id":"cgi-s2","party":"CGI","source":"cgi-2025-09","page":1,"layer":"native","quote":"The CORE.NV team received a “Go” decision from the EAC to move forward with October’s Go-Live.","kind":"reported_decision","basis":"reported"},
+    {"id":"cgi-s3","party":"CGI","source":"cgi-2025-09","page":1,"layer":"native","quote":"These efforts ensure critical components remain on track","kind":"status_claim","basis":"self_assessment","status_term":"on track"},
+    {"id":"cgi-s4","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"Eight project risks remain open","kind":"count","basis":"system_of_record","attribution_boundary":"Jira pull 09/30/2025"},
+    {"id":"cgi-s4b","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"Open Risks: 7","kind":"count","basis":"system_of_record","note":"Same report, heat map; differs from cgi-s4 (8). Candidates (1) may explain it; not stated."},
+    {"id":"cgi-s4c","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"No active project issues remain as three were recently resolved.","kind":"count","basis":"system_of_record"},
+    {"id":"cgi-s5","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"ahead of the September 29 code freeze","kind":"schedule","basis":"self"},
+    {"id":"cgi-s6","party":"CGI","source":"cgi-2025-09","page":4,"layer":"native","quote":"ahead of our Go-Live on October 20, 2025","kind":"schedule","basis":"self"},
+    {"id":"cgi-s7","party":"CGI","source":"cgi-2025-09","page":7,"layer":"native","quote":"Two critical Go-Live issues were reported in the last week of September.","kind":"issue_report","basis":"self"},
+    {"id":"cgi-s8","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"the most critical involving the unavailability of the SFTP server, which is impeding end-to-end interface testing","kind":"risk","basis":"self"},
+    {"id":"cgi-s9","party":"CGI","source":"cgi-2025-09","page":2,"layer":"native","quote":"75% of participants feeling prepared for Go-Live","kind":"survey_result","basis":"survey","interpretation_boundary":"self-reported preparedness of trainees, not a measure of system state"},
+
+    {"id":"bd-s0","party":"BerryDunn","role":"PMO","source":"bd-2025-09","page":1,"layer":"ocr","quote":"October 6, 2025","kind":"document_metadata","basis":"self"},
+    {"id":"bd-s1","party":"BerryDunn","source":"bd-2025-09","page":4,"layer":"ocr","quote":"the Executive Committee (EC) unanimously approved the October 20, 2025, go live date for Phases 1B and 1C","kind":"reported_decision","basis":"reported"},
+    {"id":"bd-s2","party":"BerryDunn","source":"bd-2025-09","page":4,"layer":"ocr","quote":"The remaining issues involving the re-establishment of the SFTP server were resolved","kind":"status_claim","basis":"self"},
+    {"id":"bd-s2b","party":"BerryDunn","source":"bd-2025-09","page":4,"layer":"ocr","quote":"work continued to fully restore the SFTP server","kind":"status_claim","basis":"self","note":"Same page, later reporting period than bd-s2"},
+    {"id":"bd-s3","party":"BerryDunn","source":"bd-2025-09","page":4,"layer":"ocr","quote":"09/29 - code freeze date; 10/03 - final date to enter all transaction; 10/06 - quiet period start date.","kind":"schedule","basis":"self"},
+    {"id":"bd-s4","party":"BerryDunn","source":"bd-2025-09","page":4,"layer":"ocr","quote":"which is the last working day prior to the go live date of Monday, October 20, 2025.","kind":"schedule","basis":"self"},
+    {"id":"bd-s5","party":"BerryDunn","source":"bd-2025-09","page":31,"layer":"ocr","quote":"Project SFTP NPD and PRD, including PGP validation, are still in process.","kind":"status_claim","basis":"self"},
+    {"id":"bd-s6","party":"BerryDunn","source":"bd-2025-09","page":31,"layer":"ocr","quote":"if no feedback received, will go live with interface as it stands.","kind":"plan","basis":"self"},
+    {"id":"bd-s7","party":"BerryDunn","source":"bd-2025-09","page":33,"layer":"ocr","quote":"None identified at this time.","kind":"count","basis":"self","note":"Project-level risks/issues table row 1; later rows on same page are partly illegible (held)"},
+
+    {"id":"pm-s1","party":"Plante Moran","role":"IV&V","source":"pm-2025-09","page":4,"layer":"native","quote":"the project has decided to go-live on the scheduled date, which is the reason IV&V has reflected green herein.","kind":"rating_rationale","basis":"assessment","status_term":"green"},
+    {"id":"pm-s2","party":"Plante Moran","source":"pm-2025-09","page":4,"layer":"native","quote":"Although not all tasks are completed, including interface validation and report builds","kind":"status_claim","basis":"assessment"},
+    {"id":"pm-s3","party":"Plante Moran","source":"pm-2025-09","page":4,"layer":"native","quote":"not all work will be complete or sufficiently validated by go-live, therefore impacting the quality","kind":"forecast","basis":"assessment"},
+    {"id":"pm-s4","party":"Plante Moran","source":"pm-2025-09","page":4,"layer":"native","quote":"Resources are overallocated and could impact the overall budget for the project.","kind":"risk","basis":"assessment"},
+    {"id":"pm-s5","party":"Plante Moran","source":"pm-2025-09","page":11,"layer":"native","quote":"IV&V has 7 Risks open","kind":"count","basis":"assessment"},
+    {"id":"pm-s6","party":"Plante Moran","source":"pm-2025-09","page":12,"layer":"native","quote":"IV&V has identified 5 open issues","kind":"count","basis":"assessment"},
+    {"id":"pm-s7","party":"Plante Moran","source":"pm-2025-09","page":12,"layer":"native","quote":"OPM had O open issues.","kind":"count","basis":"reported","note":"Text layer reads letter 'O'; kept verbatim (AS-05). Read as zero only by a human."},
+    {"id":"pm-s8","party":"Plante Moran","source":"pm-2025-09","page":3,"layer":"native","quote":"Our approach does not necessarily indicate project ultimate success or failure","kind":"method_disclaimer","basis":"self"},
+
+    {"id":"rb-s1","party":"Rubric","source":"rubric","page":1,"layer":"native","quote":"or any scope changes made are not expected to impact the current","kind":"criterion","note":"Two-column layout; Green criterion continues on next visual line (overall schedule or budget). Plante Moran p4 quotes it whole.","basis":"definition"}
+  ],
+  "tensions": [
+    {"key":"T1","field":"SFTP status","refs":["bd-s2","bd-s2b","bd-s5","cgi-s8"],"note":"BerryDunn: issues 'resolved' in one period, restoration still continuing in the next, project SFTP 'still in process'; CGI: unavailability is the most critical open risk. Not resolved."},
+    {"key":"T2","field":"Open issues","refs":["cgi-s4c","pm-s6","pm-s7","bd-s7","cgi-s7"],"note":"CGI/OPM log: 0 active issues; IV&V: 5 open; CGI narrative: two critical go-live issues reported late September; BerryDunn: none identified. Different registers, not necessarily contradictory."},
+    {"key":"T3","field":"Open risk count","refs":["cgi-s4","cgi-s4b","pm-s5"],"note":"CGI text 8 vs heat map 7 in the same report; IV&V 7 in its own register."},
+    {"key":"T4","field":"Overall health vs completeness","refs":["cgi-s3","pm-s1","pm-s2","pm-s3","rb-s1"],"note":"IV&V rates green because the go-live decision was made, while stating work will not be complete or validated. Green here describes the rubric's scope/schedule test, not completeness."}
+  ],
+  "held": [
+    {"key":"H1","detail":"BerryDunn project-level risk rows 2-4 (p33)","reason":"OCR partly illegible ('paar a epee = ing wahone'); needs LlamaParse or the original"},
+    {"key":"H2","detail":"Milestone figures 1-1..1-3 (BerryDunn p4-5) and CGI timeline (p13)","reason":"Gantt images; OCR yields fragments, dates not reliably attached to bars"},
+    {"key":"H3","detail":"Plante Moran RAID trend tables (p7-8)","reason":"Column alignment lost in the text layer"}
+  ]
+}

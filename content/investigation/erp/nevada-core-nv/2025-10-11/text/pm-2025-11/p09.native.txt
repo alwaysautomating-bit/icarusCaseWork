@@ -1,0 +1,25 @@
+IV&V Recommendations
+Budget
+Budget Availability
+ • During the Transformation phase, it is essential for business owners and agency
+   subject matter experts to take an active role in articulating detailed business
+   requirements and leading the validation of new system configurations and reports.
+   To ensure the successful completion of this phase, a comprehensive roadmap should
+   be created that outlines the resource needs and associated costs. This plan should
+   be presented to stakeholders to secure alignment and budget approval for the
+   resources necessary to support the Transformation phase activities.
+
+Continued Production Support by the project team will consume
+project budget.
+ • Project resources have remained actively involved in post-Hypercare support for
+   system modules, as previously reported. This ongoing commitment has delayed the
+   completion of current project tasks and negatively affected product quality at go-
+   live. Now that Advantage 4 operates as a production system with dedicated support
+   from the CGI local unit, OPM should transition away from this dual role, empower
+   other agencies to continue post-production support, and concentrate fully on
+   advancing the project.
+
+
+
+                                                                                        9
+

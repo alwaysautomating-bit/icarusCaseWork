@@ -1,0 +1,44 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e 1099 SCO Training November 6th
+
+e Phase 1C Job Aids: Agreement Services Corrections, Create a New Function Record, AR
+CRA to UB Transaction
+
+e Phase 1B Job Aid: Reports
+
+During this fifth reporting period of October 2025:
+
+Accomplished:
+e Delivery of Phase 1C Cost Accounting Part 1 Recording for review
+e Delivery of Phase 1C Cost Accounting Part 2 Recording for review
+e Finalization of 1099 training materials
+e Phase 1B Job Aid: Report finalized and uploaded to CORE.NV SharePoint
+
+e Phase 1C Job Aids: Agreement Services Corrections, Create a New Function Record, and AR
+CRA to UB Transaction finalized and uploaded to CORE.NV SharePoint
+
+e Week 2 post go-live assistance for HR Help Desk
+
+TECH
+
+During this first reporting period of October 2025: Upcoming Activities:
+
+Project Management: .
+e Conduct backlog refinement, Sprint
+e HRM and NDOT Readiness and Cutover Plan review retrospective and Sprint planning.
+e Conducted daily Go-Live Cutover readiness task review working sessions e All teams will continue to support
+e PROD incident management Hypercare.
+e HRM & NDOT validation planning e Continue discovery and planning
+
+¢ Project SFTP re-establishment support for Integrations
+
+e Continue discovery and analysis
+
+Interfaces:
+e Technical review and documentation for the end to end data flow for all interfaces was for Masterworks and
+completed HP roMiles.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 22

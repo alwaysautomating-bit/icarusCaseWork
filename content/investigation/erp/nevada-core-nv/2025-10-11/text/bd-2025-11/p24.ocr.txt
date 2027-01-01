@@ -1,0 +1,15 @@
+CARE
+
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Development for BQ80
+
+* Development for reports to support J (PERS),
+Data Warehouse and Data Conversion:
+
+e Further Jira clean up
+e Conducted HRDW and FDOTDW conversion troubleshooting.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 22

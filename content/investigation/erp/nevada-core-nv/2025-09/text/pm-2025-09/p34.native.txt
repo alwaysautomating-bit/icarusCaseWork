@@ -1,0 +1,37 @@
+              Legend for Observations & Recommendatiorf~i« ~
+                                                                               •
+                                                           RISK PRt..Jl:JAl:JI LITY
+              Label              Abbreviation                                              Description
+              Certainty               C         Risk will occur
+
+              High Probability        H         Risk is very likely to occur
+
+              Probable                p         Probable
+
+              Unlikely                u         Risk not expected to Occur
+
+              Remote                  R         Risk extremely unlikely to occur
+
+
+                                                       RISK/ISSUE SEVERITY
+              Label              Abbreviation                                              Description
+              Critical                C          ritical/Devastating impact to the project that requires immediate attention and action
+
+              Significant             s          ritical/Devastating impact to the project that requires immediate attention and action
+
+              High                    H          onsiderable impact to project that needs prioritized attention
+
+              Medium                  M         Moderate impact on project but without high priority
+
+
+              Low                     L         Minimal impact on project that September be acceptable without extensive mitigation efforts
+
+
+
+
+c.] plante moran I W
+--~
+                   Audit. Tax.Consult ing. I lr'\~"
+                     ealth Management.        \.....\:,;,,
+                                                                                                                                              34
+

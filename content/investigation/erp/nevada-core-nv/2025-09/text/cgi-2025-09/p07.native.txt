@@ -1,0 +1,54 @@
+           o   Discussed the options of pulling NEOGOV Insight up on the schedule to support
+               recruiting earlier than originally planned.
+
+
+Blockers with Resolution Plan: Two critical Go-Live issues were reported in the last week of
+September. The first issue, related to the Internal Employee ID numbering, has been accepted as a
+defect, and the expected resolution for a fix is pending. The second issue involves an Online Check
+(OCHK) issue that is not consistently recreated. Logs have been pulled to try to determine the
+underlying cause of this issue. The issue does not seem to prevent the calculation or submission of
+OCHK but will likely cause confusion if not resolved by Go-Live.
+
+Technical
+The Technical Team made progress this month across Data Conversion, Interfaces, and Reports, with a
+major highlight being the successful execution of Mock 4 conversion for both HRM and NDOT. These
+activities increase our confidence in preparing for full cutover readiness and ensuring system stability.
+
+Major Accomplishments:
+    •   HRM Conversion
+           o Executed HRM Mock 4 data conversion to validate migration readiness and ensure data
+               integrity ahead of production cutover.
+           o The following HRM Conversion code refinements were completed based on the
+               feedback from the State and Functional Teams:
+                   ▪ Added new data handling for employee assignments, step progression dates,
+                        and emergency contacts.
+                   ▪ Refined university employee records and deduction goal updates.
+                   ▪ Expanded paycheck deduction detail reporting with new category codes.
+    •   NDOT Conversion
+           o Executed NDOT Mock 4 data conversion to validate migration readiness and ensure
+               data integrity ahead of production cutover.
+           o Moved                                    from the aggregate
+               into individual Funding Profiles, eliminating confusion and improving clarity in tracking
+               overflow amounts for Major Programs.
+    •   Interfaces
+           o Multiple interface efforts advanced to validation and testing stages:
+                   ▪ Automated inbound processing of NEBS Work Programs and
+                                              for NDOT.
+                   ▪ Completed validation of ACH and Payroll transactions from Advantage 4X to
+                                              and check reconciliation from
+                                 .
+                   ▪ Refactored several financial file interfaces                                 to align with
+                        application system date standards, improving accuracy and consistency in
+                        processing.
+    •   Reports
+           o Updated                                          to refine validations.
+           o Refined                                              for greater clarity in outstanding payroll
+               items.
+           o Modified                                                                    for payroll and
+               workforce reporting at the state level.
+
+
+                                                                                                              7
+
+                                                    Internal
+

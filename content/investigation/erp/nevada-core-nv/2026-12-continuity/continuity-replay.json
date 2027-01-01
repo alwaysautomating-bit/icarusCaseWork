@@ -1,0 +1,437 @@
+{
+  "contract": "local research fixture; not an ICARUS schema or import",
+  "period": "December 2026, separate from 2025 cutover",
+  "existing_reference": "https://github.com/alwaysautomating-bit/icarusCaseWork/commit/f5ced3fc840182c8045e0b85295ebae8639da0d8",
+  "sources": [
+    {
+      "id": "NV-20261214",
+      "url": "https://www.gov.nv.gov/press-releases/state-continues-core.nv-recovery-efforts",
+      "issuer": "Nevada Governor's Office, reporting OPM and partner agencies",
+      "publication_date": "2026-12-14",
+      "retrieved_date": "2026-12-28",
+      "source_type": "official press release; state-reported, not independent verification",
+      "original_file": "NV-20261214.html",
+      "sha256": "aa50a1fd8e2805a57363dff8bf641561f12a45575d359567eea94b643ac21561",
+      "bytes": 45954,
+      "derived_text_file": "NV-20261214.txt"
+    },
+    {
+      "id": "NV-20261217",
+      "url": "https://www.gov.nv.gov/press-releases/core.nv-expected-to-return-to-full-service-next-week",
+      "issuer": "Nevada Governor's Office, reporting OPM and partner agencies",
+      "publication_date": "2026-12-17",
+      "retrieved_date": "2026-12-28",
+      "source_type": "official press release; state-reported, not independent verification",
+      "original_file": "NV-20261217.html",
+      "sha256": "a75a32f16c4263a9c40766002345e3669fab84b43fa32fc00415a8f675f4ee4f",
+      "bytes": 46532,
+      "derived_text_file": "NV-20261217.txt"
+    },
+    {
+      "id": "NV-20261221",
+      "url": "https://www.gov.nv.gov/press-releases/core.nv-returns-to-full-operational-status-ahead-of-schedule",
+      "issuer": "Nevada Governor's Office, reporting OPM and partner agencies",
+      "publication_date": "2026-12-21",
+      "retrieved_date": "2026-12-28",
+      "source_type": "official press release; state-reported, not independent verification",
+      "original_file": "NV-20261221.html",
+      "sha256": "a61d14088194a0944fca36b46ac57da6433fec196e5d4a1264be0a102be81197",
+      "bytes": 45359,
+      "derived_text_file": "NV-20261221.txt"
+    }
+  ],
+  "statements": [
+    {
+      "id": "nv26-14-a",
+      "source": "NV-20261214",
+      "derived_line": 6,
+      "evidence_excerpt": "restricted operational capacity",
+      "kind": "status_claim",
+      "basis": "issuer_statement",
+      "statement": "State reports restricted system access while testing continues.",
+      "known_on": "2026-12-14",
+      "effective_date": null,
+      "field": "reported_service_access",
+      "value": "restricted"
+    },
+    {
+      "id": "nv26-14-b",
+      "source": "NV-20261214",
+      "derived_line": 7,
+      "evidence_excerpt": "employees remain on track to be paid",
+      "kind": "status_claim",
+      "basis": "issuer_statement",
+      "statement": "State reports payroll schedule remains on track, not audited accuracy or settlement.",
+      "known_on": "2026-12-14",
+      "effective_date": null,
+      "field": "reported_payroll_schedule",
+      "value": "on_track_as_of_2026-12-14"
+    },
+    {
+      "id": "nv26-14-c",
+      "source": "NV-20261214",
+      "derived_line": 9,
+      "evidence_excerpt": "some vendor payments may take longer",
+      "kind": "risk_forecast",
+      "basis": "issuer_statement",
+      "statement": "State warns some vendor payments may take longer; no observed individual payment delay or backlog count.",
+      "known_on": "2026-12-14",
+      "effective_date": null,
+      "field": "reported_payment_delay_risk",
+      "value": "possible_delay_as_of_2026-12-14"
+    },
+    {
+      "id": "nv26-17-a",
+      "source": "NV-20261217",
+      "derived_line": 9,
+      "evidence_excerpt": "On December 8, 2026",
+      "kind": "act_report",
+      "basis": "issuer_statement",
+      "statement": "State reports suspicious activity detected by CGI and affected systems taken offline on/after Dec 8. This is learned from the Dec 17 notice, not proof of availability of that knowledge on Dec 8.",
+      "known_on": "2026-12-17",
+      "effective_date": "2026-12-08",
+      "field": "reported_prior_disruption",
+      "value": "vendor_precautionary_shutdown_reported"
+    },
+    {
+      "id": "nv26-17-b",
+      "source": "NV-20261217",
+      "derived_line": 12,
+      "evidence_excerpt": "remain in a limited operating status",
+      "kind": "status_claim",
+      "basis": "issuer_statement",
+      "statement": "State reports limited operations continue pending final readiness.",
+      "known_on": "2026-12-17",
+      "effective_date": null,
+      "field": "reported_service_access",
+      "value": "restricted"
+    },
+    {
+      "id": "nv26-17-c",
+      "source": "NV-20261217",
+      "derived_line": 8,
+      "evidence_excerpt": "expected to return to full operations on Monday, December 21",
+      "kind": "scheduled",
+      "basis": "issuer_statement",
+      "statement": "State forecasts full operations Dec 21; a forecast is not restoration.",
+      "known_on": "2026-12-17",
+      "effective_date": "2026-12-21",
+      "field": "forecast_full_service_date",
+      "value": "2026-12-21"
+    },
+    {
+      "id": "nv26-21-a",
+      "source": "NV-20261221",
+      "derived_line": 4,
+      "evidence_excerpt": "access now restored to all State of Nevada agencies",
+      "kind": "status_claim",
+      "basis": "issuer_statement",
+      "statement": "State announces full access; exact prior restoration timestamp is not stated.",
+      "known_on": "2026-12-21",
+      "effective_date": null,
+      "field": "reported_service_access",
+      "value": "full"
+    },
+    {
+      "id": "nv26-21-b",
+      "source": "NV-20261221",
+      "derived_line": 8,
+      "evidence_excerpt": "resume payments to vendors and business partners",
+      "kind": "permission_claim",
+      "basis": "issuer_statement",
+      "statement": "State says agencies may resume normal vendor-payment processes; this is ability to process, not individual authority or settlement.",
+      "known_on": "2026-12-21",
+      "effective_date": null,
+      "field": "reported_normal_payment_processing",
+      "value": "may_resume"
+    },
+    {
+      "id": "nv26-21-c",
+      "source": "NV-20261221",
+      "derived_line": 4,
+      "evidence_excerpt": "All known security threats",
+      "kind": "status_claim",
+      "basis": "issuer_statement",
+      "statement": "State says known outage-associated threats addressed; no independent technical evidence or guarantee about unknown threats.",
+      "known_on": "2026-12-21",
+      "effective_date": null,
+      "field": "reported_security_status",
+      "value": "known_threats_addressed"
+    }
+  ],
+  "projections_by_publication_date": {
+    "2026-12-08": {
+      "reported_service_access": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_payroll_schedule": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_payment_delay_risk": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_prior_disruption": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "forecast_full_service_date": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_normal_payment_processing": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_security_status": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "payment_backlog_count": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "individual_payment_settlement": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "audited_payroll_accuracy": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "raw_security_validation": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      }
+    },
+    "2026-12-14": {
+      "reported_service_access": {
+        "value": "restricted",
+        "assertion_id": "nv26-14-a",
+        "as_of": "2026-12-14"
+      },
+      "reported_payroll_schedule": {
+        "value": "on_track_as_of_2026-12-14",
+        "assertion_id": "nv26-14-b",
+        "as_of": "2026-12-14"
+      },
+      "reported_payment_delay_risk": {
+        "value": "possible_delay_as_of_2026-12-14",
+        "assertion_id": "nv26-14-c",
+        "as_of": "2026-12-14"
+      },
+      "reported_prior_disruption": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "forecast_full_service_date": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_normal_payment_processing": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_security_status": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "payment_backlog_count": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "individual_payment_settlement": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "audited_payroll_accuracy": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "raw_security_validation": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      }
+    },
+    "2026-12-17": {
+      "reported_service_access": {
+        "value": "restricted",
+        "assertion_id": "nv26-17-b",
+        "as_of": "2026-12-17"
+      },
+      "reported_payroll_schedule": {
+        "value": "on_track_as_of_2026-12-14",
+        "assertion_id": "nv26-14-b",
+        "as_of": "2026-12-14"
+      },
+      "reported_payment_delay_risk": {
+        "value": "possible_delay_as_of_2026-12-14",
+        "assertion_id": "nv26-14-c",
+        "as_of": "2026-12-14"
+      },
+      "reported_prior_disruption": {
+        "value": "vendor_precautionary_shutdown_reported",
+        "assertion_id": "nv26-17-a",
+        "as_of": "2026-12-17"
+      },
+      "forecast_full_service_date": {
+        "value": "2026-12-21",
+        "assertion_id": "nv26-17-c",
+        "as_of": "2026-12-17"
+      },
+      "reported_normal_payment_processing": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "reported_security_status": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "payment_backlog_count": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "individual_payment_settlement": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "audited_payroll_accuracy": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "raw_security_validation": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      }
+    },
+    "2026-12-21": {
+      "reported_service_access": {
+        "value": "full",
+        "assertion_id": "nv26-21-a",
+        "as_of": "2026-12-21"
+      },
+      "reported_payroll_schedule": {
+        "value": "on_track_as_of_2026-12-14",
+        "assertion_id": "nv26-14-b",
+        "as_of": "2026-12-14"
+      },
+      "reported_payment_delay_risk": {
+        "value": "possible_delay_as_of_2026-12-14",
+        "assertion_id": "nv26-14-c",
+        "as_of": "2026-12-14"
+      },
+      "reported_prior_disruption": {
+        "value": "vendor_precautionary_shutdown_reported",
+        "assertion_id": "nv26-17-a",
+        "as_of": "2026-12-17"
+      },
+      "forecast_full_service_date": {
+        "value": "2026-12-21",
+        "assertion_id": "nv26-17-c",
+        "as_of": "2026-12-17"
+      },
+      "reported_normal_payment_processing": {
+        "value": "may_resume",
+        "assertion_id": "nv26-21-b",
+        "as_of": "2026-12-21"
+      },
+      "reported_security_status": {
+        "value": "known_threats_addressed",
+        "assertion_id": "nv26-21-c",
+        "as_of": "2026-12-21"
+      },
+      "payment_backlog_count": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "individual_payment_settlement": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "audited_payroll_accuracy": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      },
+      "raw_security_validation": {
+        "value": null,
+        "assertion_id": null,
+        "as_of": null
+      }
+    }
+  },
+  "held": [
+    {
+      "detail": "Restoration time before Dec 21 announcement",
+      "reason": "headline says ahead of schedule; publication day matches forecast date; exact actual timestamp unstated"
+    },
+    {
+      "detail": "Payment backlog clearance and individual settlement",
+      "reason": "no transaction-level evidence"
+    },
+    {
+      "detail": "Payroll accuracy",
+      "reason": "on-schedule claim only; no payroll reconciliation"
+    },
+    {
+      "detail": "Security validation",
+      "reason": "official statements, no independent raw results"
+    }
+  ],
+  "checks": [
+    {
+      "name": "No knowledge retroactively introduced at disruption date",
+      "pass": true
+    },
+    {
+      "name": "Forecast does not restore service",
+      "pass": true
+    },
+    {
+      "name": "State report changes service availability",
+      "pass": true
+    },
+    {
+      "name": "Payment processes may resume, but settlement stays unknown",
+      "pass": true
+    },
+    {
+      "name": "Backlog counts, audited payroll accuracy and raw security validation remain unknown",
+      "pass": true
+    },
+    {
+      "name": "Previous risk is not proven resolved by service restoration",
+      "pass": true
+    }
+  ],
+  "note": "Projection is a toy source-claim replay. It is not a test of ICARUS runtime, not a causation model, and no permission to initiate payments is inferred."
+}

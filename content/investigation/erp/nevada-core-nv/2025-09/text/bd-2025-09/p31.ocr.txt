@@ -1,0 +1,41 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e HRM & NDOT validation planning
+e Project SFTP re-establishment support
+
+INTERFACES:
+e Technical review and documentation for the end to end data flow for all interfaces was
+completed
+
+e HRM: Development work is complete for all interfaces; the HRM functional team is holding
+validation sign off sessions the 27 interfaces.
+
+o Continued daily working sessions to prepare for end-to-end validation; started
+scheduling validation sessions with agencies and 3rd parties.
+
+o Of 29, Sign off obtained — 2; Sign off requested — 1; Demo/validation in progress —
+19: Ready to demo - 7 (sign off are actively in progress, so the counts will increase
+by the time is published)
+e SFTP:
+o Production Core.NV SFTP NPD and PRD completed for all but one agency
+(technical issues on their side). Completion is expected by 10/3.
+
+o Project SFTP NPD and PRD, including PGP validation, are still in process. Have
+escalated need to complete asap. Leadership reinforced need to proactively reach
+out to agencies and 3rd parties. Queued up to escalate if responses are not
+received by 10/6, end of day.
+
+o Completed manual handling of PV & NEBS data during server outage.
+e NDOT:
+
+o Of 9 for October: Release: Released — 1; Ready to release — 1; Sign off obtained —
+3; Sign off requested — 3; In progress -- NDOT project lead requested
+agency provide feedback/sign off by end of day Tuesday — if no feedback received,
+will go live with interface as it stands.
+e FIN SEFA - Identified need for CMIA data to complete vorking sessions continue
+pending SME availability
+
+REPORTS:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 29

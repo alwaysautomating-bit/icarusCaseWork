@@ -1,0 +1,33 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+¢ = [BBrork and resource plan for September 29 through Hyper Care
+
+During the second reporting period of September 2025:
+PROJECT MANAGEMENT:
+e Facilitated prioritization sessions for functional validation/acceptance
+e HRM Readiness and Cut-over Plan review with CGI Tech SME
+e NDOT Readiness and Cut-over Plan review with NDOT Tech SMEs
+e PROD incident management
+INTERFACES:
+e Continued support for manual handling of PVs & NEBS data until SFTP restored
+
+e Working with HRM and NDOT functional to prioritize order for end-to-end testing once SFTP
+restored.
+
+e HRM 32/NDOT 8 Count by Status:
+e Backlog: 1 (is likely a duplicate, will be cancelled)
+e Blocked: 1 (functional decision pending; likely to move to | fe cancel)
+e In progress: 3/2
+e Ready for Agency validation: 27/6
+REPORTS:
+e Continued support NDOT on mapping
+
+e BSR cancelled by executive leadership; demo of All Transactions
+e HRM/NDOT Count by Status:
+e Backlog: 0/4
+e In Progress: 2/9
+e In Agency Validation: 18/0
+HRDW/CONVERSION:
+
+CORE.NV PROJECT Monthly Status Report — September 2025 23

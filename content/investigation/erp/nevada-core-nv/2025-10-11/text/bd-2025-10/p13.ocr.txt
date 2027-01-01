@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Final two HRM interfaces added to end-to-end testing and validation.
+
+e Multiple support activities for cut-over and go-live phases, including monitoring systems during
+hyper-care and providing transition assistance to ensure smooth operations.
+
+e Successful completion of leave balance spot checks and payroll cycle validations.
+
+e Completion of several report and interface testing cycles, including user acceptance testing
+and agency approvals for releases.
+
+e Ongoing support for implementation of new HR modules and migration of existing courses into
+the new system.
+
+Upcoming Activities:
+
+e Support ongoing efforts for report, interface, and conversion defect resolution.
+
+e Finalize interface and report validation, including agency sign-off and documentation of
+outstanding items.
+
+e Continue implementation support for new HR modules, including migration and administrative
+setup.
+
+e Prepare for cut-over activities, ensuring all systems and processes are ready for transition.
+
+e Maintain centralized tracking of interfaces and reports, with weekly updates and reviews
+during team meetings.
+
+e Distribute clear action items after each HR team meeting and track completion in a shared
+document.
+
+During this third reporting period of October 2025:
+Accomplishments:
+e Validation and Testing:
+o One outstanding HRM report remains for validation; all others have been completed.
+
+o Outbound interfaces are pending third-party validation; all other interfaces have been
+validated.
+
+o Printed the first live payroll check from the HR system.
+
+CORE.NV PROJECT Monthly Status Report — October 2025 11

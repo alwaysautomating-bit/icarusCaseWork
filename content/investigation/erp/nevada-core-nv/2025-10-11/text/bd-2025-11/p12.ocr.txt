@@ -1,0 +1,44 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e Prepare for transition out of Hypercare, including documentation of lessons learned and
+recommendations for ongoing support.
+
+e Begin planning for integration of future HRM modules as part of the broader Core.NV Phase 2
+roadmap.
+
+During the fourth reporting period of November 2025:
+Accomplishments:
+e Received DHRM Payroll feedback and responded to concerns.
+
+e Secured MSS and ESS SME from CGI effective immediately helping to ensure an updated
+timeline for read-only roll out for 1st Quarter of '26 and full roll out 3rd quarter of '26.
+
+e Solidified NEOGOV timelines and expectations and involved OCM and Training to move
+forward with next steps.
+
+e Began Phase 2 planning work with guidance from the FIN PM and the FIN team.
+Risks/Concerns/Blockers:
+
+e Need to determine employee relations go-live date for roadmap.
+
+e Need to solidify NEOGOV go-live dates for roadmap.
+
+Organizational Change Management (OCM)
+
+During this first rti iod of N ber 2025:
+uring this first reporting period of November Upcoming Activities:
+
+OCCM Weekly Activities:
+Sey ACINIISS a 1) NEOGOV Strategy: Develop and
+e Continuing to work and close out Phase 1B and 1C activities while planning for Phase 2 finalize the NEOGOV
+releases. Communication and OCM
+e Press Release Update, adding payroll metrics and quotes — pushed to GO 11-6 Strategy as a top priority.
+e EC Thank You to Project SMEs and Leadership - finalized pushing asap 2) Financial UAT Scripts: Continue
+* SNOW Metrics EC slides — metrics and completed and pushed 11/4 we remnenent i iy UAT ;
+e API Integration Survey and memo — worked with Tech Team to create and pushing early matches to i . SP vite wen
+
+next week. We are currently identifying the stakeholders - all state IT leads/ managers
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 10

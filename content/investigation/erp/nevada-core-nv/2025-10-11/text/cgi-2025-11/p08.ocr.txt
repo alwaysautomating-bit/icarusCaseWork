@@ -1,0 +1,75 @@
+CGI
+
+Metrics
+
+1e)
+
+Issues by Team:
+
+Status Summary - HRM
+
+ol
+3
+10)
+
+g
+
+Status
+Total Issues: 179
+
+Hl Done
+
+ff In Progress
+
+Ml Cancelled
+
+I Assigned
+
+HE On Hold
+
+fl Post Release Validation
+
+@ In Testing
+
+BB (Hotfix) - Ready For Immediate PRD Release
+
+HE Open
+
+22
+
+20
+
+15
+
+Status Summary - NDOT
+
+\\
+
+Status
+Total Issues: 56
+
+i
+me)
+us
+1©)
+®
+
+Ml Done
+
+Ml Cancelled
+
+Assigned
+
+HB On Hold
+
+(Hotfix) - Ready For Immediate PRD Release
+Ml Blocked
+
+Hl In Progress
+
+fl Post Release Validation
+
+33
+
+Internal
+

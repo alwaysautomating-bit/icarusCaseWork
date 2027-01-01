@@ -1,0 +1,51 @@
+Monthly Status Report
+ Reporting Month:              November 2025
+
+ Report Number:                026
+
+ Submission Date:              12/02/2025
+
+ Project:                      State of Nevada Full Suite Advantage 4 System Integration
+
+ Project Leadership:                        [Program Director, CORE.NV Project]
+                                                [Project Manager, CGI]
+
+ Author:                                        [Deputy Project Manager, PMO Lead]
+
+ Project Status:              The project team completed the first month of Hypercare. Both the
+                              Financial (FIN) and Human Resource Management (HRM) teams
+                              resolved tickets, responded to inquiries, and supported ongoing
+                              stabilization activities. The HRM Team managed several non-standard
+                              payroll runs due to holiday schedules and delayed payments
+                              associated with the cyber incident. The FIN Team also advanced
+                              planning for the upcoming Phase 2 discovery sessions.
+*Green – On Track | Yellow – At Risk | Red – Off Track
+
+Summary
+
+The CORE.NV Project remained on track during November with stable project health and no active
+issues or decisions. Two medium-priority risks continue to be monitored. Project Management Office
+(PMO) activities included onboarding two training resources, offboarding three team members, and
+progressing background check requirements.
+Operational efforts focused on Phase 1 Hypercare. FIN, HRM, and Technical teams supported payroll,
+nightly cycles, Nevada Department of Transportation (DOT) Go-Live stabilization, and environment
+refreshes. Testing activities advanced automation development and began early Phase 2 User
+Acceptance Testing (UAT) planning.
+The Agile Project Management (APM) Team coordinated issue triage, stakeholder communication, and
+Program Increment (PI) Planning preparation. Organization Chanage Management (OCM) Team
+delivered targeted communications, updated job aids, and began Phase 2 readiness and Change Agent
+Network (CAN) analysis. Training finalized Phase 1 materials, delivered State Controller’s Office (SCO)
+1099 Instructor Led Training (ILT) sessions, and initiated Phase 2 onboarding and planning. Overall, the
+project sustained steady Hypercare progression while preparing for Phase 2.
+
+Project Management Office (PMO)
+The PMO Team onboarded two training resources and offboarded a Conversion Lead, Scrum Master,
+and PMO Intern. Supplemental background checks and fingerprinting continued, and identification
+badges for new staff are in progress.
+
+
+
+
+                                                                                                      1
+                                                Internal
+

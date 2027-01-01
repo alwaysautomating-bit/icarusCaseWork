@@ -1,0 +1,53 @@
+Workstream Status Review
+
+Current Month Status
+
+Next Month Upcoming Activities
+
+Continue analysis and development for asterworks, roMiles, and
+
+(SSA) in Sprint 9.5, begin work on
+HRM Reports RPT419, RPT166, and RPT171 scheduled for Sprint 9.5
+Continuing work on the CORENV Legacy System Impact Report
+
+During the second reporting period of November 2025:
+Project Management:
+
+Continued Hypercare support.
+
+Updated draft for Tech Team Roles and Responsibilities document
+
+Continued discovery for Phase 2 integrations.
+
+Continued drafting Tech component for CORENV Legacy System Impact Report
+
+Interfaces:
+
+Provided Hypercare support.
+
+Held daily, nightly-cycle reviews.
+
+Continued OPM/CGI knowledge transfer sessions.
+
+SFTP: continued documenting current archive process.
+Restarted discovery and analysis for JJ Masterworks.
+ME CORE.NV to SSN in analysis
+
+Reports:
+
+Team is working to obtain final validation of all Bank Recon reports (5)
+
+RPT for J (PERS)
+
+Data Warehouse and Data Conversion:
+
+Conducted HRDW and FDOTDW conversion troubleshooting.
+
+Upcoming Activities:
+
+Conduct backlog refinement for FIN, Sprint retrospective and Sprint planning.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025
+
+19
+

@@ -1,0 +1,41 @@
+CORE
+
+OPM Leadership is working alongside Department Leadership to identify subject matter experts (SMEs)
+who will be assigned to provide expertise and/or manpower towards building Budget Management,
+starting in the new year.
+
+Federal reporting work identified for Phase 2 is continuing on the path to transition from Legacy
+Advantage 2 to CORE.NV. A decision in June between the SCO and OPM determined that Fiscal Year 2023
+and Fiscal Year 2024 reporting would be facilitated through the still existing Advantage 2 reporting tools.
+In October, OPM released an interface into Production of CORE.NV which will provide a means for the
+Controller’s Office to acquire the data required for Fiscal Year 2025 SEFA reporting. A similar interface is
+being researched to ensure all data for CMIA, ACFR, and future SEFA needs are captured. If
+enhancements to this interface allow for broader or more accurate data retrieval for the SCO, an
+updated version will replace the current production build.
+
+With Cost Accounting planned to go-live July 1, 2026, the Controller will be able to solely utilize the
+CORE.NV system for SEFA reporting and in turn simplify federal expenditure reporting for the State of
+Nevada. Due to this, a decision was made to reschedule the release of SEFA reporting tools and
+processes originally intended in Fiscal Year 2026, instead releasing them into Production after the
+comprehensive Cost Accounting roll-out.
+
+Work on the ACFR components of CORE.NV have been identified as reliant upon the completion of the
+Fiscal Year 2024 ACFR by the SCO. Currently the SCO is working on the Fiscal Year 2024 ACFR and will
+reengage with OPM as necessary to move forward with build work for CORE.NV.
+
+4.0 Summary of Revenue for Fiscal Year 2026
+
+Description Expended
+APPROPRIATIONS S$ 5,453,851
+TRANSFER FROM INTERIM FINANCE COMMITTEE — RESTRICTED S 13,914,314
+CONTINGENCY ACCOUNT — JULY 2025
+TRANSFER FROM INTERIM FINANCE COMMITTEE — RESTRICTED S 15,611,940
+
+CONTINGENCY ACCOUNT — *ANTICIPATED IN OCTOBER 2025 — NOT
+
+FUNDED AS OF REPORT DATE*
+TOTAL $ 34,980,105
+
+Page | 4
+
+115

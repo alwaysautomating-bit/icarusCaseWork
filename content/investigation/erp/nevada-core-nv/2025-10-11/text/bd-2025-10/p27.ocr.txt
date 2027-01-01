@@ -1,0 +1,46 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+
+e PROD incident management
+
+e HRM & NDOT validation planning
+
+e Project SFTP re-establishment support
+Interfaces:
+
+e Production support planning for HRM interfaces
+
+e HRM: Support validation sessions; Of 29, sign off obtained — 7; sign off requested — 1;
+Demo/validation in progress — 21 (sign off are actively in progress so the counts will increase
+by the time of this report)
+
+e NDOT interfaces are complete
+
+e SFTP: Agency SFTP finalized. PEBP 3rd parties still validating access/keys. If 3rd parties do
+not validate by go live, no impact on payroll. Per HRM functional and OPM leadership,
+unvalidated SFTP outbound support requests will be put in regular support queue as of go
+live.
+
+e FIN SEFA; Agency approved moving interface to production.
+
+Reports:
+
+e HRM: Report validation and sign off has been given lower priority than interfaces. As such, of
+19, Sign Off received: 7; Sign off requested — 2; Demo/validation in progress - 1; Ready to
+demo — 7; In progress — 1
+
+e NDOT: Reports team supporting NDOT in their mapping; final count of reports revised from 24
+
+to 6 as majority were duplicates/not needed or available OOB. Of these 6, sign off obtained for
+4, requested for 1, and the final report is in progress (not needed for 10/20).
+
+e Of 25 reports: sign off 4: sign off requested: 0; Ready for sign off: 1; Ready to Demo: 3; In
+progress: 11; Cancelled - 18
+
+Data Warehouse & Data Conversion:
+e Provided conversion extracts for HRDW and FDOTDW to CGI.
+e FDOTDW reports are ready for NDOT spot check after data conversion next week.
+e HRDW Reports: Of 42: Ready to release: 38; Ready to Demo: 4
+
+CORE.NV PROJECT Monthly Status Report — October 2025 25

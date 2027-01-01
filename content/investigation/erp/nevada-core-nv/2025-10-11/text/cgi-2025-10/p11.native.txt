@@ -1,0 +1,23 @@
+          o   The charts below show the total number of incidents created and resolved over the
+              period since Go-Live. The Red represents created incidents, and Green represents
+              closed incidents.
+
+
+
+
+The team is on track to support a successful October Go-Live. Next steps include:
+   •   Continue to support the functional and technical teams through the Hypercare process that will
+       last for the next 2 months, by providing the broader team with real-time datapoints from lower
+       Tier 1-3 incidents up to Tier 4 and 5 incidents. Develop and distribute a process and
+       communication plan to ensure the broader program stays fully informed as work progresses.
+   •   Provide guidance to team on how to organize Phase 2 work and complete the communication
+       plan on how Jira will manage going forward by reviewing this with the functional teams on a
+       weekly basis until the official Phase 2 kick-off is planned in November.
+Blockers with Resolution Plan: None
+
+
+
+                                                                                                    11
+
+                                                Internal
+

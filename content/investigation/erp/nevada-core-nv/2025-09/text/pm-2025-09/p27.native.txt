@@ -1,0 +1,49 @@
+               Schedule
+
+
+189   • Lack of an environment              • Develop a plan and share w ith all • The CORE.NV Environment Management
+        management plan incl uding             of the stakeho lders who are          Plan was published on October 1. Input was
+        conta iner updates is                  affected including the proj ect       sought from CGI personnel, BerryDunn
+        insufficient to mitigate risks to      team.                                 personnel,   as well as OPM Proj ect Managers       ......
+        the project plan. Not having                                                 in the Finance, HRM, and Tech workstreams.         ~
+                                                                                                                                         0
+                                                                                                                                                    Q)
+                                                                                                                                                             ....
+                                                                                                                                                              C
+                                                                                                                                        C
+        visibility into environment                                                  The Governor's Technology Office has zero           0        ..c         ro
+                                                                                                                                                              u
+                                                                                                                                                   ro        :.::
+        management has lead to                                                       input to th is process at the current t ime,       L         ..c
+                                                                                                                                                             ·c
+                                                                                                                                                    0
+                                                                                                                                                    ......
+        unanticipated schedule                                                       therefore GTO was not solicited for input.         ~         a..         00
+                                                                                                                                         V)                  V)
+        changes and delays.                                                          Input for concerns moving forward w ill be         ci:
+                                                                                     documented and considered for revision to
+                                                                                     th is Plan at a future date. Assigned OPM staff,
+                                                                                     or assigned CGI staff, w ill be responsible for
+                                                                                     col lecting input for future consideration.
+246   • OPM Techn ical team has             • OPM and CGI should identify a        • All  technical development work needed for
+        been impeded in the                    non-production environment            October 20 has passed at least one review by
+        development of required                that is consistently avai lable and   the HRM SM Es and agency SM Es. NDOT
+        HRM reports for Phase 1B by            with adequate data to support         technica l SM Es stated that all reports needed
+        the unavailability of the              the development of the HRM            for October 20 are complete and that they
+                                                                                                                                         ......
+             ·red non-production               reports for Phase 1B. This issue      plan to continue development and testing for       ....0
+               ) environment, due to its       wil l increase in severity as the     the 3 rema ining reports starting October 20.       C
+                                                                                                                                         0                    ro
+                                                                                     This great progress is primarily due to the                  *<(         u
+        use for mock conversation             -        environment w ill be used                                                        L         ........   ".µ
+        -                                                                            OPM Tech Team and functiona l teams making                   z          ·.::
+        activities.                            for Mockl thus requiring a two                                                            Q)
+                                                                                                                                         ::,
+                                                                                                                                                             u
+                                               week w indow of downtime for          good use of the t ime they could not use -          V)
+                                                                                                                                         V)
+
+                                               the OPM Tech reporting team.          It is also due to CGI functiona l resources
+                                                                                     assisting with providing the designated data
+                                                                                     needed to test.
+

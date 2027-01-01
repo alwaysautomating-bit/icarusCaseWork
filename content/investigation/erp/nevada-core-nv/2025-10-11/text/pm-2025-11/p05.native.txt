@@ -1,0 +1,29 @@
+IV&V Recommendations
+Transformation - Technical
+
+
+                     Communicate            Develop and
+Understand and
+                   CGI’s schedule for   maintain a project
+document CGI’s
+                       the hosted          environment
+system schedule
+                   environments to       management plan
+  for upgrades,
+                        relevant        to support ongoing
+  patches, and
+                    stakeholders to      project work such
+     general
+                        minimize         as configuration,
+maintenance of
+                     disruptions to         testing, and
+   the hosted
+                        business             reporting
+ environments.
+                      operations.          development.
+
+
+
+
+                                                             5
+

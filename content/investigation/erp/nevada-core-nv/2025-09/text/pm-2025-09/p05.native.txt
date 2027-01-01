@@ -1,0 +1,27 @@
+             IV&V Recommendations
+•     Focus on stabilization. With the potential risks to payroll, NDOT billings, and financial
+      reporting, quick and effective support efforts during stabilization will determine the success
+      of the Phase. All available project resources should be dedicated to user support and system
+      stabilization through the HyperCare period. Support KPl's and critical issues should be
+      reported near-real time to all relevant stakeholders.
+
+•     Anticipate and determine if additional time will be required for extended support after
+      HyperCare and discuss potential heightened needs with stakeholders. Although Phase 2 of
+      the project is important, completion of Phase 18 and 1C must be accomplished as quickly
+      and efficiently as possible to prevent disruption to state operations.
+
+•     Focus on prioritizing the integrations, data warehouse, and reports design, build, and/or
+      subsequent validation by the data owners. Prioritize via critical path planning, when those
+      items are needed at go-live (day 1, day 15, etc.). All resources across the project, including
+      agencies, contractors, and third parties, should be directed to address prioritized tasks for
+      interfaces and reports, and progress should continue to be monitored and reported to ESC.
+
+
+
+
+c.] plante moran I Wealth
+--~
+                   Audit.Tax.Consulting. I lr'\~"
+                          Management.       \.....\:,;,,
+                                                                                                       S
+

@@ -1,0 +1,19 @@
+3 CORE.NV Project-Level Risks, Issues, and Decisions
+
+In Table 3-1 below are the issues that are currently impacting the CORE.NV Project with their resolution strategy as well as the risks
+anticipated to impact the CORE.NV Project-Level Risks and their corresponding mitigation strategies.
+
+Table 3-1: CORE.NV Project-Level Issues and Risks and the Corresponding Mitigation Strategies
+
+CORE.NV Project-Level Risks and Issues and their Corresponding Mitigation Strategies
+
+Number Risk/Issue Description Resolution/Mitigation Strategy
+1) None identified at this time. None identified at this time.
+
+SCO SME Availability & Response times . . ,
+1) ; Continuing to monitor this Risk.
+Support response time to OPM from SCO SME
+
+2) Determine how non-Adv4 users access NEOGOV Continuing to monitor this Risk as discussions with NEOGOV continue.
+
+CORE.NV PROJECT Monthly Status Report —- November 2025 23

@@ -1,0 +1,89 @@
+Workstream Status Review
+
+Current Month Status
+
+Next Month Upcoming Activities
+
+Continued acceptance testing for |
+
+REPORTS:
+
+Continued to support NDOT on mapping
+Continued work on report incidents and SCO report validation
+BSR Issues resolved
+
+Development for
+Testing (IMME prepping for Agency Demos
+
+Demoed all Transactions |
+
+All Payroll Reports fis be analyzed in last week of B:
+
+DATA WAREHOUSE & DATA CONVERSION:
+
+All HRDW & FDOTDW loads are In Progress, In Test or Completed less the NEATS Training
+Load for Batch #1
+
+Only testing of a handful of HRDW and FDOTDW reports remain in the backlog
+Legacy support
+
+RISKS/CONCERNS/BLOCKERS:
+
+NDOT [BAX & PRC PV validation blocked pending CGI functional identifying
+environment that meets the testing requirements
+
+NDOT BE Masterworks has been moved to Phase 2 Release 1 by NDOT
+
+NDOT/FDOT blocked pending mapping input from CGI: Requested current state CA and
+Billing workflow from FIN team; projected to be after FHWA demo
+
+UPCOMING WORK ACTIVITY NEXT 30 DAYS:
+
+Complete NDOT and HRM interfaces by Sept 15
+Continue work on HRM Payroll Reports
+Support HRM and NDOT interface and report validation
+
+Prepare and support Mock iim
+
+e HRM interfaces: Obtain
+documented sign off for 27
+interfaces
+
+e Obtain sign off on 5 HRDW reports
+(dependent on 3 batch jobs)
+
+e NDOT interfaces: Obtain sign off
+for one (1) remaining interface
+
+e Support FDOTDW report validation
+e Support NDOT Bh eport
+
+finalization of Oct 20 reports and
+their development
+
+e Conduct and complete project
+hand off to production activity
+identification including roles &
+responsibilities
+
+e Conduct three cut-over task review
+and look ahead working sessions
+
+e Support nightly cycle issue
+resolution
+
+e Support testing as a service
+
+e Conduct daily cut-over task update
+and look ahead working sessions
+
+e Provide support for data
+conversion
+
+e October 20 — Go live support;
+facilitate asap report development
+and December release project
+work
+
+CORE.NV PROJECT Monthly Status Report — September 2025
+

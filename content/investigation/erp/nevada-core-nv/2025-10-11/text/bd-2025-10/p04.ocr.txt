@@ -1,0 +1,48 @@
+During the fourth reporting period, Phases 1B and 1C, as well as Payroll all went live, as
+scheduled, on Monday, October 20, 2025. The hyper-care period began and the process for
+logging, monitoring, resolving, and closing defects was also begun. The War Room was staffed,
+as planned, and full support of the Core.NV system commenced. The number of defects was
+within the range originally planned for and the resolution of those defects was occurring at a
+steady pace. While six defects were escalated to CGI's Solution Center, it was anticipated that
+these would be efficiently resolved, as well. Looking ahead to the next reporting period, hyper-
+care efforts will continue as the workstream teams look to resolve any new defects as well as
+begin their early stage planning for Phase 2.
+
+During the fifth and final reporting period, Hypercare activities continued along with defect
+reporting, documenting, root cause analysis, resolution, and notifications of defect fixes. A small
+number of defects (six) were escalated to CGI's Solution Center to be resolved at the core
+system level via hot fixes. Recent metrics indicate a resolution rate of 55% with the vast majority
+of defects being at the Medium to Low severity level. A small number of Critical (one) or High
+(three) severity defects were reported with these defects being assigned a top priority for quick
+resolution. Core.NV Project resources also placed a strong focus on the preparations for
+positive reporting of employee time as well as the first Payroll run in the new Core.NV system.
+
+Figure 1-1: Previous 30-day Project Milestone Overview
+
+Oct-25 Monthly Status Report 25
+End User Training Monthiy Progrescs Report
+
+1.2 Upcoming 30-day Project Activity/Schedule Overview
+
+Figure 1-2 below provides an overview of the status of in-progress activities, and risk levels
+associated with meeting upcoming, short-term (i.e., next 30 days) target milestone dates and
+
+rationale.
+
+For the next monthly reporting period, November 2025, in addition to the all of the Hypercare
+activities which seek to efficiently identify and resolve reported defects, workstream teams will
+be focused on conducting the first Statewide Payroll execution in the Core.NV system. In
+November, Core.NV Project Leadership will also be meeting to discuss the remaining work that
+should be completed prior to December 31, 2025, as well as the upcoming Phase 2 timeline and
+finalize decisions regarding the best sequencing of quarterly implementations.
+
+Figure 1-2: Upcoming 30-day Project Activity/Schedule Overview
+
+Monthly Status Report 26 ie n 150,000.00
+
+End User Tratning Monthly Progress Report rable Change Control 80,043.00
+Ne0Gov Go-Live for inight/Onbeard/Learn Modules ta Change Contra} 49,948.00
+NeoGov Go-Live for Attract Module q ‘any ol 49,948.00
+NeoGov Attract Module Comgiletic: ileston ane! ro 296,932.00
+
+CORE.NV PROJECT Monthly Status Report — October 2025 2

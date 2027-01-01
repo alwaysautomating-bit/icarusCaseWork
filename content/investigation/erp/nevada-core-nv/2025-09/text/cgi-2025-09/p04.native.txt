@@ -1,0 +1,44 @@
+Decision #         Summary                                       Status            Priority
+
+
+
+
+Schedule Management & Deliverables
+
+   o    The following September project deliverables were submitted or approved by OPM:
+           o End-User Training Progress Report – August – Approved 9/3/2025
+           o Monthly Status Report #23 – Approved 9/22/2025
+           o Program Increment Objectives 9 – Submitted 9/26/2025
+
+Scope Management
+
+   •    In Progress Change Requests:
+            o None
+
+Financial
+In September, Financial focused their attention on the NDOT Phase 1C Go-Live Achieve activities
+ahead of our Go-Live on October 20, 2025.
+
+Major Accomplishments:
+The updates below are the major accomplishments around Phase 1A Ongoing Support.
+    •   Budget Control and COA
+          o Supported OPM by running the Budget Sync Process batch job to correct out-of-sync
+             records reported in the                  report.
+    •   General Accounting
+             o
+                  ▪   Assisted SCO with creating JVDs related to ACFR reporting.
+             o
+
+                  ▪ Researched and provided solution for incorrect posting code        being used in
+                    transactions. These entries should be reversed using the original posting codes,
+                    and a correcting entry should be created using the appropriate posting code.
+    •   Accounts Payable
+             o
+                  ▪   Worked with OPM to populate department information at the top of the check
+                      form and remittance advice in the production environment.
+
+
+                                                                                                   4
+
+                                               Internal
+

@@ -1,0 +1,28 @@
+ 101 The current project plan does not             Develop a project plan to include those              The team made progress on the
+      inform stakeholders of the overall           items that can inform leadership and                 technical execut ion of the Project
+                                                                                                                                                          Cl)
+      health of the project as it does not         stakeholders of the status and trend of              Schedule being sourced from Jira          ....    ::::i
+                                                                                                                                                          V')
+
+
+      ut ilize a consistent methodology and        the overa ll project that is bu ilt on tracking      work. We will continue to                ...,0   .!!?      J::
+                                                                                                                                                 ·2                 M
+      tools to present a complete picture          comp letion of tasks.                                incorporate Envision and Achieve          0
+                                                                                                                                                         *<l'.     :f
+                                                                                                                                                 ~       .......
+      of the req uired elements of                                                                      Stage activities into the project                z
+      resources, tasks, and schedu le.                                                                  schedu le as needed.
+
+
+
+
+c.] l
+--~ p ante ffiQfafl I               Audit. Tax. Consulting.
+                                    Wealth Management.
+                                                              I lr'\~
+                                                                \.....\:,;,,"
+                                                                                 •
+                                                                                 •
+                                                                                     * As item is an Issue, Probabil ity is not applicable
+                                                                                     **As item is an Action, Probabil ity and Severity are N/A                     31
+

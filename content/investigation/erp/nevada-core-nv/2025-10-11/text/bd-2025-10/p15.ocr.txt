@@ -1,0 +1,45 @@
+Workstream Status Review
+
+Current Month Status Next Month Upcoming Activities
+e Fix applied to pay parameters for non-classified employees.
+e Workflow workaround agreed to for jgissue; to be tracked for the jy container.
+e Diagnosed and addressed mismatch between NEATS and Advantage systems.
+Risks/Concerns/Blockers:
+
+e Two potential interface issues discovered; investigation ongoing.
+
+e Workflow workaround indicates underlying process gaps that need permanent resolution.
+
+e Continued monitoring required for interface stability and employee data integrity.
+Upcoming Activities:
+
+e Ongoing go-live support for HRM system users.
+
+e Phase 2 planning and preparation for future enhancements.
+
+e Continued validation and monitoring of interfaces and payroll processes.
+
+e Tracking and documenting workarounds for inclusion in future system updates.
+
+During this fifth reporting period of October 2025:
+
+Accomplishments:
+
+e Provided ongoing hyper-care and production support for the new HR system, including
+monitoring and rapid issue resolution.
+
+e Supported the production launch by troubleshooting security and workflow processes.
+
+e Continued validation and assignment of user roles in the HR system.
+
+e Supported go-live activities for payroll and personnel management modules.
+
+e Assisted with end-user validation and approval for pending payment and balance reports.
+
+Organizational Change Management (OCM)
+
+During this first reporting period of October 2025: Upcoming Activities:
+OCCM Activities: e Updated FIN Job Aids and memo
+¢ Can Weekly Blast — Pushed 10/3 push to FIN End-Users
+
+CORE.NV PROJECT Monthly Status Report — October 2025 13
