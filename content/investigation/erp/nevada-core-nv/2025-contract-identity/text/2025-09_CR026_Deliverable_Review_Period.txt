@@ -1,0 +1,165 @@
+CORE.NV ERP IMPLEMENTATION
+
+                      Agency Name Nevada Office of Project Management
+                    Project Name      ERP
+                        Requestor     Joseph Conduah
+                Change Request #:     026
+                Change Order Title    Deliverables Review Period
+                    Vendor Name       CGI
+                       Contract #:    CETS# 28160
+                            Phase     All
+                          Priority    ☐Critical    ☐High ☐Medium ☒Low
+                   Type of Change ☐Schedule ☐Scope ☐Cost ☒Contract
+              (check all that apply)
+                Document Version 1.0
+                      Version Date 9/8/2025
+                                Cost N/A
+
+
+Document Revision History:
+ Version   Date           Author              Description of Revisions
+    1      9/11/25        Joseph Conduah      Section 4.1.3. Deliverable Acceptance Criteria, Process,
+                                              and Review Period. Exhibit 5: Written Deliverable
+                                              Review Period.
+
+
+Description of Change:
+This Change Request extends the time for CGI to incorporate corrections to fix deficiencies and/or
+comments to written Deliverables, from two(2) business days to four(4) business days.
+
+
+
+
+                                                                                                     pg. 1
+
+                                                  Internal
+The agreed upon delivery dates and review period will be adjusted in the CORE.NV MS Project (mpp)
+schedule and Deliverable Tracker as necessary.
+
+
+
+
+Justification for Change:
+This change provides CGI with the additional time to response to feedback CGI receives from the
+delivery review process. The delivery review process has additional reviewers and more comments than
+prior review cycles. The addition of two days will provide CGI with adequate time to respond.
+
+Financial Considerations:
+No additional charges from the contract price.
+
+Schedule Considerations:
+This change does not impact deliverable due dates nor invoice dates. Any deliverable review period
+captured on the schedule will be reflected on the MS Project (mpp) schedule.
+
+Assumptions:
+None
+
+
+
+
+                                                                                                     pg. 2
+
+                                                 Internal
+Approvers:
+
+                                                                              Project Managers              Date
+ Michael Martel BerryDunn
+ Program Director
+                              Michael Martel (Sep 22, 2025 16:53:36 EDT)
+                                                                                                       22/09/2025
+ Eric Thibodeaux
+ CGI Engagement Manager
+                               Eric Thibodeaux
+                              Eric Thibodeaux (Sep 26, 2025 11:27:29 EDT)
+                                                                                                       26/09/2025
+
+
+                                                                            Change Control Committee        Date
+ Brian Bowles
+ Project Director
+                                                                                                       22/09/2025
+ James Smack
+ Chief Deputy Controller
+                              James Smack (Sep 22, 2025 14:41:32 PDT)
+                                                                                                       22/09/2025
+ Thomas Helms
+ Contract Manager
+                                                                                                       22/09/2025
+ Curtis Palmer
+ Deputy Director Governor’s
+ Finance Office
+                                                                                                       23/09/2025
+ Danielle Boyle
+ Administrator, DHRM
+                               Danielle Boyle
+                              Danielle Boyle (Sep 22, 2025 15:37:23 PDT)
+                                                                                                       22/09/2025
+
+EC Signature required if cost change is >$100,000.00 or there is a change to scope or schedule that
+impacts the go-live contracted date.
+
+Is Executive Approval Required?
+ ☐Yes ☒No
+                                                                              Executive Committee           Date
+ Joy Grimmer,
+ Director, Department of
+ Administration
+
+ Tiffany Greenameyer,
+ Director, Governor’s
+ Finance Office
+
+ Andy Matthews,
+ Controller
+
+
+
+                                                                                                                    pg. 3
+
+                                                                              Internal
+Final Decision:
+
+            Date Reviewed
+           Change Request ☒Approved
+                  Decision ☐Approved with Conditions (explain in Decision Notes)
+                           ☐Rejected (explain in Decision Notes)
+                           ☐Cancelled/Withdrawn
+                           ☐Other (explain in Decision Notes)
+
+Decision Notes:
+
+
+
+
+KEY
+
+ Category                         Priority Description
+Critical                          Represents a level of deficiency preventing a system, service, or
+                                  process function from achieving its fundamental purpose, or a
+                                  Deliverable or process that is not usable.
+High                              Represents urgent need for system, service or process function
+                                  change or update, but has a work around so work can continue.
+Medium                            Represents a moderate need for change to help improve
+                                  operations.
+Low                               Represents a low-level maintenance type of request that is nice to
+                                  have.
+
+
+
+
+ Category                         Change Type Description
+ Schedule                          May have a negative impact on the schedule for any the CORE
+                                   Nevada Project process such as development, implementation,
+                                   testing, operations, and maintenance.
+ Scope                             Boundaries and objectives of the project, defining what tasks are
+                                   included and excluded.
+ Cost                              Price description.
+ Contract                          Clarification to contract, does not impact schedule or cost.
+
+
+
+
+                                                                                                       pg. 4
+
+                                                Internal
+

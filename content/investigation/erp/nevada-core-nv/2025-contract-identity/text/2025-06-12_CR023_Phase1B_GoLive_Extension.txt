@@ -1,0 +1,204 @@
+Docusign Envelope ID: 519420E1-C779-47A0-BEBA-7D794183C603
+
+
+
+
+            CORE.NV ERP IMPLEMENTATION
+
+                                        Agency Name      Nevada Office of Project Management
+
+                                        Project Name     ERP
+                                           Requestor     Eric Thibodeaux
+                                  Change Request #:      023
+                                  Change Order Title     P1B Go-Live Project Schedule Extension
+                                      Vendor Name        CGI
+                                         Contract #:     CETS# 28160
+                                             Phase       1B & 2
+                                            Priority     ☐Critical   ☒High ☐Medium ☐Low
+                                     Type of Change      ☒Schedule ☒Scope ☐Cost ☐Contract
+                                (check all that apply)
+                                   Document Version      2.1
+                                       Version Date      06/03/2025
+                                               Cost      $0
+
+
+            Document Revision History:
+              Version      Date            Author                Description of Revisions
+              1            06/03/2025      Joseph Conduah        Section 3: Project Scope. Section 5: Pricing and Payment
+                                                                 Schedule:
+
+            Description of Change:
+            On April 30, 2025, the Office of Project Management issued a memo Notification of Revised Go-Live Date for HRM
+            CORE.NV System. The memo changed the Go-Live to October 2025. This Change Request impacts Section: 4.1.2.1
+            Project Schedule to support the Go-Live Date change issued in the memo. The Change Request will also impact
+            CR022-Phase 2 Transformation scope.
+
+            The following items will be removed as part of the Change Request from Phase 2 Transformation:
+
+                 •      P2A Hypercare Support Month 1 and Month 2
+
+                 •      P2B Hypercare Support Month 1 and Month 2
+
+                 •      Each deliverable is valued at $250,000. The total amount of $1,000,000 will be reduced from the Phase 2
+                        Transformation.
+
+            Justification for Change:
+            Given the extension of the Project Schedule to October 2025 as cited by the April 30,2025 memo, costs associated
+            are included for the CGI project resources extending beyond the contract schedule for Phase 1B.
+
+
+
+
+                                                                                                                            pg. 1
+
+                                                                     Internal
+Docusign Envelope ID: 519420E1-C779-47A0-BEBA-7D794183C603
+
+
+
+
+            Financial Considerations:
+            The extension of CGI project resources results in cost of $1,000,000 that will be covered by the removal
+            of the four Hypercare deliverables associated with Phase 2 Transformation. The scope of the work is
+            defined as On-going Implementation Services.
+
+            Cost Schedule Table:
+             Service                                                                Invoice Date      Amount
+             On-going Implementation Services                                       June 2025         $1,000,000
+                 • User Acceptance Testing and Training
+                 • Parallel Payroll
+                 • Readiness Assessment, Mock, and Cutover
+                 • Project Environments
+                 • Subject Matter Expertise
+
+
+            Schedule Considerations:
+            The On-going Implementation Services schedule extends from July 2025 through October 2025. The
+            hyper care period commences for two months post Go-Live.
+
+
+
+            High-Level Schedule
+             Service                                                                               Performance
+                                                                                                   Period
+              User Acceptance Testing and Training                                                 July 25 - Sept 25
+              Parallel Payroll                                                                     Aug 25 - Sept 25
+              Readiness Assessment, Mock, Cutover                                                  Aug 25 - Oct 25
+              Project Environments                                                                 Aug 25 – Oct 25
+
+            Recommended Solution:
+            This change provides more time for departments and users to focus on alignment as cited by the
+            Benefits for HRM End-User and Agencies in the April 30 memo.
+
+
+
+
+                                                                                                                pg. 2
+
+                                                             Internal
+Docusign Envelope ID: 519420E1-C779-47A0-BEBA-7D794183C603
+
+
+
+
+            Approvers:
+
+                                                               Project Managers                          Date
+              Michael Martel BerryDunn
+              Program Director
+                                                                                                    6/12/2025
+              Eric Thibodeaux
+              CGI Engagement Manager
+                                                                                                     6/12/2025
+
+
+
+                                                             Change Control Committee                    Date
+              Brian Bowles
+              Project Director
+                                                                                                    6/12/2025
+              James Smack
+              Chief Deputy Controller
+                                                                                                    6/12/2025
+              Brady Phillips
+              Contract Manager
+                                                                                                     6/12/2025
+              Curtis Palmer
+              Deputy Director Governor’s
+              Finance Office
+                                                                                                     6/12/2025
+              Danielle Boyle
+              Administrator, DHRM
+
+
+
+            EC Signature required if cost change is >$100,000.00 or there is a change to scope or schedule that
+            impacts the go-live contracted date.
+
+            Is Executive Approval Required?
+             ☐Yes ☒No
+                                                               Executive Committee                       Date
+              Joy Grimmer,
+              Director, Department of
+              Administration
+
+              Tiffany Greenameyer,
+              Director, Governor’s
+              Finance Office
+
+              Andy Matthews,
+              Controller
+
+            Final Decision:
+
+
+                                                                                                                  pg. 3
+
+                                                               Internal
+Docusign Envelope ID: 519420E1-C779-47A0-BEBA-7D794183C603
+
+
+
+
+                        Date Reviewed
+               Change Request Decision    ☒ Approved
+                                          ☐ Approved with Conditions (explain in Decision Notes)
+                                          ☐ Rejected (explain in Decision Notes)
+                                          ☐ Cancelled/Withdrawn
+                                          ☐ Other (explain in Decision Notes)
+
+            Decision Notes:
+
+
+
+
+            KEY
+
+              Category                 Priority Description
+              Critical                 Represents a level of deficiency preventing a system, service, or process function
+                                       from achieving its fundamental purpose, or a Deliverable or process that is not
+                                       usable.
+              High                     Represents urgent need for system, service or process function change or update,
+                                       but has a work around so work can continue.
+              Medium                   Represents a moderate need for change to help improve operations.
+
+              Low                      Represents a low-level maintenance type of request that is nice to have.
+
+
+
+
+              Category                Change Type Description
+              Schedule                 May have a negative impact on the schedule for any the CORE Nevada Project
+                                       process such as development, implementation, testing, operations, and maintenance.
+              Scope                    Boundaries and objectives of the project, defining what tasks are included and
+                                       excluded.
+              Cost                     Price description.
+              Contract                 Clarification to contract, does not impact schedule or cost.
+
+
+
+
+                                                                                                                            pg. 4
+
+                                                                 Internal
+

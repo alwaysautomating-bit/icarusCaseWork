@@ -1,0 +1,204 @@
+Docusign Envelope ID: A709D9ED-FBB8-4A66-BF6B-6E2B8C010AE5
+
+
+
+
+            CORE.NV ERP IMPLEMENTATION
+
+                                   Agency Name Nevada Office of Project Management
+                                  Project Name      ERP
+                                      Requestor     Eric Thibodeaux
+                              Change Request #:     024
+                              Change Order Title    Additional Completion Report Deliverable_Phase 1B
+                                  Vendor Name       CGI
+                                     Contract #:    CETS# 28160
+                                          Phase     Build
+                                        Priority    ☐Critical    ☐High ☒Medium ☐Low
+                                Type of Change ☒Schedule ☐Scope ☐Cost ☐Contract
+                           (check all that apply)
+                             Document Version 1.0
+                                   Version Date 06/03/2025
+                                             Cost N/A
+
+
+            Document Revision History:
+              Version   Date           Author                Description of Revisions
+                 1      06/03/25       Joseph Conduah        Section 5. Pricing and Payment Schedule:
+                                                             Initial Platform Deployment Phase 1. CR002 - Monthly
+                                                             Status Report – Delivery Date Change.
+
+
+            Description of Change:
+            1) The PI7 Completion Report Snapshot serves as the deliverable for the Program Increment 7, which
+            continues Completion Report deliverables defined in Section 5, Pricing and Payment Schedule. The PI7
+            Completion Report Snapshot performance period will be in June 2025 to align with the Program
+            Increments in the approved Project Schedule and to complete delivery in fiscal year 2025.
+
+            2) P1B Achieve Stage Milestone Performance Period shifts to October 2025 and Line-Item Amount
+            adjusts to $0.
+
+            3) Monthly Status Report 21 Invoice Period shifts to June 2025. Line-Item amount is $150,000.
+
+            This change replaces the existing contract and CR002; deliverable dates and invoice information as
+            indicated in the chart below.
+
+
+
+
+                                                                                                                 pg. 1
+
+                                                                Internal
+Docusign Envelope ID: A709D9ED-FBB8-4A66-BF6B-6E2B8C010AE5
+
+
+
+
+                     Deliverable                    Scope             Performance        Invoice       Line-Item
+                                                                       Period          Period         Amount
+              PI7 Completion Report         Program Increment       June 2025          June 2025     $750,000
+              Snapshot                      Completion Report
+              Monthly Status 21             Monthly Status          June 2025          June 2025     $150,000
+                                            Report
+              P1B Achieve Stage             Phase 1B Milestone      October 2025       October       $0
+              Complete                                                                 2025
+
+            The agreed delivery dates will be adjusted in the CORE.NV MS Project (.mpp) schedule and Deliverable
+            Tracker.
+
+
+            Justification for Change:
+            This change aligns the delivery of completion reports at the end of each Program Increment.
+            Additionally, the June invoice period satisfies the delivery of this Completion Report and Monthly Status
+            Report for fiscal-year 2025. The original performance period for P1B Achieve Stage Milestone was
+            6/30/2025. CR024 shifts the P1B Achieve Stage Milestone to October 2025.
+
+            Financial Considerations:
+            No additional charges from the contract price. PI7 Completion Report Snapshot pricing $750,000. P1B
+            Achieve Stage Milestone adjusts from $750,000 to $0. Monthly Status Report 21 pricing $150,000;
+            performance period is June 2025.
+
+
+            Schedule Considerations:
+            Delivery of PI7 Completion Report Snapshot will have a performance period of June 2025 and Invoice
+            Period of June 2025. The Achieve Stage Complete milestone will shift to a performance period of Oct
+            2025. The Go-Live date adjustment is defined in CR024-P1B Go-Live Project Schedule Extension. The
+            addition of the PI7 Completion Report will be reflected on the MS Project (mpp) schedule.
+
+            Assumptions:
+            Approval of CR023-CORENV_Phase 1B Go-Live_Project Schedule Extension.
+
+
+
+
+                                                                                                                 pg. 2
+
+                                                             Internal
+Docusign Envelope ID: A709D9ED-FBB8-4A66-BF6B-6E2B8C010AE5
+
+
+
+
+            Approvers:
+
+                                                               Project Managers                          Date
+              Michael Martel BerryDunn
+              Program Director
+                                                                                                    6/11/2025
+              Eric Thibodeaux
+              CGI Engagement Manager
+                                                                                                    6/11/2025
+
+
+
+                                                             Change Control Committee                    Date
+              Brian Bowles
+              Project Director
+                                                                                                     6/11/2025
+              James Smack
+              Chief Deputy Controller
+                                                                                                     6/11/2025
+              Brady Phillips
+              Contract Manager
+                                                                                                     6/11/2025
+              Curtis Palmer
+              Deputy Director Governor’s
+              Finance Office
+                                                                                                     6/11/2025
+              Danielle Boyle
+              Administrator, DHRM
+
+
+
+            EC Signature required if cost change is >$100,000.00 or there is a change to scope or schedule that
+            impacts the go-live contracted date.
+
+            Is Executive Approval Required?
+             ☐Yes ☒No
+                                                               Executive Committee                       Date
+              Joy Grimmer,
+              Director, Department of
+              Administration
+
+              Tiffany Greenameyer,
+              Director, Governor’s
+              Finance Office
+
+              Andy Matthews,
+              Controller
+
+
+
+                                                                                                                  pg. 3
+
+                                                               Internal
+Docusign Envelope ID: A709D9ED-FBB8-4A66-BF6B-6E2B8C010AE5
+
+
+
+
+            Final Decision:
+
+                         Date Reviewed
+                        Change Request ☒Approved
+                               Decision ☐Approved with Conditions (explain in Decision Notes)
+                                        ☐Rejected (explain in Decision Notes)
+                                        ☐Cancelled/Withdrawn
+                                        ☐Other (explain in Decision Notes)
+
+            Decision Notes:
+
+
+
+
+            KEY
+
+              Category                          Priority Description
+             Critical                           Represents a level of deficiency preventing a system, service, or
+                                                process function from achieving its fundamental purpose, or a
+                                                Deliverable or process that is not usable.
+             High                               Represents urgent need for system, service or process function
+                                                change or update, but has a work around so work can continue.
+             Medium                             Represents a moderate need for change to help improve
+                                                operations.
+             Low                                Represents a low-level maintenance type of request that is nice to
+                                                have.
+
+
+
+
+              Category                          Change Type Description
+              Schedule                           May have a negative impact on the schedule for any the CORE
+                                                 Nevada Project process such as development, implementation,
+                                                 testing, operations, and maintenance.
+              Scope                              Boundaries and objectives of the project, defining what tasks are
+                                                 included and excluded.
+              Cost                               Price description.
+              Contract                           Clarification to contract, does not impact schedule or cost.
+
+
+
+
+                                                                                                                     pg. 4
+
+                                                              Internal
+

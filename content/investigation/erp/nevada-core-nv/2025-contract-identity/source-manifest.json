@@ -1,0 +1,44 @@
+{
+  "source_url": "https://nevadaepro.com/bso/external/purchaseorder/poSummary.sda?docId=01GO-NV23-18543&releaseNbr=0",
+  "retrieved_utc": "2026-12-27",
+  "contract": "01GO-NV23-18543 / CETS 28160",
+  "note": "Public award attachments downloaded using the page\u2019s ordinary download form. PDFs unaltered, names normalized for retrieval. Signature appearances inspected, cryptographic validation not performed.",
+  "files": [
+    {
+      "archive_path": "2023-09-12_CGI_Service_Agreement.pdf",
+      "source_attachment_id": "174827",
+      "bytes": 183068,
+      "sha256": "24c7c6b84bdf78dee8d40d30ac17d4c1db75631f00860eedda96ff3916c6f073"
+    },
+    {
+      "archive_path": "2023-09-12_CGI_Agreement_Attachments.pdf",
+      "source_attachment_id": "174829",
+      "bytes": 2521899,
+      "sha256": "bb1bbd47beb4645a860118e99dbd496bde714e227c7e8cedfc6785fa57d2bb20"
+    },
+    {
+      "archive_path": "2025-09-09_Amendment_2_Executed.pdf",
+      "source_attachment_id": "268472",
+      "bytes": 7867315,
+      "sha256": "1e78af14b0f79a4ec357841cd3ca7229eb02db1ccb20e81bd3925004f0b7e96a"
+    },
+    {
+      "archive_path": "2025-06-12_CR023_Phase1B_GoLive_Extension.pdf",
+      "source_attachment_id": "257005",
+      "bytes": 489118,
+      "sha256": "36586c511a0893a16b71a095f6c1d9d32dcd6143eae45ac6ff4638d4dd7e747e"
+    },
+    {
+      "archive_path": "2025-06-11_CR024_PI7_Completion_Report.pdf",
+      "source_attachment_id": "257007",
+      "bytes": 464568,
+      "sha256": "f3781a3d6bdff64b1edefb895fc1f3e29d304680c6a359e0c551c68071bceced"
+    },
+    {
+      "archive_path": "2025-09_CR026_Deliverable_Review_Period.pdf",
+      "source_attachment_id": "325000",
+      "bytes": 550032,
+      "sha256": "10216e671a8de9ab741ca8f6da115055ab11efa64114c628ccbd4594bf88490a"
+    }
+  ]
+}
