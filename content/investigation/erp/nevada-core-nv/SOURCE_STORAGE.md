@@ -28,8 +28,20 @@ upload. A round-trip SHA-256 check from Drive has **not** been run yet.
 
 | SHA-256 | Bytes | File | Refetchable? |
 |---|---|---|---|
-| 1e78af14b0f79a4ec357841cd3ca7229eb02db1ccb20e81bd3925004f0b7e96a | 7867315 | Amendment 2, executed (award attachment 268472) | Only via the NevadaEPro award page download form; also in the owner's `CORE_NV_Contract_Source_Packet_2026-12-27.zip` |
+| 1e78af14b0f79a4ec357841cd3ca7229eb02db1ccb20e81bd3925004f0b7e96a | 7867315 | Amendment 2, executed (award attachment 268472) | Stored inside `CORE_NV_Contract_Source_Packet_2026-12-27.zip` in the Drive folder, Drive ID `1AXWHkhGo9Y1ic8VA1xfCWGJxnoAU4XYe` (see below) |
 | 1b3d4b139a450d97003eb5875ff3908a5e6192c3b6cfe299e671281b6ba53b46 | 19703315 | BerryDunn Monthly Status Report, Sept 2025 | Yes, prod.core.nv.gov (URL in 2025-09/MANIFEST.md) |
 | c81c5663fae7d7fc8217622e171304cdb2fdd6c11b7ae60c0406353f227d5c90 | 27338817 | IFC meeting packet, Document 31924 | Yes, leg.state.nv.us (URL in 2025-10-opm-ifc/MANIFEST.md) |
 
 The December 2026 press releases (HTML) are committed in `2026-12-continuity/sources/` and are not stored in Drive.
+
+## Contract source packet (zip) in Drive
+
+`CORE_NV_Contract_Source_Packet_2026-12-27.zip`, Drive ID `1AXWHkhGo9Y1ic8VA1xfCWGJxnoAU4XYe`, 11,069,188 bytes.
+
+Checked 2027-01-01 against the copy of the zip uploaded to the session:
+- same name and the same byte size as the Drive file (11,069,188);
+- session copy SHA-256 `56d07a8d6a83172e1b5baca21dda2c747e3c363466941816ce1d3a23af5d27ee`;
+- `2025-09-09_Amendment_2_Executed.pdf` extracted from it hashes to `1e78af14…7e96a`, matching the manifest;
+- all six PDFs in it match `2025-contract-identity/source-manifest.json`.
+
+The Drive zip itself was not downloaded and hashed; the size match is the link between the two copies.
